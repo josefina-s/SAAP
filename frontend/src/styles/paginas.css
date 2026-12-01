@@ -2083,6 +2083,11 @@ h1 + p {
   font-size: 0.85rem;
 }
 
+/* Aviso de un material que quedó en la biblioteca pero con partes que no se pudieron leer (páginas que son imágenes) */
+.material-aviso {
+  color: var(--aviso);
+}
+
 .material-solo-corpus {
   margin-bottom: 12px;
 }

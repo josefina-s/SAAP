@@ -97,8 +97,11 @@ export default function ListaMaterial({ materiales, materiasPorId, mostrarMateri
     setError(null)
     try {
       const actualizado = await agregarAlCorpus(material.id)
-      if (actualizado.indexado === 'EN_CORPUS') toast.success(`«${material.titulo}» se agregó a la biblioteca del asistente.`)
-      else toast.error(actualizado.indexadoMotivo || 'No se pudo agregar el archivo a la biblioteca.')
+      if (actualizado.indexado === 'EN_CORPUS') {
+        toast.success(`«${material.titulo}» se agregó a la biblioteca del asistente.`)
+        // Si buena parte del archivo eran imágenes, queda en la biblioteca pero se avisa que no se pudo leer todo
+        if (actualizado.indexadoMotivo) toast.warning(`«${material.titulo}»: ${actualizado.indexadoMotivo}`, { duration: 12000 })
+      } else toast.error(actualizado.indexadoMotivo || 'No se pudo agregar el archivo a la biblioteca.')
     } catch (err) {
       setError(err)
     } finally {
@@ -164,6 +167,9 @@ export default function ListaMaterial({ materiales, materiasPorId, mostrarMateri
                   <span className="material-tags">
                     <Etiqueta tono={trabajando ? 'info' : indexado.tono}>{trabajando ? 'Indexando…' : indexado.texto}</Etiqueta>
                     {material.indexado === 'ERROR' && !trabajando && material.indexadoMotivo && <small>{material.indexadoMotivo}</small>}
+                    {material.indexado === 'EN_CORPUS' && !trabajando && material.indexadoMotivo && (
+                      <small className="material-aviso">{material.indexadoMotivo}</small>
+                    )}
                   </span>
                 )}
                 {!material.indexable && material.indexableMotivo && <span className="material-explicacion">{material.indexableMotivo}</span>}

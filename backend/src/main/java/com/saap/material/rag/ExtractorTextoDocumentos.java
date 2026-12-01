@@ -9,8 +9,10 @@ import java.util.List;
 import java.util.Set;
 import org.apache.pdfbox.Loader;
 import org.apache.pdfbox.pdmodel.PDDocument;
+import org.apache.pdfbox.pdmodel.PDPage;
 import org.apache.pdfbox.pdmodel.encryption.InvalidPasswordException;
 import org.apache.pdfbox.text.PDFTextStripper;
+import org.apache.pdfbox.text.TextPosition;
 import org.apache.poi.hslf.usermodel.HSLFSlideShow;
 import org.apache.poi.hwpf.HWPFDocument;
 import org.apache.poi.hwpf.extractor.WordExtractor;
@@ -61,6 +63,11 @@ public class ExtractorTextoDocumentos implements ExtractorTexto {
 
     static final int MAX_PAGINAS_PDF = 500;
     static final int MAX_CARACTERES = 2_000_000;
+    // Aviso de "paginas sin texto": una pagina o diapositiva con menos de 40 caracteres se cuenta como sin texto; se avisa
+    // si hay al menos 5 y la mitad o mas no tiene (criterio calibrado con los apuntes reales, ver docs/12-plan-rag.md).
+    static final int MIN_CARACTERES_CON_TEXTO = 40;
+    static final int MIN_UNIDADES_PARA_AVISAR = 5;
+    static final double PROPORCION_SIN_TEXTO_PARA_AVISAR = 0.50;
 
     private static final Set<String> EXTENSIONES = Set.of("pdf", "docx", "pptx", "doc", "ppt");
 
@@ -93,23 +100,29 @@ public class ExtractorTextoDocumentos implements ExtractorTexto {
 
     @Override
     public String extraer(Path archivo, String nombreOriginal) {
+        return extraerConAviso(archivo, nombreOriginal).texto();
+    }
+
+    // Igual que extraer, y ademas avisa si buena parte del archivo no tiene texto (paginas o diapositivas que son imagenes).
+    @Override
+    public TextoExtraido extraerConAviso(Path archivo, String nombreOriginal) {
         String extension = extensionDe(nombreOriginal);
         try {
-            String leido = switch (extension) {
+            Lectura lectura = switch (extension) {
                 case "pdf" -> leerPdf(archivo);
-                case "docx" -> leerDocx(archivo);
+                case "docx" -> Lectura.soloTexto(leerDocx(archivo));
                 case "pptx" -> leerPptx(archivo);
-                case "doc" -> leerDoc(archivo);
+                case "doc" -> Lectura.soloTexto(leerDoc(archivo));
                 case "ppt" -> leerPpt(archivo);
                 default -> throw new ExtraccionTextoException("Formato no soportado: ." + extension);
             };
             // Se sacan los diagramas dibujados con caracteres ("+-----+", "|  CAJA  |", "──>") antes de fragmentar
-            String texto = LimpiadorDeTexto.limpiar(leido);
+            String texto = LimpiadorDeTexto.limpiar(lectura.texto());
             if (texto.length() > maxCaracteres) {
                 throw new ArchivoNoProcesableException(
                     "El archivo tiene demasiado texto para agregarlo a la biblioteca. Probá con una parte del documento");
             }
-            return texto;
+            return new TextoExtraido(texto, avisoDePocoTexto(lectura));
         } catch (ExtraccionTextoException ex) {
             throw ex; // ya viene con su mensaje (y los de ArchivoNoProcesable se le muestran al estudiante)
         } catch (IOException | RuntimeException | LinkageError ex) {
@@ -122,17 +135,21 @@ public class ExtractorTextoDocumentos implements ExtractorTexto {
     // ---- Un metodo por formato ----------------------------------------------------------------
 
     // PDF: se abre, se verifica el tope de paginas y PDFBox devuelve el texto de todas.
-    String leerPdf(Path archivo) throws IOException {
+    Lectura leerPdf(Path archivo) throws IOException {
         try (PDDocument pdf = Loader.loadPDF(archivo.toFile())) {
             if (pdf.getNumberOfPages() > maxPaginasPdf) {
                 throw new ArchivoNoProcesableException("El PDF tiene demasiadas páginas (más de " + maxPaginasPdf
                     + ") para agregarlo a la biblioteca. Probá con una parte del documento");
             }
-            PDFTextStripper lector = new PDFTextStripper();
+            // Este lector, ademas del texto, cuenta cuanto texto tuvo cada pagina (para detectar paginas que son imagenes)
+            LectorConConteo lector = new LectorConConteo();
             // PDFBox detecta los parrafos (por sangria y separacion entre lineas) y con esto marca el final de cada uno
             // con una linea en blanco. Sin esto devuelve solo saltos de linea simples y todo el PDF seria un bloque.
             lector.setParagraphEnd("\n\n");
-            return lector.getText(pdf);
+            String texto = lector.getText(pdf);
+            // PDFBox se salta las paginas sin contenido: por eso las "sin texto" son las que hay de mas respecto del total
+            int paginas = pdf.getNumberOfPages();
+            return new Lectura(texto, paginas, paginas - lector.paginasConTexto(), "páginas");
         } catch (InvalidPasswordException ex) {
             throw new ArchivoNoProcesableException("El PDF está protegido con contraseña: sacale la protección y volvé a subirlo", ex);
         }
@@ -159,7 +176,7 @@ public class ExtractorTextoDocumentos implements ExtractorTexto {
     }
 
     // .pptx: el texto de cada diapositiva (cuadros de texto y tablas), con un rotulo "Diapositiva N" pegado al principio.
-    String leerPptx(Path archivo) throws IOException {
+    Lectura leerPptx(Path archivo) throws IOException {
         try (InputStream in = Files.newInputStream(archivo); XMLSlideShow pptx = new XMLSlideShow(in)) {
             return textoDeDiapositivas(pptx.getSlides());
         }
@@ -178,7 +195,7 @@ public class ExtractorTextoDocumentos implements ExtractorTexto {
     }
 
     // .ppt (PowerPoint viejo): igual que el .pptx, con la clase de POI para el formato viejo.
-    String leerPpt(Path archivo) throws IOException {
+    Lectura leerPpt(Path archivo) throws IOException {
         try (InputStream in = Files.newInputStream(archivo); HSLFSlideShow ppt = new HSLFSlideShow(in)) {
             return textoDeDiapositivas(ppt.getSlides());
         }
@@ -187,16 +204,80 @@ public class ExtractorTextoDocumentos implements ExtractorTexto {
     // ---- Ayudas -----------------------------------------------------------------------------------
 
     // Comun a .pptx y .ppt (las dos clases de POI comparten la interfaz Slide).
-    private String textoDeDiapositivas(List<? extends Slide<?, ?>> diapositivas) {
+    private Lectura textoDeDiapositivas(List<? extends Slide<?, ?>> diapositivas) {
         StringBuilder texto = new StringBuilder();
         int numero = 1;
+        int sinTexto = 0;
         for (Slide<?, ?> diapositiva : diapositivas) {
             // el rotulo va pegado al texto de su diapositiva (sin linea en blanco), para que nunca quede solo al final de un fragmento
             texto.append("Diapositiva ").append(numero++).append('\n');
+            int antes = texto.length();
             agregarFormas(texto, diapositiva.getShapes());
+            if (texto.substring(antes).strip().length() < MIN_CARACTERES_CON_TEXTO) {
+                sinTexto++; // una diapositiva que es solo una imagen (o casi sin texto)
+            }
             controlarTope(texto);
         }
-        return texto.toString();
+        return new Lectura(texto.toString(), diapositivas.size(), sinTexto, "diapositivas");
+    }
+
+    // ---- Aviso de paginas sin texto ---------------------------------------------------------------
+
+    // Lo que se leyo de un archivo: el texto y, si tiene paginas (PDF) o diapositivas (PowerPoint), cuantas hay y
+    // cuantas casi no tienen texto. En Word (.doc, .docx) no se cuenta: ahi las imagenes no reemplazan al texto.
+    record Lectura(String texto, int unidades, int sinTexto, String nombreUnidad) {
+        static Lectura soloTexto(String texto) {
+            return new Lectura(texto, 0, 0, "");
+        }
+    }
+
+    // Devuelve un aviso para la estudiante si una parte grande del archivo no tiene texto, o null si esta todo bien.
+    // Esas paginas son imagenes (por ejemplo un PDF de diapositivas escaneadas) y, como no se hace OCR, el asistente
+    // no las puede leer: solo va a poder responder con las que si tienen texto. Se avisa solo cuando es la MAYORIA del
+    // archivo: con un umbral menor saltaban falsas alarmas en presentaciones normales, donde muchas diapositivas son
+    // solo un titulo corto.
+    private static String avisoDePocoTexto(Lectura lectura) {
+        if (lectura.unidades() < MIN_UNIDADES_PARA_AVISAR
+            || lectura.sinTexto() < lectura.unidades() * PROPORCION_SIN_TEXTO_PARA_AVISAR) {
+            return null;
+        }
+        int conTexto = lectura.unidades() - lectura.sinTexto();
+        String que = lectura.nombreUnidad();
+        if (conTexto == 0) {
+            return "No se pudo leer el texto de ninguna de las " + lectura.unidades() + " " + que + ": parecen ser imágenes o casi no tienen texto, "
+                + "y el asistente no puede leerlas (no hay OCR). Probá con una versión del archivo que tenga texto.";
+        }
+        return "Solo se pudo leer el texto de " + conTexto + " de " + lectura.unidades() + " " + que + ": el resto parece ser imágenes o casi no tiene texto, "
+            + "y el asistente no puede leerlas (no hay OCR). Solo va a poder responder con lo que sí tiene texto.";
+    }
+
+    // Un PDFTextStripper (el lector de PDFBox) que ademas anota cuanto texto salio de cada pagina.
+    // Se usa en la misma pasada que lee el texto: el PDF no se recorre dos veces.
+    private static class LectorConConteo extends PDFTextStripper {
+
+        final List<Integer> caracteresPorPagina = new ArrayList<>();
+        private int enLaPaginaActual;
+
+        LectorConConteo() throws IOException {
+            super();
+        }
+
+        @Override
+        protected void writeString(String texto, List<TextPosition> posiciones) throws IOException {
+            enLaPaginaActual += texto.strip().length();
+            super.writeString(texto, posiciones);
+        }
+
+        @Override
+        protected void endPage(PDPage pagina) throws IOException {
+            caracteresPorPagina.add(enLaPaginaActual);
+            enLaPaginaActual = 0;
+            super.endPage(pagina);
+        }
+
+        int paginasConTexto() {
+            return (int) caracteresPorPagina.stream().filter(c -> c >= MIN_CARACTERES_CON_TEXTO).count();
+        }
     }
 
     // Una forma puede ser un cuadro de texto, una tabla o un grupo de formas (se entra en el grupo).

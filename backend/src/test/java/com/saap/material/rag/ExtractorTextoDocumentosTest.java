@@ -326,4 +326,76 @@ class ExtractorTextoDocumentosTest {
         assertThatThrownBy(() -> conTope.extraer(word, "apunte.docx")).isInstanceOf(ArchivoNoProcesableException.class);
         assertThatThrownBy(() -> conTope.extraer(slides, "clase.pptx")).isInstanceOf(ArchivoNoProcesableException.class);
     }
+
+    // ---- Aviso de paginas sin texto (PDF y PowerPoint que son imagenes) ------------------------------------
+
+    private static final String PAGINA_CON_TEXTO = "Esta pagina tiene bastante texto como para contar como leida";
+
+    // Un PDF con `conTexto` paginas con texto seguidas de `sinTexto` paginas en blanco (como una pagina que es una imagen).
+    private Path pdfConPaginas(int conTexto, int sinTexto) throws IOException {
+        String[] paginas = new String[conTexto + sinTexto];
+        for (int i = 0; i < paginas.length; i++) {
+            paginas[i] = i < conTexto ? PAGINA_CON_TEXTO : "";
+        }
+        return pdf("paginas.pdf", paginas);
+    }
+
+    @Test
+    void unPdfQueEsCasiTodoImagenAvisaCuantasPaginasSePudieronLeer() throws IOException {
+        TextoExtraido resultado = extractor.extraerConAviso(pdfConPaginas(2, 8), "clase.pdf");
+
+        assertThat(resultado.aviso()).contains("Solo se pudo leer el texto de 2 de 10 páginas").contains("no hay OCR");
+        assertThat(resultado.texto()).contains(PAGINA_CON_TEXTO); // el texto que si habia se conserva
+    }
+
+    @Test
+    void unPdfSinNingunaPaginaConTextoAvisaQueNoSePudoLeerNinguna() throws IOException {
+        TextoExtraido resultado = extractor.extraerConAviso(pdfConPaginas(0, 6), "escaneado.pdf");
+
+        assertThat(resultado.aviso()).contains("ninguna de las 6 páginas").contains("versión del archivo que tenga texto");
+    }
+
+    @Test
+    void unPdfConTextoEnTodasLasPaginasNoAvisa() throws IOException {
+        assertThat(extractor.extraerConAviso(pdfConPaginas(10, 0), "apunte.pdf").aviso()).isNull();
+    }
+
+    @Test
+    void unPdfConMenosDeLaMitadDePaginasSinTextoNoAvisa() throws IOException {
+        // 4 de 10 (40%): caso normal, por ejemplo una portada, una pagina de imagen y varias de titulo
+        assertThat(extractor.extraerConAviso(pdfConPaginas(6, 4), "apunte.pdf").aviso()).isNull();
+    }
+
+    @Test
+    void unPdfMuyCortoNoAvisaAunqueNoTengaTexto() throws IOException {
+        // con menos de 5 paginas no hay base para decir que "casi todo" es imagen
+        assertThat(extractor.extraerConAviso(pdfConPaginas(0, 3), "corto.pdf").aviso()).isNull();
+    }
+
+    @Test
+    void elAvisoNoCambiaElTextoQueDevuelveExtraer() throws IOException {
+        Path ruta = pdfConPaginas(3, 7);
+
+        assertThat(extractor.extraerConAviso(ruta, "clase.pdf").texto()).isEqualTo(extractor.extraer(ruta, "clase.pdf"));
+    }
+
+    @Test
+    void unaPresentacionCasiSinTextoAvisaPorDiapositivas() throws IOException {
+        Path ruta = carpeta.resolve("imagenes.pptx");
+        try (XMLSlideShow ppt = new XMLSlideShow(); OutputStream out = Files.newOutputStream(ruta)) {
+            ppt.createSlide().createTextBox().setText(PAGINA_CON_TEXTO);
+            for (int i = 0; i < 5; i++) {
+                ppt.createSlide(); // una diapositiva sin texto (en la practica, solo una imagen)
+            }
+            ppt.write(out);
+        }
+
+        assertThat(extractor.extraerConAviso(ruta, "imagenes.pptx").aviso())
+            .contains("Solo se pudo leer el texto de 1 de 6 diapositivas").contains("no hay OCR");
+    }
+
+    @Test
+    void unDocxNuncaAvisaDePaginasSinTexto() throws IOException {
+        assertThat(extractor.extraerConAviso(docx(), "apunte.docx").aviso()).isNull();
+    }
 }

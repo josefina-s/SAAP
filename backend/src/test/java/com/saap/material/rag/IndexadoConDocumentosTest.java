@@ -201,4 +201,33 @@ class IndexadoConDocumentosTest {
     private interface EscritorDeArchivo {
         void escribir(OutputStream out) throws IOException;
     }
+
+    @Test
+    void unPdfDeImagenesQuedaEnLaBibliotecaConElAvisoDeQueNoSePuedeLeer() throws IOException {
+        // 10 paginas: solo la primera tiene texto; las demas son como una pagina que es una imagen
+        subir("imagenes", "clase.pdf", out -> {
+            try (PDDocument doc = new PDDocument()) {
+                for (int i = 0; i < 10; i++) {
+                    PDPage pagina = new PDPage();
+                    doc.addPage(pagina);
+                    if (i == 0) {
+                        try (PDPageContentStream cs = new PDPageContentStream(doc, pagina)) {
+                            cs.beginText();
+                            cs.setFont(new PDType1Font(Standard14Fonts.FontName.HELVETICA), 12);
+                            cs.newLineAtOffset(50, 700);
+                            cs.showText("Esta pagina tiene bastante texto como para contar como leida");
+                            cs.endText();
+                        }
+                    }
+                }
+                doc.save(out);
+            }
+        });
+
+        MaterialResponse respuesta = indexador.agregarAlCorpus(USUARIO, "imagenes");
+
+        assertThat(respuesta.indexado()).isEqualTo("EN_CORPUS");
+        assertThat(respuesta.indexadoMotivo()).contains("Solo se pudo leer el texto de 1 de 10 páginas").contains("no hay OCR");
+        assertThat(corpus.contarDeMaterial(USUARIO, "imagenes")).isPositive();
+    }
 }

@@ -14,4 +14,10 @@ public interface ExtractorTexto {
     // Devuelve el texto del archivo (puede ser vacio, por ejemplo en un PDF escaneado).
     // Lanza ExtraccionTextoException si no se pudo leer.
     String extraer(Path archivo, String nombreOriginal);
+
+    // Igual que extraer, pero ademas puede devolver un aviso para la estudiante (por ejemplo, que muchas paginas del
+    // PDF son imagenes y no se pudieron leer). Por defecto no hay aviso: solo ExtractorTextoDocumentos lo calcula.
+    default TextoExtraido extraerConAviso(Path archivo, String nombreOriginal) {
+        return new TextoExtraido(extraer(archivo, nombreOriginal), null);
+    }
 }

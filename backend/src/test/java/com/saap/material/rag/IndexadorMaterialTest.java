@@ -59,7 +59,8 @@ class IndexadorMaterialTest {
     void preparar() {
         materialRepository = mock(MaterialRepository.class);
         corpus = new AlmacenVectorialEnMemoria();
-        extractor = mock(ExtractorTexto.class);
+        // CALLS_REAL_METHODS: extraerConAviso (metodo con cuerpo en la interfaz) llama a extraer, que si esta simulado
+        extractor = mock(ExtractorTexto.class, org.mockito.Mockito.CALLS_REAL_METHODS);
         when(extractor.soporta("txt")).thenReturn(true);
         when(extractor.soporta("pdf")).thenReturn(true);
         embeddings = new EmbeddingsSimulado();
@@ -413,5 +414,33 @@ class IndexadorMaterialTest {
 
         assertThat(corpus.buscar(USUARIO, null, pregunta, embeddings.modelo(), 5, 0.3)).isNotEmpty();
         assertThat(corpus.buscar(OTRO_USUARIO, null, pregunta, embeddings.modelo(), 5, 0.3)).isEmpty();
+    }
+
+    // ---- aviso de paginas sin texto ---------------------------------------------------------------
+
+    @Test
+    void siElExtractorAvisaElMaterialQuedaEnElCorpusConElAviso() throws IOException {
+        archivo("m1", "pdf");
+        String aviso = "Solo se pudo leer el texto de 2 de 10 páginas: el resto parece ser imágenes";
+        org.mockito.Mockito.doReturn(new TextoExtraido(TEXTO, aviso)).when(extractor).extraerConAviso(any(), any());
+
+        MaterialResponse respuesta = indexador.agregarAlCorpus(USUARIO, "m1");
+
+        assertThat(respuesta.indexado()).isEqualTo("EN_CORPUS");
+        assertThat(respuesta.indexadoMotivo()).isEqualTo(aviso);
+        assertThat(corpus.contarDeMaterial(USUARIO, "m1")).isEqualTo(1); // igual se agrega lo que si tenia texto
+    }
+
+    @Test
+    void alAgregarDeNuevoUnArchivoYaSinAvisoElAvisoDesaparece() throws IOException {
+        archivo("m1", "pdf");
+        org.mockito.Mockito.doReturn(new TextoExtraido(TEXTO, "aviso viejo")).when(extractor).extraerConAviso(any(), any());
+        indexador.agregarAlCorpus(USUARIO, "m1");
+        org.mockito.Mockito.doCallRealMethod().when(extractor).extraerConAviso(any(), any());
+
+        MaterialResponse respuesta = indexador.agregarAlCorpus(USUARIO, "m1");
+
+        assertThat(respuesta.indexado()).isEqualTo("EN_CORPUS");
+        assertThat(respuesta.indexadoMotivo()).isNull();
     }
 }

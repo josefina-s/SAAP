@@ -75,6 +75,10 @@ export default function PanelMaterial({ materias, materiaFija }) {
       const sinCorpus = materiales.filter((m) => m.archivo && m.indexado !== 'EN_CORPUS')
       if (sinCorpus.length === 0) {
         toast.success(materiales.length === 1 ? 'Se agregó a la biblioteca del asistente.' : 'Se agregaron a la biblioteca del asistente.')
+        // Archivos que quedaron en la biblioteca pero con partes que no se pudieron leer (por ejemplo, páginas que son imágenes)
+        materiales
+          .filter((m) => m.indexado === 'EN_CORPUS' && m.indexadoMotivo)
+          .forEach((m) => toast.warning(`«${m.titulo}»: ${m.indexadoMotivo}`, { duration: 12000 }))
       } else {
         toast.warning(
           sinCorpus[0].indexadoMotivo ||

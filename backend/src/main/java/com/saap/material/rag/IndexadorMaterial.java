@@ -108,7 +108,8 @@ public class IndexadorMaterial {
             }
 
             // 1. texto del archivo   2. fragmentos   3. un vector por fragmento
-            String texto = extractor.extraer(ruta, archivo.getNombreOriginal());
+            TextoExtraido extraido = extractor.extraerConAviso(ruta, archivo.getNombreOriginal());
+            String texto = extraido.texto();
             List<String> trozos = Fragmentador.fragmentar(texto);
             if (trozos.isEmpty()) {
                 return fallar(material, "No se encontro texto en el archivo (si es un PDF escaneado, es una imagen y no se puede leer)");
@@ -123,7 +124,8 @@ public class IndexadorMaterial {
             }
             almacenVectorial.borrarDeMaterial(material.getUsuarioId(), material.getId());
             almacenVectorial.guardar(fragmentos);
-            return guardarEstado(material, EstadoIndexado.EN_CORPUS, null, fragmentos.size());
+            // Si buena parte del archivo eran imagenes, el material queda en la biblioteca pero con un aviso para la estudiante
+            return guardarEstado(material, EstadoIndexado.EN_CORPUS, extraido.aviso(), fragmentos.size());
         } catch (CorpusNoDisponibleException ex) {
             // El corpus no responde: no es un problema del material. Queda como estaba y se avisa.
             guardarEstado(material, anterior == null ? EstadoIndexado.SIN_INDEXAR : anterior, motivoAnterior, fragmentosAnteriores);
