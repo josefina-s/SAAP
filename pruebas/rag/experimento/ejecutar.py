@@ -204,7 +204,7 @@ def cargar_textos(archivos, destino, regenerar):
     javac = str(Path(java_home) / "bin" / "javac") if java_home else shutil.which("javac")
     mvn = shutil.which("mvn")
     if not (java and javac and mvn):
-        sys.exit("Necesito java, javac y mvn en el PATH (o JAVA_HOME). Ver docs/ESTADO.md para el entorno.")
+        sys.exit("Necesito java, javac y mvn en el PATH (o JAVA_HOME). Hace falta Java 21 y Maven.")
     cp_archivo = CACHE / "classpath.txt"
     if not cp_archivo.exists():
         print("Calculando el classpath de Maven (una sola vez)...")

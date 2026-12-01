@@ -1,7 +1,7 @@
 # SAAP
 Sistema de Acompañamiento Académico Personalizado
 
-Proyecto de tesis de Ingeniería en Informática (Universidad del CEMA). Ver `CLAUDE.md` y `docs/` para la especificación completa.
+Proyecto de tesis de Ingeniería en Informática (Universidad del CEMA). Ver `docs/` para la especificación completa.
 
 ## Puesta en marcha
 

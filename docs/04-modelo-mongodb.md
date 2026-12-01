@@ -59,7 +59,7 @@ Ejemplo (archivo):
 
 ## Corpus de conocimiento (RAG): ya no es una colección de MongoDB
 
-Desde el 2026-11-20 (pedido del tutor) los fragmentos del material **no se guardan en MongoDB** sino en **Qdrant**, una base vectorial (Docker, `localhost:6333`), en una única colección `saap_corpus` (512 dimensiones, distancia coseno). La colección `fragmentos` de Mongo **deja de usarse**; los datos viejos se migran con `scripts/migrar_mongo_a_qdrant.py` (ver `12-plan-rag.md`, sección 9.5). MongoDB conserva solo los materiales (con su estado respecto del corpus) y las conversaciones.
+Los fragmentos del material **no se guardan en MongoDB** sino en **Qdrant**, una base vectorial (Docker, `localhost:6333`), en una única colección `saap_corpus` (512 dimensiones, distancia coseno). La colección `fragmentos` de Mongo **deja de usarse**; los datos viejos se migran con `scripts/migrar_mongo_a_qdrant.py`. MongoDB conserva solo los materiales (con su estado respecto del corpus) y las conversaciones.
 
 Cada **punto** de Qdrant tiene:
 

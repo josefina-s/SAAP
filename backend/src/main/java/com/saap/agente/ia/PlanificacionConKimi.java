@@ -21,7 +21,7 @@ import java.util.Map;
 
 // BORRADOR, SIN USAR: que Kimi CALCULE el plan en lugar del motor de planificacion.
 //
-// Decision tomada (ver docs/07-decisiones-y-pendientes.md, pendiente 1): el plan lo calcula
+// Decision tomada: el plan lo calcula
 // SIEMPRE el motor de planificacion y Kimi solo interpreta el pedido y lo explica. Esta clase
 // es la alternativa que se evaluo y se dejo escrita por si la autora quiere probarla. Todo el
 // codigo esta comentado a proposito: no se compila ni se ejecuta. Se verifico descomentandolo

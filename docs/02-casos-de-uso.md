@@ -243,7 +243,7 @@ Relación de extensión: CU-04A (replanificar a pedido) puede dispararse desde C
 
 **Postcondiciones de éxito:** plan activo construido o ajustado por conversación; la conversación queda en el historial. **De fallo:** no se modifica ningún plan; se informa el motivo y se ofrece una alternativa.
 
-**Información adicional:** criticidad media-alta. Pendiente de decidir en la Etapa 5 si el plan lo calcula Kimi o si Kimi interpreta el pedido y el motor de planificación calcula (ver `07-decisiones-y-pendientes.md`).
+**Información adicional:** criticidad media-alta. El plan lo calcula siempre el motor de planificación; Kimi solo interpreta el pedido y lo explica.
 
 **Endpoints:** `POST /api/agente/chat`.
 
