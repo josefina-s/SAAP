@@ -33,3 +33,12 @@ pruebas/rag/experimento/cache/
 __pycache__/
 .claude/settings.local.json
 pruebas/rag/experimento/corpus_extra/
+
+# Documentos de trabajo internos (quedan solo en la maquina de la autora)
+docs/ESTADO.md
+docs/07-decisiones-y-pendientes.md
+docs/06-plan-de-etapas.md
+docs/12-plan-rag.md
+docs/13-cambios-rag-qdrant.md
+docs/informe-planificador-actual.md
+CLAUDE.md
