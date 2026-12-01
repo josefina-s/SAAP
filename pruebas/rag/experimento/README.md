@@ -40,3 +40,9 @@ Necesita `SAAP_OPENAI_API_KEY` (variable de entorno o `.env`) y los archivos del
 
 Los dos reutilizan la caché de embeddings de `ejecutar.py` (hay que haber corrido antes `ejecutar.py --corpus-extra`), no llaman a OpenAI y no forman parte de la app. Resultados y conclusiones: `docs/12-plan-rag.md`, sección 13.6.
 
+
+## Qué no está en el repositorio y cómo reproducir la corrida con corpus ampliado
+- `corpus_extra/` (carpeta ignorada por git): son 14 documentos reales de la autora, usados como relleno sin preguntas para que el corpus tenga 21 materiales y 556 fragmentos en lugar de 7 y 216. **No se versionan** porque son material personal (64 MB). Los resultados de esas corridas sí están en `resultados/experimento-chunks_corpus-extra_*.md` y `.json`.
+- `cache/` (ignorada): textos extraídos y embeddings. Se regenera sola al correr el script; los embeddings se vuelven a pedir a OpenAI (necesita `SAAP_OPENAI_API_KEY`; `--estimar` informa el costo antes).
+- Para repetir la corrida con corpus ampliado en otra máquina: copiar PDF, Word o PowerPoint cualesquiera a `corpus_extra/` y correr `python ejecutar.py --corpus-extra`. El número de fragmentos y los resultados van a diferir de los publicados, porque dependen de qué documentos se usen. Sin esa carpeta, la corrida normal (sin `--corpus-extra`) usa solo los 7 materiales del examen y sigue funcionando.
+- Los 7 materiales del examen no están en el repositorio: el script los busca por su identificador en `uploads/` (archivos subidos a la app, también ignorada por git; si falta alguno, avisa «No encuentro en uploads/…»). En otra máquina hay que subir esos materiales a la app, o armar otro examen con materiales propios en `examen/examen.json`.
