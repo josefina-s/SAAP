@@ -1,0 +1,113 @@
+/*
+ * Sistema de diseño de SAAP: variables (colores, tipografía, radios, sombras).
+ * Todo el resto de los estilos usa estas variables, así que para cambiar el
+ * aspecto de la aplicación alcanza con modificar este archivo.
+ *
+ * El modo oscuro redefine solo los colores, con el atributo data-theme="dark"
+ * en <html> (lo maneja utils/tema.js).
+ */
+:root {
+  --fuente: 'Inter Variable', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+  /* Superficies y bordes */
+  --fondo: #f6f6fb;
+  --superficie: #ffffff;
+  --superficie-2: #f0f0f8;
+  --borde: #e7e7f1;
+  --borde-fuerte: #d5d5e5;
+
+  /* Texto */
+  --texto: #1d1e33;
+  --texto-suave: #5b5f7a;
+  --texto-tenue: #8a8ea6;
+
+  /* Color principal (indigo) */
+  --primario: #5557e6;
+  --primario-hover: #4647d1;
+  --primario-suave: #ececff;
+  --sobre-primario: #ffffff;
+
+  /* Estados */
+  --exito: #17935f;
+  --exito-suave: #e1f5ec;
+  --aviso: #b9690a;
+  --aviso-suave: #fff2dd;
+  --peligro: #d1384a;
+  --peligro-suave: #fde8eb;
+  --info: #2b78de;
+  --info-suave: #e5effd;
+
+  /* El tomate del pomodoro */
+  --tomate: #e5484d;
+
+  /* Forma */
+  --radio-s: 8px;
+  --radio-m: 12px;
+  --radio-l: 18px;
+  --radio-pildora: 999px;
+
+  /* Sombras suaves */
+  --sombra-s: 0 1px 2px rgba(29, 30, 51, 0.06), 0 1px 3px rgba(29, 30, 51, 0.05);
+  --sombra-m: 0 4px 14px rgba(29, 30, 51, 0.08), 0 2px 4px rgba(29, 30, 51, 0.04);
+  --sombra-l: 0 18px 40px rgba(29, 30, 51, 0.16);
+
+  /* Colores de las materias: cada materia usa uno (ver utils/colores.js) */
+  --materia-0: #5557e6;
+  --materia-1: #0f9d9a;
+  --materia-2: #e5812d;
+  --materia-3: #d23f95;
+  --materia-4: #2b78de;
+  --materia-5: #6f9a14;
+  --materia-6: #8a55f0;
+  --materia-7: #d19a00;
+
+  /* Graficos: la serie principal usa el color primario; lo "de contexto" (por ejemplo
+     lo planificado) va en un gris azulado, y las lineas de la grilla son hairlines. */
+  --grafico-neutro: #8f93b0;
+
+  --alto-cabecera: 64px;
+  --alto-nav-inferior: 64px;
+
+  color-scheme: light;
+}
+
+:root[data-theme='dark'] {
+  --fondo: #11121c;
+  --superficie: #1a1b29;
+  --superficie-2: #232436;
+  --borde: #2b2d42;
+  --borde-fuerte: #3a3c56;
+
+  --texto: #eceef8;
+  --texto-suave: #aeb2cc;
+  --texto-tenue: #7f84a3;
+
+  --primario: #8588ff;
+  --primario-hover: #9a9cff;
+  --primario-suave: #25264a;
+  --sobre-primario: #12132a;
+
+  --exito: #3ec98c;
+  --exito-suave: #15332a;
+  --aviso: #f0a64a;
+  --aviso-suave: #382a14;
+  --peligro: #ff6b7d;
+  --peligro-suave: #3a1c24;
+  --info: #6aa5f5;
+  --info-suave: #172a45;
+
+  --tomate: #ff6368;
+
+  --grafico-neutro: #6b6f92;
+
+  /* El naranja y el ambar de las materias, un paso mas oscuros en el tema oscuro:
+     asi pasan la validacion de paleta categorica (banda de luminosidad) sobre la superficie oscura */
+  --materia-2: #d9731a;
+  --materia-7: #b98600;
+
+  --sombra-s: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --sombra-m: 0 4px 14px rgba(0, 0, 0, 0.35);
+  --sombra-l: 0 18px 40px rgba(0, 0, 0, 0.55);
+
+  color-scheme: dark;
+}

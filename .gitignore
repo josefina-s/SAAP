@@ -1,0 +1,34 @@
+# Entorno
+.env
+
+# Backend (Maven / Java)
+backend/target/
+backend/.mvn/wrapper/maven-wrapper.jar
+*.class
+*.jar
+!backend/.mvn/wrapper/maven-wrapper.jar
+
+# Frontend (Node / Vite)
+frontend/node_modules/
+frontend/dist/
+
+# Archivos subidos por los usuarios
+uploads/*
+!uploads/.gitkeep
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Experimento de chunks: cache de textos y embeddings (se regenera)
+pruebas/rag/experimento/cache/
+
+# Registros locales, basura de Python y configuracion local de Claude Code
+*.log
+__pycache__/
+.claude/settings.local.json

@@ -1,0 +1,131 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: saap-backend
+
+  # Variables locales (API key de Kimi, etc.): si existe un archivo .env se lee al arrancar.
+  # Se busca en la carpeta actual y en la de arriba (el backend se ejecuta desde backend/).
+  # No es obligatorio que exista; las variables de entorno del sistema tambien funcionan.
+  config:
+    import: optional:file:./.env[.properties],optional:file:../.env[.properties]
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/${POSTGRES_DB:saap}
+    username: ${POSTGRES_USER:saap}
+    password: ${POSTGRES_PASSWORD:saap}
+
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+
+  jpa:
+    hibernate:
+      # El esquema lo crea unicamente Flyway (V1__esquema_inicial.sql). Nunca ddl-auto.
+      ddl-auto: validate
+    open-in-view: false
+
+  data:
+    mongodb:
+      uri: ${MONGO_URI:mongodb://localhost:27017/saap}
+      # Crea los indices declarados en los documentos (materiales, conversaciones)
+      auto-index-creation: true
+
+  # Tope duro del servidor para lo que se sube. El maximo real (configurable, con un mensaje
+  # claro para el estudiante) es saap.material.tamanio-maximo-mb.
+  servlet:
+    multipart:
+      max-file-size: 100MB
+      max-request-size: 100MB
+
+saap:
+  jwt:
+    secret: ${SAAP_JWT_SECRET:clave-de-desarrollo-cambiar-en-produccion}
+    expiracion-minutos: 720
+  uploads:
+    # El backend se ejecuta desde backend/, por eso ../uploads es la carpeta uploads/ de la raiz del repo.
+    dir: ${SAAP_UPLOADS_DIR:../uploads}
+  # Material de estudio (CU-08): tamano maximo de un archivo, en MB.
+  material:
+    tamanio-maximo-mb: ${SAAP_MATERIAL_MAX_MB:25}
+  # Motor de planificacion (CU-03 y CU-04). Calculo puro, sin IA. Ajustar estos valores cambia
+  # los planes que se generan; el significado de cada uno esta en ConfiguracionMotor.
+  planificador:
+    horas-base-unidad: 6            # horas para estudiar una unidad de dificultad media sin avance
+    factor-dificultad-min: 0.8      # multiplicador con dificultad 1 (crece de forma lineal)
+    factor-dificultad-max: 1.4      # multiplicador con dificultad 5 (sin dificultad: 1.0)
+    repaso-final-dias: 2            # ultimos dias antes de un examen dedicados a repasar
+    repaso-proporcion: 0.2          # parte del trabajo de cada unidad que es repaso (20 %)
+    max-materias-por-dia: 3
+    sesion-minima-min: 30
+    sesion-maxima-min: 120
+    umbral-ajustado: 0.85           # sobre este uso del tiempo disponible el plan queda "ajustado"
+    sesiones-semana-min: 2          # plan por aprendizaje: veces por semana que se estudia cada materia
+    sesiones-semana-max: 3
+    repaso-unidad-dias-1: 3         # dias despues de estudiar una unidad en que se hace su primer repaso corto
+    repaso-unidad-dias-2: 10        # ... y el segundo
+    repaso-min-minutos: 20          # duracion de los repasos cortos (el primero dura el maximo)
+    repaso-max-minutos: 30
+    periodo-aprendizaje-dias: 28    # largo del plan por aprendizaje si no se indica fecha de fin
+    horizonte-max-dias: 120         # el plan no mira mas lejos que esto
+    congelamiento-horas: 2          # al replanificar, lo que empieza dentro de estas horas (o ya empezo) no se mueve
+    cumplido-max-sesion-min: 240    # una sesion real cuenta como maximo estos minutos al calcular lo ya estudiado
+  # Replanificacion automatica (Fase B): si el plan se desvia, se recalcula solo. La decision la toma
+  # DetectorDesvio (sin IA); el significado de cada valor esta ahi.
+  replanificacion-automatica:
+    # Cuando corre el scheduler (cron de Spring). A las hh:30, para que el barrido llegue despues del seguimiento de las hh:00.
+    cron: ${SAAP_REPLANIFICACION_CRON:0 30 * * * *}
+    habilitada: true                # interruptor general: apagada no corre el scheduler, ni el chequeo al abrir la app, ni el barrido
+    ventana-dias: 3                 # dias cerrados anteriores a hoy que se miran
+    umbral-incumplimiento: 0.30     # proporcion de minutos incumplidos a partir de la cual se replanifica
+    minimo-actividades: 2           # hacen falta al menos estas actividades planificadas en la ventana...
+    minimo-minutos: 60              # ...o al menos estos minutos planificados
+    max-por-dia: 1                  # replanificaciones automaticas por dia y por usuario
+  # Pantalla "Progreso del plan" (Fase C): umbrales del estado general (proporcion de lo planificado hasta hoy que se cumplio).
+  progreso:
+    umbral-al-dia: 0.90             # desde aca: "Al dia"
+    umbral-algo-atrasado: 0.70      # desde aca hasta el anterior: "Algo atrasado"; por debajo: "Atrasado"
+    actividades-recientes: 10       # cuantas actividades se muestran en "Actividad reciente"
+  # Agente de IA (Etapa 5). Todo acceso a la IA pasa por la interfaz AgenteIA.
+  #   proveedor: kimi (la API real de Moonshot) o simulado (asistente de reglas, sin IA).
+  agente:
+    proveedor: ${SAAP_AGENTE_PROVEEDOR:kimi}
+  # Datos de la API de Kimi, confirmados en la documentacion oficial (platform.kimi.ai):
+  # endpoint POST {base-url}/chat/completions, autenticacion con "Authorization: Bearer <key>".
+  # Si base-url o modelo vienen vacios, se usan los valores por defecto de ConfiguracionKimi.
+  kimi:
+    api-key: ${SAAP_KIMI_API_KEY:}
+    base-url: ${SAAP_KIMI_BASE_URL:}
+    modelo: ${SAAP_KIMI_MODEL:}
+    timeout-conexion-segundos: 5
+    timeout-lectura-segundos: 60   # kimi-k3 razona: con la API real llegó a tardar 31 s en una respuesta
+  # RAG (ver docs/12-plan-rag.md): busqueda en el material del estudiante con embeddings.
+  #   embeddings: openai (text-embedding-3-small, el real) o simulado (sin red ni API key).
+  #   vectores: donde se guarda el corpus de conocimiento (los fragmentos con su vector):
+  #     qdrant (base vectorial real, con docker compose) o memoria (sin red; arranca vacio y se pierde al reiniciar).
+  vectores: ${SAAP_VECTORES:qdrant}
+  qdrant:
+    url: ${SAAP_QDRANT_URL:http://localhost:6333}
+    coleccion: ${SAAP_QDRANT_COLECCION:saap_corpus}
+    dimensiones: 512               # tiene que coincidir con saap.openai.dimensiones
+    timeout-conexion-segundos: 3
+    timeout-lectura-segundos: 15
+  rag:
+    embeddings: ${SAAP_RAG_EMBEDDINGS:openai}
+    fragmentos-por-consulta: 5
+    umbral-similitud: 0.30
+  openai:
+    api-key: ${SAAP_OPENAI_API_KEY:}
+    base-url: ${SAAP_OPENAI_BASE_URL:}
+    modelo: ${SAAP_OPENAI_EMBEDDINGS_MODEL:}
+    dimensiones: 512
+    timeout-conexion-segundos: 5
+    timeout-lectura-segundos: 30
+  # Agente de seguimiento (CU-06): proceso programado que busca desvios y genera alertas.
+  seguimiento:
+    habilitado: ${SAAP_SEGUIMIENTO_HABILITADO:true}
+    # Cada hora, en punto (formato cron de Spring: segundo minuto hora dia mes dia-de-semana)
+    cron: ${SAAP_SEGUIMIENTO_CRON:0 0 * * * *}
+    # Cantidad de sesiones vencidas sin cumplir a partir de la cual se avisa
+    umbral-sesiones-vencidas: 2

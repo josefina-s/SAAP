@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="SAAP">
+  <title>SAAP</title>
+  <defs>
+    <linearGradient id="fondo" x1="8" y1="2" x2="56" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8c8ff8"/>
+      <stop offset="1" stop-color="#4747d6"/>
+    </linearGradient>
+    <linearGradient id="brillo" x1="32" y1="0" x2="32" y2="34" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" stop-opacity=".30"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="tilde" x1="22" y1="34" x2="43" y2="47" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5557e6"/>
+      <stop offset="1" stop-color="#12b5a2"/>
+    </linearGradient>
+    <clipPath id="recorte"><rect width="64" height="64" rx="16"/></clipPath>
+  </defs>
+  <!-- fondo redondeado con degradé y un brillo suave arriba -->
+  <rect width="64" height="64" rx="16" fill="url(#fondo)"/>
+  <g clip-path="url(#recorte)"><rect width="64" height="34" fill="url(#brillo)"/></g>
+  <!-- el planificador: una hoja de calendario con su franja superior y las dos anillas -->
+  <rect x="12" y="16" width="40" height="37" rx="8" fill="#fff"/>
+  <path d="M12 24a8 8 0 0 1 8-8h24a8 8 0 0 1 8 8v5H12z" fill="#dcddff"/>
+  <rect x="20.2" y="10.2" width="6" height="12" rx="3" fill="#fff" stroke="#6264ea" stroke-width="1.6"/>
+  <rect x="37.8" y="10.2" width="6" height="12" rx="3" fill="#fff" stroke="#6264ea" stroke-width="1.6"/>
+  <!-- la tarea cumplida -->
+  <path d="M22.5 40.5l6.5 6.5L42 34" fill="none" stroke="url(#tilde)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

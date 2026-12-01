@@ -1,0 +1,850 @@
+/* Componentes reutilizables: botones, tarjetas, etiquetas, avisos, diálogos... */
+
+/* ---- Botones ------------------------------------------------------------ */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 42px;
+  padding: 0 18px;
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+  border: 1px solid transparent;
+  border-radius: var(--radio-m);
+  transition: background 0.15s, border-color 0.15s, box-shadow 0.15s, transform 0.1s;
+}
+
+.btn:hover {
+  text-decoration: none;
+}
+
+.btn:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.btn:disabled {
+  opacity: 0.55;
+}
+
+.btn-primario {
+  color: var(--sobre-primario);
+  background: var(--primario);
+  box-shadow: 0 2px 8px color-mix(in srgb, var(--primario) 35%, transparent);
+}
+
+.btn-primario:hover:not(:disabled) {
+  background: var(--primario-hover);
+}
+
+.btn-secundario {
+  color: var(--texto);
+  background: var(--superficie);
+  border-color: var(--borde-fuerte);
+}
+
+.btn-secundario:hover:not(:disabled) {
+  background: var(--superficie-2);
+}
+
+.btn-fantasma {
+  color: var(--texto-suave);
+  background: transparent;
+}
+
+.btn-fantasma:hover:not(:disabled) {
+  color: var(--texto);
+  background: var(--superficie-2);
+}
+
+.btn-peligro {
+  color: var(--peligro);
+  background: var(--peligro-suave);
+}
+
+.btn-peligro:hover:not(:disabled) {
+  background: color-mix(in srgb, var(--peligro) 20%, var(--superficie));
+}
+
+.btn-s {
+  min-height: 32px;
+  padding: 0 12px;
+  font-size: 0.85rem;
+  border-radius: var(--radio-s);
+}
+
+.btn-l {
+  min-height: 50px;
+  padding: 0 26px;
+  font-size: 1.02rem;
+}
+
+.btn-icono {
+  padding: 0;
+  width: 42px;
+}
+
+.btn-icono.btn-s {
+  width: 32px;
+}
+
+.girar {
+  animation: girar 0.8s linear infinite;
+}
+
+@keyframes girar {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ---- Tarjetas ----------------------------------------------------------- */
+
+.tarjeta {
+  background: var(--superficie);
+  border: 1px solid var(--borde);
+  border-radius: var(--radio-l);
+  box-shadow: var(--sombra-s);
+  padding: 22px;
+  min-width: 0;
+}
+
+.tarjeta-cabecera {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.tarjeta-titulo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.tarjeta-titulo .icono-titulo {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  color: var(--primario);
+  background: var(--primario-suave);
+  flex: none;
+}
+
+.tarjeta-cabecera p {
+  margin-top: 2px;
+  font-size: 0.88rem;
+  color: var(--texto-suave);
+}
+
+.tarjeta-enlace {
+  display: block;
+  color: inherit;
+  transition: transform 0.15s, box-shadow 0.15s, border-color 0.15s;
+}
+
+.tarjeta-enlace:hover {
+  text-decoration: none;
+  transform: translateY(-2px);
+  border-color: var(--borde-fuerte);
+  box-shadow: var(--sombra-m);
+}
+
+/* Cifra destacada (por ejemplo, horas por día) */
+.cifra {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 16px 18px;
+  background: var(--superficie);
+  border: 1px solid var(--borde);
+  border-radius: var(--radio-m);
+}
+
+.cifra-valor {
+  font-size: 1.55rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+}
+
+.cifra-etiqueta {
+  font-size: 0.82rem;
+  color: var(--texto-suave);
+}
+
+/* ---- Etiquetas ---------------------------------------------------------- */
+
+.etiqueta {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 10px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  line-height: 1.4;
+  border-radius: var(--radio-pildora);
+  white-space: nowrap;
+}
+
+.etiqueta-neutro {
+  color: var(--texto-suave);
+  background: var(--superficie-2);
+}
+
+.etiqueta-primario {
+  color: var(--primario);
+  background: var(--primario-suave);
+}
+
+.etiqueta-exito {
+  color: var(--exito);
+  background: var(--exito-suave);
+}
+
+.etiqueta-aviso {
+  color: var(--aviso);
+  background: var(--aviso-suave);
+}
+
+.etiqueta-peligro {
+  color: var(--peligro);
+  background: var(--peligro-suave);
+}
+
+.etiqueta-info {
+  color: var(--info);
+  background: var(--info-suave);
+}
+
+/* ---- Avisos ------------------------------------------------------------- */
+
+.aviso {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px 16px;
+  border: 1px solid;
+  border-radius: var(--radio-m);
+  font-size: 0.92rem;
+}
+
+.aviso > svg {
+  flex: none;
+  margin-top: 2px;
+}
+
+.aviso-cuerpo {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.aviso-cuerpo ul {
+  list-style: disc;
+  padding-left: 18px;
+}
+
+.aviso-error {
+  color: var(--peligro);
+  background: var(--peligro-suave);
+  border-color: color-mix(in srgb, var(--peligro) 35%, transparent);
+}
+
+.aviso-exito {
+  color: var(--exito);
+  background: var(--exito-suave);
+  border-color: color-mix(in srgb, var(--exito) 35%, transparent);
+}
+
+.aviso-aviso {
+  color: var(--aviso);
+  background: var(--aviso-suave);
+  border-color: color-mix(in srgb, var(--aviso) 35%, transparent);
+}
+
+.aviso-info {
+  color: var(--info);
+  background: var(--info-suave);
+  border-color: color-mix(in srgb, var(--info) 35%, transparent);
+}
+
+.aviso a {
+  font-weight: 600;
+  color: inherit;
+  text-decoration: underline;
+}
+
+/* ---- Campos ------------------------------------------------------------- */
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+  font-size: 0.9rem;
+}
+
+.campo-etiqueta {
+  font-weight: 600;
+  color: var(--texto);
+}
+
+.campo-control {
+  position: relative;
+  display: block;
+}
+
+.campo-control.con-icono input {
+  padding-left: 40px;
+}
+
+.campo-icono {
+  position: absolute;
+  top: 50%;
+  left: 13px;
+  transform: translateY(-50%);
+  color: var(--texto-tenue);
+  pointer-events: none;
+}
+
+.campo-accion {
+  position: absolute;
+  top: 50%;
+  right: 6px;
+  transform: translateY(-50%);
+}
+
+.campo-ayuda {
+  font-size: 0.8rem;
+  color: var(--texto-tenue);
+}
+
+.formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.campos-linea {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 12px;
+  align-items: end;
+}
+
+/* Casilla (Radix Checkbox) y su texto. Marcada, lleva el degradé y la tilde del logo. */
+.casilla {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 28px;
+  cursor: pointer;
+  font-size: 0.92rem;
+}
+
+.casilla-caja {
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  flex: none;
+  padding: 0;
+  background: var(--superficie);
+  border: 2px solid var(--borde-fuerte);
+  border-radius: 8px;
+  transition: background 0.15s, border-color 0.15s, box-shadow 0.15s, transform 0.15s;
+}
+
+.casilla:hover .casilla-caja {
+  border-color: var(--primario);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--primario) 14%, transparent);
+}
+
+.casilla-caja:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--primario) 30%, transparent);
+}
+
+.casilla-caja[data-state='checked'] {
+  background: linear-gradient(135deg, #8c8ff8, #4747d6);
+  border-color: transparent;
+  box-shadow: 0 2px 6px color-mix(in srgb, #4747d6 38%, transparent);
+}
+
+.casilla-tilde {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 100%;
+}
+
+.casilla-tilde svg {
+  width: 16px;
+  height: 15px;
+  fill: none;
+  stroke: #fff;
+  stroke-width: 6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 48;
+  animation: dibujar-tilde 0.22s ease-out both;
+}
+
+@keyframes dibujar-tilde {
+  from {
+    stroke-dashoffset: 48;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .casilla-tilde svg {
+    animation: none;
+  }
+}
+
+/* Interruptor (Radix Switch) */
+.interruptor {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  font-size: 0.92rem;
+  font-weight: 550;
+}
+
+.interruptor-pista {
+  position: relative;
+  flex: none;
+  width: 40px;
+  height: 24px;
+  padding: 0;
+  background: var(--borde-fuerte);
+  border: none;
+  border-radius: var(--radio-pildora);
+  transition: background 0.2s;
+}
+
+.interruptor-pista[data-state='checked'] {
+  background: var(--primario);
+}
+
+.interruptor-bolita {
+  display: block;
+  width: 18px;
+  height: 18px;
+  background: #fff;
+  border-radius: 50%;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+  transform: translateX(3px);
+  transition: transform 0.2s;
+}
+
+.interruptor-bolita[data-state='checked'] {
+  transform: translateX(19px);
+}
+
+/* ---- Selector segmentado (Radix ToggleGroup) ---------------------------- */
+
+.segmentado {
+  display: inline-flex;
+  padding: 4px;
+  gap: 4px;
+  background: var(--superficie-2);
+  border-radius: var(--radio-m);
+}
+
+.segmentado-opcion {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 38px;
+  padding: 0 16px;
+  font-weight: 600;
+  color: var(--texto-suave);
+  background: transparent;
+  border: none;
+  border-radius: var(--radio-s);
+  transition: background 0.15s, color 0.15s, box-shadow 0.15s;
+}
+
+.segmentado-opcion:hover {
+  color: var(--texto);
+}
+
+.segmentado-opcion[data-state='on'] {
+  color: var(--primario);
+  background: var(--superficie);
+  box-shadow: var(--sombra-s);
+}
+
+/* Opciones en tarjetas grandes (por ejemplo, el tipo de plan) */
+.opciones {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 12px;
+}
+
+.opcion-tarjeta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  padding: 16px;
+  text-align: left;
+  color: var(--texto);
+  background: var(--superficie);
+  border: 1.5px solid var(--borde);
+  border-radius: var(--radio-m);
+  transition: border-color 0.15s, background 0.15s, box-shadow 0.15s;
+}
+
+.opcion-tarjeta:hover {
+  border-color: var(--borde-fuerte);
+}
+
+.opcion-tarjeta[data-state='on'] {
+  border-color: var(--primario);
+  background: var(--primario-suave);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--primario) 18%, transparent);
+}
+
+.opcion-tarjeta strong {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.opcion-tarjeta span {
+  font-size: 0.86rem;
+  color: var(--texto-suave);
+}
+
+/* ---- Pestañas (Radix Tabs) ---------------------------------------------- */
+
+.pestanas-lista {
+  display: inline-flex;
+  gap: 4px;
+  padding: 4px;
+  background: var(--superficie-2);
+  border-radius: var(--radio-m);
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.pestana {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 38px;
+  padding: 0 16px;
+  font-weight: 600;
+  white-space: nowrap;
+  color: var(--texto-suave);
+  background: transparent;
+  border: none;
+  border-radius: var(--radio-s);
+  transition: background 0.15s, color 0.15s;
+}
+
+.pestana:hover {
+  color: var(--texto);
+}
+
+.pestana[data-state='active'] {
+  color: var(--primario);
+  background: var(--superficie);
+  box-shadow: var(--sombra-s);
+}
+
+.pestana-panel {
+  margin-top: 20px;
+}
+
+/* ---- Progreso (Radix Progress) ------------------------------------------ */
+
+.progreso {
+  position: relative;
+  height: 8px;
+  overflow: hidden;
+  background: var(--superficie-2);
+  border-radius: var(--radio-pildora);
+}
+
+.progreso-barra {
+  height: 100%;
+  width: 100%;
+  background: var(--color-progreso, var(--primario));
+  border-radius: var(--radio-pildora);
+  transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* ---- Estado vacío y carga ----------------------------------------------- */
+
+.estado-vacio {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 40px 20px;
+  text-align: center;
+  background: var(--superficie);
+  border: 1.5px dashed var(--borde-fuerte);
+  border-radius: var(--radio-l);
+}
+
+.estado-vacio-icono {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  margin-bottom: 4px;
+  font-size: 1.6rem;
+  color: var(--primario);
+  background: var(--primario-suave);
+  border-radius: 50%;
+}
+
+.estado-vacio p {
+  max-width: 420px;
+  color: var(--texto-suave);
+}
+
+.esqueleto {
+  height: 16px;
+  background: linear-gradient(90deg, var(--superficie-2) 25%, var(--borde) 50%, var(--superficie-2) 75%);
+  background-size: 200% 100%;
+  border-radius: var(--radio-s);
+  animation: brillo 1.4s ease-in-out infinite;
+}
+
+@keyframes brillo {
+  from {
+    background-position: 200% 0;
+  }
+  to {
+    background-position: -200% 0;
+  }
+}
+
+/* ---- Diálogos (Radix Dialog) -------------------------------------------- */
+
+.dialogo-fondo {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  background: rgba(14, 15, 30, 0.5);
+  backdrop-filter: blur(2px);
+  animation: aparecer 0.15s ease-out;
+}
+
+.dialogo {
+  position: fixed;
+  z-index: 51;
+  top: 50%;
+  left: 50%;
+  width: min(92vw, var(--ancho-dialogo, 520px));
+  max-height: 88svh;
+  overflow-y: auto;
+  padding: 26px;
+  background: var(--superficie);
+  border: 1px solid var(--borde);
+  border-radius: var(--radio-l);
+  box-shadow: var(--sombra-l);
+  transform: translate(-50%, -50%);
+  animation: aparecer-dialogo 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.dialogo-titulo {
+  margin: 0 32px 6px 0;
+  font-size: 1.2rem;
+}
+
+.dialogo-descripcion {
+  margin-bottom: 18px;
+  color: var(--texto-suave);
+  font-size: 0.92rem;
+}
+
+.dialogo-cerrar {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  color: var(--texto-suave);
+  background: transparent;
+  border: none;
+  border-radius: var(--radio-s);
+}
+
+.dialogo-cerrar:hover {
+  background: var(--superficie-2);
+  color: var(--texto);
+}
+
+.dialogo-acciones {
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+@keyframes aparecer {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes aparecer-dialogo {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -47%) scale(0.97);
+  }
+}
+
+/* ---- Menú desplegable (Radix DropdownMenu) y tooltips ------------------- */
+
+.menu {
+  z-index: 60;
+  min-width: 200px;
+  padding: 6px;
+  background: var(--superficie);
+  border: 1px solid var(--borde);
+  border-radius: var(--radio-m);
+  box-shadow: var(--sombra-m);
+  animation: aparecer 0.12s ease-out;
+}
+
+.menu-cabecera {
+  padding: 8px 10px 10px;
+  border-bottom: 1px solid var(--borde);
+  margin-bottom: 6px;
+}
+
+.menu-cabecera small {
+  display: block;
+}
+
+.menu-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 10px;
+  font-size: 0.92rem;
+  color: var(--texto);
+  border-radius: var(--radio-s);
+  cursor: pointer;
+  outline: none;
+}
+
+.menu-item[data-highlighted] {
+  background: var(--superficie-2);
+}
+
+.avatar {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  font-weight: 700;
+  color: var(--sobre-primario);
+  background: var(--primario);
+  border: none;
+  border-radius: 50%;
+}
+
+.pista {
+  z-index: 70;
+  padding: 6px 10px;
+  font-size: 0.8rem;
+  color: var(--superficie);
+  background: var(--texto);
+  border-radius: var(--radio-s);
+  animation: aparecer 0.12s ease-out;
+}
+
+/* ---- Estrellas (valoración) --------------------------------------------- */
+
+.estrellas {
+  display: inline-flex;
+  gap: 6px;
+}
+
+.estrella {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  color: var(--borde-fuerte);
+  background: transparent;
+  border: none;
+  border-radius: var(--radio-m);
+  transition: color 0.15s, transform 0.15s, background 0.15s;
+}
+
+.estrella:hover {
+  transform: scale(1.12);
+  background: var(--superficie-2);
+}
+
+.estrella.llena {
+  color: #f5b301;
+}
+
+.estrella.llena svg {
+  fill: currentColor;
+}
+
+/* ---- Avisos emergentes (sonner) ----------------------------------------- */
+
+[data-sonner-toaster] {
+  font-family: var(--fuente) !important;
+}
+
+/* ---- Insignia de materia (iniciales con el color de la materia) --------- */
+
+.materia-0 { --mc: var(--materia-0); }
+.materia-1 { --mc: var(--materia-1); }
+.materia-2 { --mc: var(--materia-2); }
+.materia-3 { --mc: var(--materia-3); }
+.materia-4 { --mc: var(--materia-4); }
+.materia-5 { --mc: var(--materia-5); }
+.materia-6 { --mc: var(--materia-6); }
+.materia-7 { --mc: var(--materia-7); }
+
+.insignia-materia {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 44px;
+  height: 44px;
+  font-size: 0.95rem;
+  font-weight: 750;
+  letter-spacing: 0.02em;
+  color: var(--mc);
+  background: color-mix(in srgb, var(--mc) 16%, var(--superficie));
+  border-radius: 13px;
+}
+
+.punto-materia {
+  display: inline-block;
+  flex: none;
+  width: 10px;
+  height: 10px;
+  background: var(--mc);
+  border-radius: 50%;
+}

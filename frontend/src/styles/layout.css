@@ -1,0 +1,323 @@
+/* Estructura de la aplicación: cabecera, navegación y contenedores. */
+
+.app {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ---- Cabecera ----------------------------------------------------------- */
+
+.cabecera {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  height: var(--alto-cabecera);
+  background: color-mix(in srgb, var(--superficie) 88%, transparent);
+  backdrop-filter: saturate(1.4) blur(10px);
+  border-bottom: 1px solid var(--borde);
+}
+
+.cabecera-interior {
+  height: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.marca {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 750;
+  font-size: 1.15rem;
+  letter-spacing: -0.02em;
+  color: var(--texto);
+}
+
+.marca:hover {
+  text-decoration: none;
+}
+
+.marca-logo {
+  display: block;
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px color-mix(in srgb, var(--primario) 38%, transparent);
+}
+
+.navegacion {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.nav-enlace {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border-radius: var(--radio-pildora);
+  font-weight: 550;
+  color: var(--texto-suave);
+  transition: background 0.15s, color 0.15s;
+}
+
+.nav-enlace:hover {
+  background: var(--superficie-2);
+  color: var(--texto);
+  text-decoration: none;
+}
+
+.nav-enlace.active {
+  background: var(--primario-suave);
+  color: var(--primario);
+}
+
+.cabecera-acciones {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Navegación inferior: solo en pantallas chicas */
+.nav-inferior {
+  display: none;
+}
+
+/* ---- Contenido ---------------------------------------------------------- */
+
+.contenido {
+  flex: 1;
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 28px 20px 56px;
+}
+
+.pagina {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.pagina-encabezado {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+}
+
+.pagina-encabezado p {
+  margin-top: 4px;
+  color: var(--texto-suave);
+}
+
+.pagina-acciones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+/* ---- Utilidades de disposición ----------------------------------------- */
+
+.pila {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.pila-s {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.fila {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.fila-separada {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.rejilla-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.rejilla-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.rejilla-4 {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.rejilla-auto {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.texto-suave {
+  color: var(--texto-suave);
+}
+
+.texto-tenue {
+  color: var(--texto-tenue);
+}
+
+.numero {
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---- Pantallas chicas --------------------------------------------------- */
+
+/* Con 8 secciones la cabecera no entra en pantallas medianas: las secciones que no estan
+   abiertas muestran solo el icono (el nombre queda para lectores de pantalla y como tooltip). */
+@media (max-width: 1400px) {
+  .navegacion .nav-enlace:not(.active) {
+    padding: 8px 11px;
+  }
+
+  .navegacion .nav-enlace:not(.active) span {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 860px) {
+  .navegacion .nav-enlace:not(.active) {
+    padding: 8px 8px;
+  }
+
+  .rejilla-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .rejilla-3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 720px) {
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  .cabecera-interior {
+    padding: 0 16px;
+  }
+
+  /* La navegación pasa abajo, como en una app del celular */
+  .cabecera .navegacion {
+    display: none;
+  }
+
+  .nav-inferior {
+    position: fixed;
+    inset: auto 0 0 0;
+    z-index: 30;
+    height: var(--alto-nav-inferior);
+    display: flex;
+    justify-content: space-around;
+    align-items: stretch;
+    padding: 0 4px env(safe-area-inset-bottom);
+    background: color-mix(in srgb, var(--superficie) 94%, transparent);
+    backdrop-filter: blur(10px);
+    border-top: 1px solid var(--borde);
+  }
+
+  .nav-inferior .nav-enlace {
+    flex: 1;
+    flex-direction: column;
+    justify-content: center;
+    gap: 2px;
+    padding: 6px 2px;
+    border-radius: var(--radio-m);
+    font-size: 0.7rem;
+  }
+
+  .contenido {
+    padding: 20px 16px calc(var(--alto-nav-inferior) + 28px);
+  }
+
+  .rejilla-2,
+  .rejilla-3,
+  .rejilla-4 {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .rejilla-4.compacta {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* ---- Campana de alertas en la cabecera ---------------------------------- */
+
+.campana {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  color: var(--texto-suave);
+  border-radius: 50%;
+}
+
+.campana:hover {
+  color: var(--texto);
+  background: var(--superficie-2);
+  text-decoration: none;
+}
+
+.campana-numero {
+  position: absolute;
+  top: 0;
+  right: 0;
+  min-width: 17px;
+  height: 17px;
+  padding: 0 4px;
+  display: grid;
+  place-items: center;
+  font-size: 0.68rem;
+  font-weight: 700;
+  color: #fff;
+  background: var(--peligro);
+  border-radius: var(--radio-pildora);
+}
+
+/* El «Más» de la barra de abajo es un botón: se ve igual que los enlaces */
+button.nav-enlace {
+  font: inherit;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+button.nav-enlace:hover {
+  background: var(--superficie-2);
+}

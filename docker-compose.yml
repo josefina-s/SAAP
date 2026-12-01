@@ -1,0 +1,37 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: saap-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-saap}
+      POSTGRES_USER: ${POSTGRES_USER:-saap}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-saap}
+    ports:
+      - "5432:5432"
+    volumes:
+      - saap_postgres_data:/var/lib/postgresql/data
+
+  mongo:
+    image: mongo:7
+    container_name: saap-mongo
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    volumes:
+      - saap_mongo_data:/data/db
+
+  # Base de datos vectorial: guarda el corpus de conocimiento del RAG (fragmentos con su vector).
+  qdrant:
+    image: qdrant/qdrant
+    container_name: saap-qdrant
+    restart: unless-stopped
+    ports:
+      - "6333:6333"
+    volumes:
+      - saap_qdrant_data:/qdrant/storage
+
+volumes:
+  saap_postgres_data:
+  saap_mongo_data:
+  saap_qdrant_data:
