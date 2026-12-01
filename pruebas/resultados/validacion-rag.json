@@ -1,0 +1,211 @@
+{
+  "agente": {
+    "proveedor": "kimi",
+    "disponible": true,
+    "modelo": "kimi-k3",
+    "ultimoError": null
+  },
+  "subidas": [
+    {
+      "archivo": "integracion_por_partes.txt",
+      "indexado": "EN_CORPUS",
+      "motivo": null,
+      "fragmentos": 3,
+      "segundos": 0.5
+    },
+    {
+      "archivo": "trabajo_y_energia.txt",
+      "indexado": "EN_CORPUS",
+      "motivo": null,
+      "fragmentos": 3,
+      "segundos": 0.4
+    },
+    {
+      "archivo": "patrones_observer_strategy.txt",
+      "indexado": "EN_CORPUS",
+      "motivo": null,
+      "fragmentos": 4,
+      "segundos": 0.7
+    },
+    {
+      "archivo": "complejidad_algoritmica.txt",
+      "indexado": "EN_CORPUS",
+      "motivo": null,
+      "fragmentos": 3,
+      "segundos": 0.4
+    },
+    {
+      "archivo": "normalizacion.pdf",
+      "indexado": "EN_CORPUS",
+      "motivo": null,
+      "fragmentos": 1,
+      "segundos": 3.9
+    },
+    {
+      "archivo": "series_geometricas.txt",
+      "indexado": "EN_CORPUS",
+      "motivo": null,
+      "fragmentos": 1,
+      "segundos": 0.5
+    }
+  ],
+  "ajenos": [],
+  "controles": [],
+  "material": [
+    {
+      "pregunta": "explicame cómo funciona la integración por partes",
+      "ok": true,
+      "esperaba": "Apunte teórico: método de integración por partes",
+      "fuentes": [
+        "Apunte teórico: método de integración por partes"
+      ],
+      "avisos": [],
+      "respuesta": "La integración por partes sirve para integrar un producto de dos funciones cuando una sustitución simple no alcanza, y sale de la regla de derivación del producto. Su fórmula es: integral de u dv = u·v menos la integral de v du. Para usarla dividís el integrando en una parte u, que vas a derivar, y otra dv, que vas a integrar. Para elegir u se usa la regla LIATE: preferí la primera que aparezca entre Logarítmicas, Inversas trigonométricas, Algebraicas, Trigonométricas y Exponenciales; el resto es dv. Por ejemplo, para integrar x·e^x tomás u = x y dv = e^x dx, con lo que du = dx y v = e^x, y queda x·e^x − e^x + C. A veces hay que aplicar la fórmula dos veces, como en x²·e^x, y en casos como e^x·sen(x) reaparece la integral original, que se despeja como una ecuación. Con límites de integración se evalúa el término u·v entre a y b. Ojo con los errores típicos: elegir mal u y dv, olvidarte de la constante C o perder el signo menos en la segunda aplicación.\n\nFuente: Apunte teórico: método de integración por partes",
+      "segundos": 13.4
+    },
+    {
+      "pregunta": "¿qué regla se usa para elegir u en integración por partes?",
+      "ok": true,
+      "esperaba": "Apunte teórico: método de integración por partes",
+      "fuentes": [
+        "Apunte teórico: método de integración por partes"
+      ],
+      "avisos": [],
+      "respuesta": "Para elegir u en integración por partes se usa la regla práctica LIATE: elegís como u la primera función que aparezca en esta lista: Logarítmicas, Inversas trigonométricas, Algebraicas (polinomios), Trigonométricas y Exponenciales. Todo lo que queda del integrando pasa a ser dv. La idea detrás de esta elección es que u se simplifique al derivarla y que dv sea fácil de integrar. Recordá que la fórmula es: integral de u dv = u·v menos la integral de v du, donde u se deriva y dv se integra. Por ejemplo, en la integral de x·e^x se elige u = x (algebraica, aparece antes que la exponencial en LIATE) y dv = e^x dx, con lo que queda x·e^x − e^x + C. Elegir mal u y dv es un error común que complica la integral en lugar de simplificarla.\n\nFuente: Apunte teórico: método de integración por partes",
+      "segundos": 12.4
+    },
+    {
+      "pregunta": "no entiendo cómo se integra un producto de funciones",
+      "ok": true,
+      "esperaba": "Apunte teórico: método de integración por partes",
+      "fuentes": [
+        "Apunte teórico: método de integración por partes"
+      ],
+      "avisos": [],
+      "respuesta": "Cuando tenés la integral de un producto de dos funciones y no alcanza con una sustitución simple, se usa el método de integración por partes, que sale de la regla de la derivada de un producto: (u.v)' = u'.v + u.v'. Integrando y despejando se obtiene la fórmula: la integral de u dv es igual a u.v menos la integral de v du. La clave es dividir el integrando en dos partes: una que llamás u, que vas a derivar, y otra que llamás dv, que vas a integrar. Para elegir u se usa la regla LIATE: se toma la primera que aparezca de esta lista: Logarítmicas, Inversas trigonométricas, Algebraicas, Trigonométricas y Exponenciales; todo lo que queda es dv. La idea es que u se simplifique al derivarla y que dv sea fácil de integrar. Por ejemplo, para la integral de x por e^x, se elige u = x y dv = e^x dx, entonces du = dx y v = e^x, y aplicando la fórmula resulta x e^x menos la integral de e^x dx, que da x e^x - e^x + C. Incluso la integral de ln(x) se resuelve así, escribiéndola como ln(x) por 1: con u = ln(x) y dv = dx se obtiene x ln(x) - x + C. A veces hay que aplicar la fórmula dos veces (como con x^2 por e^x), y en casos como e^x por seno de x reaparece la integral original y se despeja como una ecuación; cuidado con errores comunes como elegir mal u y dv, olvidarte la constante C o perder el signo menos.\n\nFuente: Apunte teórico: método de integración por partes",
+      "segundos": 15.9
+    },
+    {
+      "pregunta": "¿qué dice el teorema del trabajo y la energía cinética?",
+      "ok": true,
+      "esperaba": "Apunte teórico: trabajo y energía cinética",
+      "fuentes": [
+        "Apunte teórico: trabajo y energía cinética"
+      ],
+      "avisos": [],
+      "respuesta": "El teorema del trabajo y la energía cinética dice que el trabajo neto de todas las fuerzas que actúan sobre un cuerpo es igual a la variación de su energía cinética: W neto = Ec final - Ec inicial. La energía cinética se calcula como Ec = 1/2 · m · v², donde m es la masa en kilogramos y v la velocidad en metros por segundo. En la práctica, si el trabajo neto es positivo, el cuerpo gana energía cinética y acelera; si es negativo, como cuando actúa la fricción, pierde energía cinética y frena.\n\nFuente: Apunte teórico: trabajo y energía cinética",
+      "segundos": 10.9
+    },
+    {
+      "pregunta": "¿cómo se calcula la energía que almacena un resorte comprimido?",
+      "ok": true,
+      "esperaba": "Apunte teórico: trabajo y energía cinética",
+      "fuentes": [
+        "Apunte teórico: trabajo y energía cinética"
+      ],
+      "avisos": [],
+      "respuesta": "La energía que almacena un resorte comprimido (o estirado) es la energía potencial elástica, y se calcula con la fórmula Ee = 1/2 . k . x², donde k es la constante elástica del resorte (en N/m) y x es la distancia que se comprimió o estiró respecto de su posición natural (en metros). O sea, la energía crece con el cuadrado de la deformación: si duplicás la compresión, la energía se cuadruplica. Por ejemplo, un resorte de 200 N/m comprimido 10 cm (0,10 m) almacena Ee = 1/2 . 200 . (0,10)² = 1 J. Acordate de expresar siempre la distancia en metros para que el resultado quede en joules.\n\nFuente: Apunte teórico: trabajo y energía cinética",
+      "segundos": 10.3
+    },
+    {
+      "pregunta": "un resorte de 200 N/m se comprime 10 cm: cuánta energía almacena",
+      "ok": true,
+      "esperaba": "Apunte teórico: trabajo y energía cinética",
+      "fuentes": [
+        "Apunte teórico: trabajo y energía cinética"
+      ],
+      "avisos": [],
+      "respuesta": "La energía potencial elástica que almacena un resorte comprimido o estirado es Ee = 1/2 · k · x², donde k es la constante del resorte y x la distancia comprimida o estirada. Primero pasás la compresión a metros: 10 cm = 0,10 m. Después aplicás la fórmula: Ee = 1/2 · 200 N/m · (0,10 m)² = 1/2 · 200 · 0,01 = 1 J. O sea, el resorte almacena 1 joule de energía.\n\nFuente: Apunte teórico: trabajo y energía cinética",
+      "segundos": 9.7
+    },
+    {
+      "pregunta": "¿cómo calculo cuánta energía tiene un auto en movimiento?",
+      "ok": true,
+      "esperaba": "Apunte teórico: trabajo y energía cinética",
+      "fuentes": [
+        "Apunte teórico: trabajo y energía cinética"
+      ],
+      "avisos": [],
+      "respuesta": "La energía que tiene un auto por estar en movimiento se llama energía cinética. Se calcula con la fórmula Ec = 1/2 . m . v^2, donde m es la masa del auto en kilogramos y v es su velocidad en metros por segundo. El resultado se mide en joules (J). Por ejemplo, un auto de 1000 kg que va a 20 m/s tiene una energía cinética de 200000 J, porque es 1/2 . 1000 . 20^2 = 1/2 . 1000 . 400 = 200000 J. Ojo: la velocidad va al cuadrado, así que si el auto duplica su velocidad, la energía cinética se multiplica por cuatro. Si el problema te da la velocidad en km/h, primero tenés que pasarla a metros por segundo. Además, si te preguntan cuánto trabajo hizo falta para llevar el auto a esa velocidad, podés usar el teorema del trabajo y la energía: W neto = Ec final - Ec inicial.\n\nFuente: Apunte teórico: trabajo y energía cinética",
+      "segundos": 18.8
+    },
+    {
+      "pregunta": "explicame qué es el patrón Observer",
+      "ok": true,
+      "esperaba": "Apunte teórico: patrones Observer y Strategy",
+      "fuentes": [
+        "Apunte teórico: patrones Observer y Strategy"
+      ],
+      "avisos": [],
+      "respuesta": "El patrón Observer es un patrón de diseño de comportamiento, es decir, se ocupa de cómo se comunican los objetos entre sí. Define una dependencia de uno a muchos: hay un objeto llamado sujeto y varios objetos observadores que están suscritos a él. Cuando el sujeto cambia de estado, todos los observadores se enteran automáticamente. Para lograrlo, el sujeto mantiene una lista de observadores y tiene métodos para suscribirlos, desuscribirlos y notificarlos. Cada observador implementa una interfaz con un método de actualización, que es el que el sujeto invoca cuando algo cambia. Ejemplos típicos son una planilla que se actualiza sola cuando cambian los datos, o las notificaciones de una aplicación. Su gran ventaja es el bajo acoplamiento: el sujeto no conoce las clases concretas de los observadores, solo la interfaz que implementan.\n\nFuente: Apunte teórico: patrones Observer y Strategy",
+      "segundos": 14.6
+    },
+    {
+      "pregunta": "¿en qué se diferencian Observer y Strategy?",
+      "ok": true,
+      "esperaba": "Apunte teórico: patrones Observer y Strategy",
+      "fuentes": [
+        "Apunte teórico: patrones Observer y Strategy"
+      ],
+      "avisos": [],
+      "respuesta": "Ambos son patrones de comportamiento, pero resuelven problemas distintos. Observer resuelve cómo avisar a muchos objetos de un cambio: define una dependencia de uno a muchos, donde un sujeto mantiene una lista de observadores suscritos y los notifica automáticamente cuando cambia su estado, invocando un método de actualización de la interfaz que implementan. Strategy, en cambio, resuelve cómo elegir entre varias formas de hacer lo mismo: define una familia de algoritmos, cada uno en una clase separada e intercambiable, y el contexto delega el trabajo en una interfaz Strategy, pudiendo cambiar el algoritmo en tiempo de ejecución. En síntesis, Observer se centra en la comunicación y notificación entre objetos, mientras que Strategy se centra en la selección e intercambio de algoritmos. Además, Strategy evita largas cadenas de if o switch y respeta el principio abierto/cerrado, ya que para agregar un algoritmo nuevo solo se crea una clase nueva. En Observer la ventaja clave es el bajo acoplamiento: el sujeto solo conoce la interfaz de sus observadores, no sus clases concretas.\n\nFuente: Apunte teórico: patrones Observer y Strategy",
+      "segundos": 14.6
+    },
+    {
+      "pregunta": "¿cómo hago para que varios objetos se enteren cuando algo cambia?",
+      "ok": true,
+      "esperaba": "Apunte teórico: patrones Observer y Strategy",
+      "fuentes": [
+        "Apunte teórico: patrones Observer y Strategy"
+      ],
+      "avisos": [],
+      "respuesta": "Lo que estás buscando es el patrón Observer, un patrón de comportamiento que define una dependencia de uno a muchos: cuando un objeto (llamado sujeto) cambia de estado, todos los objetos suscritos a él (los observadores) se enteran automáticamente. Para implementarlo, el sujeto mantiene una lista de observadores y ofrece tres métodos: suscribir, desuscribir y notificar. Cada observador implementa una interfaz con un método de actualización, que es el que el sujeto invoca cuando algo cambia. El flujo es: los observadores se suscriben al sujeto; cuando el estado del sujeto cambia, este recorre su lista llamando al método de actualización de cada uno. Ejemplos típicos: una planilla que se actualiza cuando cambian los datos, o las notificaciones de una aplicación. La gran ventaja es el bajo acoplamiento: el sujeto no conoce las clases concretas de sus observadores, solo la interfaz. Ojo con no confundirlo con Strategy, que resuelve otro problema: elegir entre varias formas de hacer lo mismo.\n\nFuente: Apunte teórico: patrones Observer y Strategy",
+      "segundos": 11.7
+    },
+    {
+      "pregunta": "¿qué es la complejidad O(n log n)? dame ejemplos",
+      "ok": true,
+      "esperaba": "Apunte teórico: complejidad de algoritmos",
+      "fuentes": [
+        "Apunte teórico: complejidad de algoritmos"
+      ],
+      "avisos": [],
+      "respuesta": "La complejidad O(n log n) es uno de los órdenes más comunes de crecimiento en notación O grande: significa que el tiempo del algoritmo crece como máximo proporcional a n multiplicado por el logaritmo de n, siendo n el tamaño de la entrada. Recordá que la notación O describe una cota superior del crecimiento y se ignoran las constantes y los términos de menor orden. En la escala de órdenes, O(n log n) está entre O(n) lineal y O(n^2) cuadrático, es decir, es peor que el lineal pero mucho mejor que el cuadrático. El ejemplo clásico de los fragmentos son los algoritmos de ordenamiento eficientes, como merge sort, que tienen complejidad O(n log n), a diferencia del ordenamiento burbuja que usa dos bucles anidados y es O(n^2). La intuición del cálculo: cuando un bucle divide el problema a la mitad en cada vuelta aporta un factor log n, y combinado con un recorrido de los n elementos da O(n log n). Como dato extra, merge sort tiene una complejidad espacial de O(n) de memoria auxiliar, mientras que el burbuja ordena en el lugar y usa O(1).\n\nFuente: Apunte teórico: complejidad de algoritmos",
+      "segundos": 13.6
+    },
+    {
+      "pregunta": "¿por qué la búsqueda binaria es O(log n)?",
+      "ok": true,
+      "esperaba": "Apunte teórico: complejidad de algoritmos",
+      "fuentes": [
+        "Apunte teórico: complejidad de algoritmos"
+      ],
+      "avisos": [],
+      "respuesta": "La búsqueda binaria es O(log n) porque trabaja sobre un arreglo ordenado: en cada paso compara el elemento buscado con el del medio y descarta la mitad de los datos restantes. La regla general es que cuando un bucle divide el problema a la mitad en cada vuelta, su complejidad es O(log n). Como el espacio de búsqueda se reduce de n a n/2, luego a n/4, y así sucesivamente, la cantidad de pasos crece mucho más lento que n. Por eso es mucho más eficiente que la búsqueda lineal, que recorre la lista completa y es O(n).\n\nFuente: Apunte teórico: complejidad de algoritmos",
+      "segundos": 9.3
+    },
+    {
+      "pregunta": "¿qué es la tercera forma normal?",
+      "ok": true,
+      "esperaba": "Apunte en PDF: normalización de bases de datos",
+      "fuentes": [
+        "Apunte en PDF: normalización de bases de datos"
+      ],
+      "avisos": [],
+      "respuesta": "La tercera forma normal (3FN) es un nivel de normalización de bases de datos que exige que la tabla ya esté en segunda forma normal (2FN) y que, además, ningún atributo no clave dependa de otro atributo no clave. En otras palabras, en 3FN no puede haber dependencias transitivas: los atributos que no forman parte de la clave deben depender únicamente de la clave primaria. Esto evita redundancias y anomalías al insertar, actualizar o borrar datos.\n\nFuente: Apunte en PDF: normalización de bases de datos",
+      "segundos": 9.6
+    },
+    {
+      "pregunta": "explicame las series geométricas",
+      "ok": true,
+      "esperaba": "Apunte: series geométricas",
+      "fuentes": [
+        "Apunte: series geométricas"
+      ],
+      "avisos": [],
+      "respuesta": "Una serie geométrica es la suma de los términos de una progresión geométrica, es decir, una sucesión donde cada término se obtiene multiplicando el anterior por una razón constante r. Tiene la forma a + a·r + a·r² + ..., donde a es el primer término. Lo más importante es saber cuándo converge: la serie tiene suma finita solo cuando el valor absoluto de r es menor que 1. En ese caso, la suma se calcula con la fórmula a / (1 - r). Si el valor absoluto de r es mayor o igual que 1, la serie diverge, o sea, no tiene suma finita. Por ejemplo, con a = 1 y r = 1/2, la serie 1 + 1/2 + 1/4 + ... converge y su suma es 1 / (1 - 1/2) = 2.\n\nFuente: Apunte: series geométricas",
+      "segundos": 10.2
+    }
+  ],
+  "fallos": []
+}

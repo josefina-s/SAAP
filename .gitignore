@@ -32,3 +32,4 @@ pruebas/rag/experimento/cache/
 *.log
 __pycache__/
 .claude/settings.local.json
+pruebas/rag/experimento/corpus_extra/

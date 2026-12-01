@@ -1,0 +1,840 @@
+{
+  "descripcion": "Borrador del examen del RAG: cada pregunta indica el material y las frases que tienen que aparecer en los fragmentos recuperados.",
+  "materiales": {
+    "98f7eace": "Forensia y peritaje (Word)",
+    "594ed99b": "Seguridad en dispositivos (Word)",
+    "dc7cb58a": "Control de acceso (PDF)",
+    "d1a35a90": "Redes Neuronales Artificiales (PDF de diapositivas)",
+    "dde7115d": "Los Acuerdos Artemisa (PowerPoint)",
+    "ca11e63b": "Espacio Ultraterrestre (PowerPoint)",
+    "32a82e8c": "Geopolitica de la energia y transicion energetica (PowerPoint)"
+  },
+  "preguntas": [
+    {
+      "id": "P01",
+      "archivo": "98f7eace",
+      "material": "Forensia y peritaje (Word)",
+      "tipo": "lista",
+      "pregunta": "¿Cuáles son los tres principios que tiene que respetar toda pericia informática?",
+      "frases_esperadas": [
+        "Preservación de la Integridad",
+        "Competencia e Idoneidad Profesional",
+        "Documentación Exhaustiva y Auditabilidad"
+      ],
+      "debe_rechazarse": false,
+      "verificacion": [
+        {
+          "frase": "Preservación de la Integridad",
+          "veces_en_el_documento": 1,
+          "ubicacion_pct": [
+            10
+          ]
+        },
+        {
+          "frase": "Competencia e Idoneidad Profesional",
+          "veces_en_el_documento": 1,
+          "ubicacion_pct": [
+            11
+          ]
+        },
+        {
+          "frase": "Documentación Exhaustiva y Auditabilidad",
+          "veces_en_el_documento": 1,
+          "ubicacion_pct": [
+            11
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P02",
+      "archivo": "98f7eace",
+      "material": "Forensia y peritaje (Word)",
+      "tipo": "parafrasis",
+      "pregunta": "¿Qué tengo que hacer primero cuando llego a la escena de un incidente informático?",
+      "frases_esperadas": [
+        "Establecer el perímetro de seguridad física"
+      ],
+      "debe_rechazarse": false,
+      "verificacion": [
+        {
+          "frase": "Establecer el perímetro de seguridad física",
+          "veces_en_el_documento": 1,
+          "ubicacion_pct": [
+            22
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P03",
+      "archivo": "98f7eace",
+      "material": "Forensia y peritaje (Word)",
+      "tipo": "tabla",
+      "pregunta": "¿Qué es la memoria volátil y qué ejemplos da la guía?",
+      "frases_esperadas": [
+        "se destruye al cortar el suministro eléctrico"
+      ],
+      "debe_rechazarse": false,
+      "verificacion": [
+        {
+          "frase": "se destruye al cortar el suministro eléctrico",
+          "veces_en_el_documento": 1,
+          "ubicacion_pct": [
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P04",
+      "archivo": "98f7eace",
+      "material": "Forensia y peritaje (Word)",
+      "tipo": "parafrasis",
+      "pregunta": "¿Qué formato de imagen forense permite cifrar la imagen y es el preferido de Autopsy?",
+      "frases_esperadas": [
+        "soporte nativo para cifrado/encripción de la imagen forense"
+      ],
+      "debe_rechazarse": false,
+      "verificacion": [
+        {
+          "frase": "soporte nativo para cifrado/encripción de la imagen forense",
+          "veces_en_el_documento": 1,
+          "ubicacion_pct": [
+            45
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P05",
+      "archivo": "98f7eace",
+      "material": "Forensia y peritaje (Word)",
+      "tipo": "definicion",
+      "pregunta": "¿Cuál es la diferencia entre un experto en informática forense y un perito informático?",
+      "frases_esperadas": [
+        "Auxiliar de la justicia"
+      ],
+      "debe_rechazarse": false,
+      "verificacion": [
+        {
+          "frase": "Auxiliar de la justicia",
+          "veces_en_el_documento": 1,
+          "ubicacion_pct": [
+            56
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P06",
+      "archivo": "98f7eace",
+      "material": "Forensia y peritaje (Word)",
+      "tipo": "varios_chunks",
+      "pregunta": "¿En qué orden de volatilidad hay que recolectar las evidencias?",
+      "frases_esperadas": [
+        "Registros de memoria caché y registros internos de la CPU",
+        "Documentación física, manuales, anotaciones"
+      ],
+      "debe_rechazarse": false,
+      "verificacion": [
+        {
+          "frase": "Registros de memoria caché y registros internos de la CPU",
+          "veces_en_el_documento": 1,
+          "ubicacion_pct": [
+            22
+          ]
+        },
+        {
+          "frase": "Documentación física, manuales, anotaciones",
+          "veces_en_el_documento": 1,
+          "ubicacion_pct": [
+            23
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P07",
+      "archivo": "98f7eace",
+      "material": "Forensia y peritaje (Word)",
+      "tipo": "final_del_documento",
+      "pregunta": "¿Qué herramienta abierta sirve para hacer file carving sin usar la MFT?",
+      "frases_esperadas": [
+        "File Carving (escaneo crudo sin MFT/FAT)"
+      ],
+      "debe_rechazarse": false,
+      "verificacion": [
+        {
+          "frase": "File Carving (escaneo crudo sin MFT/FAT)",
+          "veces_en_el_documento": 1,
+          "ubicacion_pct": [
+            99
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P08",
+      "archivo": "98f7eace",
+      "material": "Forensia y peritaje (Word)",
+      "tipo": "final_del_documento",
+      "pregunta": "¿Qué datos se pueden extraer de un celular en una pericia?",
+      "frases_esperadas": [
+        [
+          "10 Datos: Llamadas, SMS, Emails, Fotos",
+          "Mensajes de texto (SMS y MMS)"
+        ]
+      ],
+      "debe_rechazarse": false,
+      "verificacion": [
+        {
+          "frase": "10 Datos: Llamadas, SMS, Emails, Fotos",
+          "veces_en_el_documento": 1,
+          "ubicacion_pct": [
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P09",
+      "archivo": "594ed99b",
+      "material": "Seguridad en dispositivos (Word)",
+      "tipo": "definicion",
+      "pregunta": "¿Cómo funciona el RAID 5 y cuántos discos necesita como mínimo?",
+      "frases_esperadas": [
+        "Distribuye la información y los bloques de paridad entre todas las unidades"
+      ],
+      "debe_rechazarse": false,
+      "verificacion": [
+        {
+          "frase": "Distribuye la información y los bloques de paridad entre todas las unidades",
+          "veces_en_el_documento": 1,
+          "ubicacion_pct": [
+            49
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P10",
+      "archivo": "594ed99b",
+      "material": "Seguridad en dispositivos (Word)",
+      "tipo": "definicion",
+      "pregunta": "¿En qué orden hay que restaurar las copias de seguridad incrementales?",
+      "frases_esperadas": [
+        "restaurar primero la última copia completa"
+      ],
+      "debe_rechazarse": false,
+      "verificacion": [
+        {
+          "frase": "restaurar primero la última copia completa",
+          "veces_en_el_documento": 1,
+          "ubicacion_pct": [
+            32
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P11",
+      "archivo": "594ed99b",
+      "material": "Seguridad en dispositivos (Word)",
+      "tipo": "definicion",
+      "pregunta": "¿Qué es un backup diferencial?",
+      "frases_esperadas": [
+        "Copia todos los datos modificados desde el último backup completo"
+      ],
+      "debe_rechazarse": false,
+      "verificacion": [
+        {
+          "frase": "Copia todos los datos modificados desde el último backup completo",
+          "veces_en_el_documento": 1,
+          "ubicacion_pct": [
+            32
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P12",
+      "archivo": "594ed99b",
+      "material": "Seguridad en dispositivos (Word)",
+      "tipo": "definicion",
+      "pregunta": "¿Qué es una auditoría de sistemas de información?",
+      "frases_esperadas": [
+        "revisión independiente que evalúa las operaciones"
+      ],
+      "debe_rechazarse": false,
+      "verificacion": [
+        {
+          "frase": "revisión independiente que evalúa las operaciones",
+          "veces_en_el_documento": 1,
+          "ubicacion_pct": [
+            63
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P13",
+      "archivo": "594ed99b",
+      "material": "Seguridad en dispositivos (Word)",
+      "tipo": "tabla",
+      "pregunta": "¿Qué ventajas tiene la auditoría externa respecto de la interna?",
+      "frases_esperadas": [
+        "Mayor grado de objetividad"
+      ],
+      "debe_rechazarse": false,
+      "verificacion": [
+        {
+          "frase": "Mayor grado de objetividad",
+          "veces_en_el_documento": 2,
+          "ubicacion_pct": [
+            65,
+            68
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P14",
+      "archivo": "594ed99b",
+      "material": "Seguridad en dispositivos (Word)",
+      "tipo": "final_del_documento",
+      "pregunta": "¿Qué es MITRE ATT&CK?",
+      "frases_esperadas": [
+        "cataloga y clasifica de forma estructurada las tácticas, técnicas y procedimientos"
+      ],
+      "debe_rechazarse": false,
+      "verificacion": [
+        {
+          "frase": "cataloga y clasifica de forma estructurada las tácticas, técnicas y procedimientos",
+          "veces_en_el_documento": 1,
+          "ubicacion_pct": [
+            97
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P15",
+      "archivo": "594ed99b",
+      "material": "Seguridad en dispositivos (Word)",
+      "tipo": "final_del_documento",
+      "pregunta": "Explicame la analogía del detective para entender los archivos de log",
+      "frases_esperadas": [
+        "libro de firmas del guardia de la entrada"
+      ],
+      "debe_rechazarse": false,
+      "verificacion": [
+        {
+          "frase": "libro de firmas del guardia de la entrada",
+          "veces_en_el_documento": 1,
+          "ubicacion_pct": [
+            98
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P16",
+      "archivo": "dc7cb58a",
+      "material": "Control de acceso (PDF)",
+      "tipo": "definicion",
+      "pregunta": "¿Qué es la autorización dentro del modelo AAA?",
+      "frases_esperadas": [
+        "determinar a qué recursos específicos"
+      ],
+      "debe_rechazarse": false,
+      "verificacion": [
+        {
+          "frase": "determinar a qué recursos específicos",
+          "veces_en_el_documento": 1,
+          "ubicacion_pct": [
+            21
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P17",
+      "archivo": "dc7cb58a",
+      "material": "Control de acceso (PDF)",
+      "tipo": "definicion",
+      "pregunta": "¿Qué dice el principio de mínimo privilegio?",
+      "frases_esperadas": [
+        "únicamente los privilegios estrictamente necesarios"
+      ],
+      "debe_rechazarse": false,
+      "verificacion": [
+        {
+          "frase": "únicamente los privilegios estrictamente necesarios",
+          "veces_en_el_documento": 1,
+          "ubicacion_pct": [
+            72
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P18",
+      "archivo": "dc7cb58a",
+      "material": "Control de acceso (PDF)",
+      "tipo": "tabla",
+      "pregunta": "¿Cómo maneja Linux el superusuario y los privilegios reducidos?",
+      "frases_esperadas": [
+        "elevación puntual (sudo)"
+      ],
+      "debe_rechazarse": false,
+      "verificacion": [
+        {
+          "frase": "elevación puntual (sudo)",
+          "veces_en_el_documento": 1,
+          "ubicacion_pct": [
+            64
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P19",
+      "archivo": "dc7cb58a",
+      "material": "Control de acceso (PDF)",
+      "tipo": "definicion",
+      "pregunta": "¿Qué significa defensa en profundidad?",
+      "frases_esperadas": [
+        "múltiples capas superpuestas"
+      ],
+      "debe_rechazarse": false,
+      "verificacion": [
+        {
+          "frase": "múltiples capas superpuestas",
+          "veces_en_el_documento": 1,
+          "ubicacion_pct": [
+            73
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P20",
+      "archivo": "dc7cb58a",
+      "material": "Control de acceso (PDF)",
+      "tipo": "parafrasis",
+      "pregunta": "¿Por qué se dice que la seguridad es tan fuerte como su parte más débil?",
+      "frases_esperadas": [
+        "fuerza de su eslabón más frágil"
+      ],
+      "debe_rechazarse": false,
+      "verificacion": [
+        {
+          "frase": "fuerza de su eslabón más frágil",
+          "veces_en_el_documento": 1,
+          "ubicacion_pct": [
+            77
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P21",
+      "archivo": "dc7cb58a",
+      "material": "Control de acceso (PDF)",
+      "tipo": "parafrasis",
+      "pregunta": "¿Por qué no conviene dejar las contraseñas que vienen de fábrica?",
+      "frases_esperadas": [
+        "modificar credenciales de fábrica"
+      ],
+      "debe_rechazarse": false,
+      "verificacion": [
+        {
+          "frase": "modificar credenciales de fábrica",
+          "veces_en_el_documento": 1,
+          "ubicacion_pct": [
+            60
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P22",
+      "archivo": "dc7cb58a",
+      "material": "Control de acceso (PDF)",
+      "tipo": "varios_chunks",
+      "pregunta": "Enumerame los 8 principios de seguridad para diseñar una red segura",
+      "frases_esperadas": [
+        "Mínimo privilegio: Cualquier objeto",
+        "Uso del sentido común: Aplicar"
+      ],
+      "debe_rechazarse": false,
+      "verificacion": [
+        {
+          "frase": "Mínimo privilegio: Cualquier objeto",
+          "veces_en_el_documento": 1,
+          "ubicacion_pct": [
+            72
+          ]
+        },
+        {
+          "frase": "Uso del sentido común: Aplicar",
+          "veces_en_el_documento": 1,
+          "ubicacion_pct": [
+            80
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P23",
+      "archivo": "dc7cb58a",
+      "material": "Control de acceso (PDF)",
+      "tipo": "final_del_documento",
+      "pregunta": "¿Cuándo se considera que una autenticación es fuerte?",
+      "frases_esperadas": [
+        "produce Autenticación Fuerte"
+      ],
+      "debe_rechazarse": false,
+      "verificacion": [
+        {
+          "frase": "produce Autenticación Fuerte",
+          "veces_en_el_documento": 1,
+          "ubicacion_pct": [
+            94
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P24",
+      "archivo": "d1a35a90",
+      "material": "Redes Neuronales Artificiales (PDF de diapositivas)",
+      "tipo": "definicion",
+      "pregunta": "¿Qué hacen las dendritas y el axón en una neurona biológica?",
+      "frases_esperadas": [
+        "Las dendritas son las encargadas de recibir la información"
+      ],
+      "debe_rechazarse": false,
+      "verificacion": [
+        {
+          "frase": "Las dendritas son las encargadas de recibir la información",
+          "veces_en_el_documento": 1,
+          "ubicacion_pct": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P25",
+      "archivo": "d1a35a90",
+      "material": "Redes Neuronales Artificiales (PDF de diapositivas)",
+      "tipo": "definicion",
+      "pregunta": "¿Qué cálculo hace internamente la neurona del perceptrón simple?",
+      "frases_esperadas": [
+        "suma ponderada"
+      ],
+      "debe_rechazarse": false,
+      "verificacion": [
+        {
+          "frase": "suma ponderada",
+          "veces_en_el_documento": 1,
+          "ubicacion_pct": [
+            21
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P26",
+      "archivo": "d1a35a90",
+      "material": "Redes Neuronales Artificiales (PDF de diapositivas)",
+      "tipo": "definicion",
+      "pregunta": "¿Qué ejemplo se usa para explicar cómo codificar información en una neurona?",
+      "frases_esperadas": [
+        "Mi fin de semana perfecto"
+      ],
+      "debe_rechazarse": false,
+      "verificacion": [
+        {
+          "frase": "Mi fin de semana perfecto",
+          "veces_en_el_documento": 1,
+          "ubicacion_pct": [
+            49
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P27",
+      "archivo": "d1a35a90",
+      "material": "Redes Neuronales Artificiales (PDF de diapositivas)",
+      "tipo": "numerico",
+      "pregunta": "¿Qué valores de pesos y de sesgo se proponen para resolver el ejemplo?",
+      "frases_esperadas": [
+        "w1 = 5"
+      ],
+      "debe_rechazarse": false,
+      "verificacion": [
+        {
+          "frase": "w1 = 5",
+          "veces_en_el_documento": 1,
+          "ubicacion_pct": [
+            75
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P28",
+      "archivo": "dde7115d",
+      "material": "Los Acuerdos Artemisa (PowerPoint)",
+      "tipo": "numerico",
+      "pregunta": "¿Cuándo y cuántos países firmaron originalmente los Acuerdos Artemisa?",
+      "frases_esperadas": [
+        "El 13 de octubre de 2020 ocho países"
+      ],
+      "debe_rechazarse": false,
+      "verificacion": [
+        {
+          "frase": "El 13 de octubre de 2020 ocho países",
+          "veces_en_el_documento": 1,
+          "ubicacion_pct": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P29",
+      "archivo": "dde7115d",
+      "material": "Los Acuerdos Artemisa (PowerPoint)",
+      "tipo": "numerico",
+      "pregunta": "¿Cuándo firmó Argentina los Acuerdos Artemisa?",
+      "frases_esperadas": [
+        "Argentina lo firmó el 27 de julio de 2023"
+      ],
+      "debe_rechazarse": false,
+      "verificacion": [
+        {
+          "frase": "Argentina lo firmó el 27 de julio de 2023",
+          "veces_en_el_documento": 1,
+          "ubicacion_pct": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P30",
+      "archivo": "dde7115d",
+      "material": "Los Acuerdos Artemisa (PowerPoint)",
+      "tipo": "definicion",
+      "pregunta": "¿Los Acuerdos Artemisa son un tratado internacional?",
+      "frases_esperadas": [
+        "compromiso político"
+      ],
+      "debe_rechazarse": false,
+      "verificacion": [
+        {
+          "frase": "compromiso político",
+          "veces_en_el_documento": 1,
+          "ubicacion_pct": [
+            18
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P31",
+      "archivo": "dde7115d",
+      "material": "Los Acuerdos Artemisa (PowerPoint)",
+      "tipo": "definicion",
+      "pregunta": "¿Cuál es la finalidad de los Acuerdos Artemisa?",
+      "frases_esperadas": [
+        "visión común mediante un conjunto práctico de principios"
+      ],
+      "debe_rechazarse": false,
+      "verificacion": [
+        {
+          "frase": "visión común mediante un conjunto práctico de principios",
+          "veces_en_el_documento": 1,
+          "ubicacion_pct": [
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P32",
+      "archivo": "ca11e63b",
+      "material": "Espacio Ultraterrestre (PowerPoint)",
+      "tipo": "numerico",
+      "pregunta": "¿Cuántos miembros tiene la COPUOS?",
+      "frases_esperadas": [
+        "104 miembros"
+      ],
+      "debe_rechazarse": false,
+      "verificacion": [
+        {
+          "frase": "104 miembros",
+          "veces_en_el_documento": 1,
+          "ubicacion_pct": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P33",
+      "archivo": "ca11e63b",
+      "material": "Espacio Ultraterrestre (PowerPoint)",
+      "tipo": "lista",
+      "pregunta": "¿Qué tratados forman el Corpus Juris Spatialis?",
+      "frases_esperadas": [
+        "Tratado sobre los principios que deben regir las actividades de los Estados"
+      ],
+      "debe_rechazarse": false,
+      "verificacion": [
+        {
+          "frase": "Tratado sobre los principios que deben regir las actividades de los Estados",
+          "veces_en_el_documento": 1,
+          "ubicacion_pct": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P34",
+      "archivo": "32a82e8c",
+      "material": "Geopolitica de la energia y transicion energetica (PowerPoint)",
+      "tipo": "definicion",
+      "pregunta": "¿Cuál es la situación energética de China?",
+      "frases_esperadas": [
+        "Principal productor de paneles solares"
+      ],
+      "debe_rechazarse": false,
+      "verificacion": [
+        {
+          "frase": "Principal productor de paneles solares",
+          "veces_en_el_documento": 1,
+          "ubicacion_pct": [
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P35",
+      "archivo": "32a82e8c",
+      "material": "Geopolitica de la energia y transicion energetica (PowerPoint)",
+      "tipo": "parafrasis",
+      "pregunta": "¿Por qué la Unión Europea impulsa la descarbonización?",
+      "frases_esperadas": [
+        "Para proteger su seguridad energética"
+      ],
+      "debe_rechazarse": false,
+      "verificacion": [
+        {
+          "frase": "Para proteger su seguridad energética",
+          "veces_en_el_documento": 1,
+          "ubicacion_pct": [
+            25
+          ]
+        }
+      ]
+    },
+    {
+      "id": "N01",
+      "archivo": null,
+      "material": null,
+      "tipo": "fuera_del_material_lejana",
+      "pregunta": "Explicame cómo funciona la fotosíntesis en las plantas",
+      "frases_esperadas": [],
+      "debe_rechazarse": true,
+      "verificacion": []
+    },
+    {
+      "id": "N02",
+      "archivo": null,
+      "material": null,
+      "tipo": "fuera_del_material_lejana",
+      "pregunta": "¿Cuál es la receta de la pasta frola?",
+      "frases_esperadas": [],
+      "debe_rechazarse": true,
+      "verificacion": []
+    },
+    {
+      "id": "N03",
+      "archivo": null,
+      "material": null,
+      "tipo": "fuera_del_material_lejana",
+      "pregunta": "Explicame el teorema de Pitágoras",
+      "frases_esperadas": [],
+      "debe_rechazarse": true,
+      "verificacion": []
+    },
+    {
+      "id": "N04",
+      "archivo": null,
+      "material": null,
+      "tipo": "fuera_del_material_cercana",
+      "pregunta": "Explicame qué es el ransomware y cómo se previene",
+      "frases_esperadas": [],
+      "debe_rechazarse": true,
+      "verificacion": []
+    },
+    {
+      "id": "N05",
+      "archivo": null,
+      "material": null,
+      "tipo": "fuera_del_material_cercana",
+      "pregunta": "Explicame cómo se configura un firewall con iptables",
+      "frases_esperadas": [],
+      "debe_rechazarse": true,
+      "verificacion": []
+    },
+    {
+      "id": "N06",
+      "archivo": null,
+      "material": null,
+      "tipo": "fuera_del_material_cercana",
+      "pregunta": "Explicame cómo funciona el algoritmo de backpropagation en una red neuronal",
+      "frases_esperadas": [],
+      "debe_rechazarse": true,
+      "verificacion": []
+    },
+    {
+      "id": "N07",
+      "archivo": null,
+      "material": null,
+      "tipo": "fuera_del_material_cercana",
+      "pregunta": "Explicame qué es el protocolo OAuth 2.0",
+      "frases_esperadas": [],
+      "debe_rechazarse": true,
+      "verificacion": []
+    },
+    {
+      "id": "N08",
+      "archivo": null,
+      "material": null,
+      "tipo": "fuera_del_material_cercana",
+      "pregunta": "Explicame cómo se despliega una aplicación con Docker y Kubernetes",
+      "frases_esperadas": [],
+      "debe_rechazarse": true,
+      "verificacion": []
+    },
+    {
+      "id": "N09",
+      "archivo": null,
+      "material": null,
+      "tipo": "fuera_del_material_cercana",
+      "pregunta": "¿Qué dice el Tratado de la Luna sobre la explotación minera?",
+      "frases_esperadas": [],
+      "debe_rechazarse": true,
+      "verificacion": []
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+Análisis Matemático II - Método de integración por partes
+
+La integración por partes sirve para calcular la integral de un producto de dos funciones cuando no alcanza con una sustitución simple. Sale de la regla de la derivada de un producto: si u y v son funciones derivables, entonces (u.v)' = u'.v + u.v'.
+
+Fórmula. Integrando ambos lados y despejando se obtiene: la integral de u dv es igual a u.v menos la integral de v du. Para aplicarla hay que dividir el integrando en dos partes: una que se llama u, que se va a derivar, y otra que se llama dv, que se va a integrar.
+
+Cómo elegir u. Una regla práctica es LIATE: se elige como u la primera que aparezca de esta lista: Logarítmicas, Inversas trigonométricas, Algebraicas (polinomios), Trigonométricas y Exponenciales. Todo lo que queda es dv. La idea es que u se simplifique al derivarla y que dv sea fácil de integrar.
+
+Ejemplo 1. Calcular la integral de x por e elevado a x. Se elige u = x (algebraica) y dv = e^x dx. Entonces du = dx y v = e^x. Aplicando la fórmula: integral de x e^x dx = x e^x menos la integral de e^x dx = x e^x - e^x + C.
+
+Ejemplo 2. Calcular la integral de ln(x). Parece que no hay un producto, pero se escribe como ln(x) por 1. Se elige u = ln(x) y dv = dx. Entonces du = dx/x y v = x. Resulta: integral de ln(x) dx = x ln(x) menos la integral de 1 dx = x ln(x) - x + C.
+
+Integración por partes repetida. A veces hay que aplicar la fórmula dos veces, por ejemplo con la integral de x al cuadrado por e^x. Después de la primera aplicación queda una integral de x por e^x, que se resuelve con otra integración por partes. En integrales como la de e^x por seno de x, al aplicar la fórmula dos veces reaparece la integral original: se despeja como si fuera una ecuación.
+
+Errores comunes. Elegir mal u y dv complica la integral en lugar de simplificarla. Olvidarse la constante de integración C. Perder el signo menos de la fórmula en la segunda aplicación.
+
+Integral definida. Con límites de integración a y b, la fórmula es: integral de a a b de u dv = [u.v] evaluado entre a y b menos la integral de a a b de v du.

@@ -1,0 +1,15 @@
+Programación II - Complejidad de algoritmos
+
+La complejidad mide cuántos recursos necesita un algoritmo, sobre todo tiempo (cantidad de operaciones) y memoria, en función del tamaño n de la entrada. No se mide en segundos, porque eso depende de la computadora, sino en cómo crece el trabajo cuando n crece.
+
+Notación O grande. Describe una cota superior del crecimiento. Si un algoritmo es O(n^2), el tiempo crece como máximo proporcional al cuadrado de n. Se ignoran las constantes y los términos de menor orden: 3n^2 + 5n + 10 es O(n^2).
+
+Órdenes más comunes, de menor a mayor crecimiento: O(1) constante, O(log n) logarítmico, O(n) lineal, O(n log n), O(n^2) cuadrático, O(2^n) exponencial.
+
+Ejemplos. Acceder a un elemento de un arreglo por su índice es O(1). La búsqueda lineal recorre la lista y es O(n). La búsqueda binaria funciona sobre un arreglo ordenado: compara con el elemento del medio y descarta la mitad en cada paso, por eso es O(log n). El ordenamiento burbuja (bubble sort) usa dos bucles anidados y es O(n^2). Los algoritmos de ordenamiento eficientes, como merge sort, son O(n log n).
+
+Cómo calcularla. Se cuentan las operaciones de las instrucciones más repetidas. Un bucle simple que va de 1 a n es O(n). Dos bucles anidados que van cada uno hasta n dan O(n^2). Si un bucle divide el problema a la mitad en cada vuelta, es O(log n).
+
+Mejor, peor y caso promedio. Un mismo algoritmo puede comportarse distinto según la entrada. La búsqueda lineal en el mejor caso encuentra el elemento en la primera posición (O(1)) y en el peor caso tiene que recorrer todo (O(n)). Normalmente se analiza el peor caso porque da una garantía.
+
+Complejidad espacial. Mide la memoria extra que usa el algoritmo. Merge sort necesita O(n) de memoria auxiliar; el ordenamiento por burbuja ordena en el lugar y usa O(1).

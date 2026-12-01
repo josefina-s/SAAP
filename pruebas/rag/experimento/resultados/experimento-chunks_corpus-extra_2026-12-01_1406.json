@@ -1,0 +1,4813 @@
+[
+ {
+  "cfg": {
+   "nombre": "base",
+   "factor": "—",
+   "descripcion": "Lo que hace la app hoy: 800 caracteres, 100 de superposición, corte por párrafos, texto limpio",
+   "tam": 800,
+   "sup": 100,
+   "parrafos": true,
+   "limpio": true,
+   "titulo": false
+  },
+  "fragmentos": 556,
+  "largo_medio": 767.9154676258993,
+  "preguntas": [
+   {
+    "id": "P01",
+    "tipo": "lista",
+    "rechazar": false,
+    "pregunta": "¿Cuáles son los tres principios que tiene que respetar toda pericia informática?",
+    "top1": 0.7350313148090002,
+    "enviados_top5": 4042,
+    "rango": 2,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6530938227679995
+   },
+   {
+    "id": "P02",
+    "tipo": "parafrasis",
+    "rechazar": false,
+    "pregunta": "¿Qué tengo que hacer primero cuando llego a la escena de un incidente informático?",
+    "top1": 0.6205132770559993,
+    "enviados_top5": 3869,
+    "rango": 3,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6167201190610004
+   },
+   {
+    "id": "P03",
+    "tipo": "tabla",
+    "rechazar": false,
+    "pregunta": "¿Qué es la memoria volátil y qué ejemplos da la guía?",
+    "top1": 0.5638689366580002,
+    "enviados_top5": 4223,
+    "rango": 3,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.49507270592799935
+   },
+   {
+    "id": "P04",
+    "tipo": "parafrasis",
+    "rechazar": false,
+    "pregunta": "¿Qué formato de imagen forense permite cifrar la imagen y es el preferido de Autopsy?",
+    "top1": 0.7809301449559988,
+    "enviados_top5": 3352,
+    "rango": 3,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6870178606190002
+   },
+   {
+    "id": "P05",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Cuál es la diferencia entre un experto en informática forense y un perito informático?",
+    "top1": 0.8117079918339999,
+    "enviados_top5": 4183,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.8117079918339999
+   },
+   {
+    "id": "P06",
+    "tipo": "varios_chunks",
+    "rechazar": false,
+    "pregunta": "¿En qué orden de volatilidad hay que recolectar las evidencias?",
+    "top1": 0.594618463195,
+    "enviados_top5": 4037,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.594618463195
+   },
+   {
+    "id": "P07",
+    "tipo": "final_del_documento",
+    "rechazar": false,
+    "pregunta": "¿Qué herramienta abierta sirve para hacer file carving sin usar la MFT?",
+    "top1": 0.6133076457529999,
+    "enviados_top5": 3662,
+    "rango": 2,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.49846376141900056
+   },
+   {
+    "id": "P08",
+    "tipo": "final_del_documento",
+    "rechazar": false,
+    "pregunta": "¿Qué datos se pueden extraer de un celular en una pericia?",
+    "top1": 0.6560530743080006,
+    "enviados_top5": 4199,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6560530743080006
+   },
+   {
+    "id": "P09",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Cómo funciona el RAID 5 y cuántos discos necesita como mínimo?",
+    "top1": 0.7459215396459999,
+    "enviados_top5": 4063,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.7459215396459999
+   },
+   {
+    "id": "P10",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿En qué orden hay que restaurar las copias de seguridad incrementales?",
+    "top1": 0.7166439065329998,
+    "enviados_top5": 3893,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.7166439065329998
+   },
+   {
+    "id": "P11",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué es un backup diferencial?",
+    "top1": 0.6636284726550004,
+    "enviados_top5": 3920,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6636284726550004
+   },
+   {
+    "id": "P12",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué es una auditoría de sistemas de información?",
+    "top1": 0.7119943617359998,
+    "enviados_top5": 4233,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.7119943617359998
+   },
+   {
+    "id": "P13",
+    "tipo": "tabla",
+    "rechazar": false,
+    "pregunta": "¿Qué ventajas tiene la auditoría externa respecto de la interna?",
+    "top1": 0.6795855783910006,
+    "enviados_top5": 4246,
+    "rango": 3,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.5913596392050001
+   },
+   {
+    "id": "P14",
+    "tipo": "final_del_documento",
+    "rechazar": false,
+    "pregunta": "¿Qué es MITRE ATT&CK?",
+    "top1": 0.5574075951700003,
+    "enviados_top5": 4208,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.5574075951700003
+   },
+   {
+    "id": "P15",
+    "tipo": "final_del_documento",
+    "rechazar": false,
+    "pregunta": "Explicame la analogía del detective para entender los archivos de log",
+    "top1": 0.6775383327220005,
+    "enviados_top5": 4088,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6775383327220005
+   },
+   {
+    "id": "P16",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué es la autorización dentro del modelo AAA?",
+    "top1": 0.6356177080650012,
+    "enviados_top5": 4250,
+    "rango": 5,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.5306725109800001
+   },
+   {
+    "id": "P17",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué dice el principio de mínimo privilegio?",
+    "top1": 0.43357623637300013,
+    "enviados_top5": 4018,
+    "rango": 3,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.4276179466379998
+   },
+   {
+    "id": "P18",
+    "tipo": "tabla",
+    "rechazar": false,
+    "pregunta": "¿Cómo maneja Linux el superusuario y los privilegios reducidos?",
+    "top1": 0.6859047157539997,
+    "enviados_top5": 3954,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6859047157539997
+   },
+   {
+    "id": "P19",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué significa defensa en profundidad?",
+    "top1": 0.5073297008649997,
+    "enviados_top5": 4020,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.5073297008649997
+   },
+   {
+    "id": "P20",
+    "tipo": "parafrasis",
+    "rechazar": false,
+    "pregunta": "¿Por qué se dice que la seguridad es tan fuerte como su parte más débil?",
+    "top1": 0.6638427098250003,
+    "enviados_top5": 4271,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6638427098250003
+   },
+   {
+    "id": "P21",
+    "tipo": "parafrasis",
+    "rechazar": false,
+    "pregunta": "¿Por qué no conviene dejar las contraseñas que vienen de fábrica?",
+    "top1": 0.6784574477319996,
+    "enviados_top5": 3542,
+    "rango": 38,
+    "frases_faltantes_top5": [
+     "modificar credenciales de fábrica"
+    ],
+    "puntaje_del_rango": 0.42150410236799984
+   },
+   {
+    "id": "P22",
+    "tipo": "varios_chunks",
+    "rechazar": false,
+    "pregunta": "Enumerame los 8 principios de seguridad para diseñar una red segura",
+    "top1": 0.7102344367630006,
+    "enviados_top5": 4379,
+    "rango": 4,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6472923177289998
+   },
+   {
+    "id": "P23",
+    "tipo": "final_del_documento",
+    "rechazar": false,
+    "pregunta": "¿Cuándo se considera que una autenticación es fuerte?",
+    "top1": 0.6974234472940001,
+    "enviados_top5": 4040,
+    "rango": 3,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6087456990830001
+   },
+   {
+    "id": "P24",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué hacen las dendritas y el axón en una neurona biológica?",
+    "top1": 0.6335686870830003,
+    "enviados_top5": 3711,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6335686870830003
+   },
+   {
+    "id": "P25",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué cálculo hace internamente la neurona del perceptrón simple?",
+    "top1": 0.7465242287180004,
+    "enviados_top5": 3995,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.7465242287180004
+   },
+   {
+    "id": "P26",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué ejemplo se usa para explicar cómo codificar información en una neurona?",
+    "top1": 0.7457613763539993,
+    "enviados_top5": 4104,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.7457613763539993
+   },
+   {
+    "id": "P27",
+    "tipo": "numerico",
+    "rechazar": false,
+    "pregunta": "¿Qué valores de pesos y de sesgo se proponen para resolver el ejemplo?",
+    "top1": 0.6029086010799998,
+    "enviados_top5": 4356,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6029086010799998
+   },
+   {
+    "id": "P28",
+    "tipo": "numerico",
+    "rechazar": false,
+    "pregunta": "¿Cuándo y cuántos países firmaron originalmente los Acuerdos Artemisa?",
+    "top1": 0.6413249367040004,
+    "enviados_top5": 3715,
+    "rango": 2,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6292994603819997
+   },
+   {
+    "id": "P29",
+    "tipo": "numerico",
+    "rechazar": false,
+    "pregunta": "¿Cuándo firmó Argentina los Acuerdos Artemisa?",
+    "top1": 0.5574895918009998,
+    "enviados_top5": 3897,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.5574895918009998
+   },
+   {
+    "id": "P30",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Los Acuerdos Artemisa son un tratado internacional?",
+    "top1": 0.7027613684949999,
+    "enviados_top5": 3872,
+    "rango": 5,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6065344056159995
+   },
+   {
+    "id": "P31",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Cuál es la finalidad de los Acuerdos Artemisa?",
+    "top1": 0.6378720360530002,
+    "enviados_top5": 3872,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6378720360530002
+   },
+   {
+    "id": "P32",
+    "tipo": "numerico",
+    "rechazar": false,
+    "pregunta": "¿Cuántos miembros tiene la COPUOS?",
+    "top1": 0.395082522617,
+    "enviados_top5": 3277,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.395082522617
+   },
+   {
+    "id": "P33",
+    "tipo": "lista",
+    "rechazar": false,
+    "pregunta": "¿Qué tratados forman el Corpus Juris Spatialis?",
+    "top1": 0.573578534277,
+    "enviados_top5": 3628,
+    "rango": 2,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.48664872557899985
+   },
+   {
+    "id": "P34",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Cuál es la situación energética de China?",
+    "top1": 0.6193746779650001,
+    "enviados_top5": 3927,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6193746779650001
+   },
+   {
+    "id": "P35",
+    "tipo": "parafrasis",
+    "rechazar": false,
+    "pregunta": "¿Por qué la Unión Europea impulsa la descarbonización?",
+    "top1": 0.6478636188070003,
+    "enviados_top5": 3927,
+    "rango": 3,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.5192706970370001
+   },
+   {
+    "id": "N01",
+    "tipo": "fuera_del_material_lejana",
+    "rechazar": true,
+    "pregunta": "Explicame cómo funciona la fotosíntesis en las plantas",
+    "top1": 0.334499016096,
+    "enviados_top5": 4104
+   },
+   {
+    "id": "N02",
+    "tipo": "fuera_del_material_lejana",
+    "rechazar": true,
+    "pregunta": "¿Cuál es la receta de la pasta frola?",
+    "top1": 0.26496183346999996,
+    "enviados_top5": 4038
+   },
+   {
+    "id": "N03",
+    "tipo": "fuera_del_material_lejana",
+    "rechazar": true,
+    "pregunta": "Explicame el teorema de Pitágoras",
+    "top1": 0.4040039745800002,
+    "enviados_top5": 4207
+   },
+   {
+    "id": "N04",
+    "tipo": "fuera_del_material_cercana",
+    "rechazar": true,
+    "pregunta": "Explicame qué es el ransomware y cómo se previene",
+    "top1": 0.5325617427069997,
+    "enviados_top5": 4192
+   },
+   {
+    "id": "N05",
+    "tipo": "fuera_del_material_cercana",
+    "rechazar": true,
+    "pregunta": "Explicame cómo se configura un firewall con iptables",
+    "top1": 0.43910732018900006,
+    "enviados_top5": 4288
+   },
+   {
+    "id": "N06",
+    "tipo": "fuera_del_material_cercana",
+    "rechazar": true,
+    "pregunta": "Explicame cómo funciona el algoritmo de backpropagation en una red neuronal",
+    "top1": 0.6857188692040006,
+    "enviados_top5": 3842
+   },
+   {
+    "id": "N07",
+    "tipo": "fuera_del_material_cercana",
+    "rechazar": true,
+    "pregunta": "Explicame qué es el protocolo OAuth 2.0",
+    "top1": 0.47591120873999987,
+    "enviados_top5": 4208
+   },
+   {
+    "id": "N08",
+    "tipo": "fuera_del_material_cercana",
+    "rechazar": true,
+    "pregunta": "Explicame cómo se despliega una aplicación con Docker y Kubernetes",
+    "top1": 0.49774188758199944,
+    "enviados_top5": 3705
+   },
+   {
+    "id": "N09",
+    "tipo": "fuera_del_material_cercana",
+    "rechazar": true,
+    "pregunta": "¿Qué dice el Tratado de la Luna sobre la explotación minera?",
+    "top1": 0.7239707316949999,
+    "enviados_top5": 3948
+   }
+  ]
+ },
+ {
+  "cfg": {
+   "nombre": "tam400",
+   "factor": "tamaño",
+   "descripcion": "Fragmentos de 400 caracteres",
+   "tam": 400,
+   "sup": 100,
+   "parrafos": true,
+   "limpio": true,
+   "titulo": false
+  },
+  "fragmentos": 1189,
+  "largo_medio": 409.0815811606392,
+  "preguntas": [
+   {
+    "id": "P01",
+    "tipo": "lista",
+    "rechazar": false,
+    "pregunta": "¿Cuáles son los tres principios que tiene que respetar toda pericia informática?",
+    "top1": 0.7426232539010004,
+    "enviados_top5": 1712,
+    "rango": 10,
+    "frases_faltantes_top5": [
+     "Competencia e Idoneidad Profesional",
+     "Documentación Exhaustiva y Auditabilidad"
+    ],
+    "puntaje_del_rango": 0.5715293233390009
+   },
+   {
+    "id": "P02",
+    "tipo": "parafrasis",
+    "rechazar": false,
+    "pregunta": "¿Qué tengo que hacer primero cuando llego a la escena de un incidente informático?",
+    "top1": 0.6939383831180005,
+    "enviados_top5": 2077,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6939383831180005
+   },
+   {
+    "id": "P03",
+    "tipo": "tabla",
+    "rechazar": false,
+    "pregunta": "¿Qué es la memoria volátil y qué ejemplos da la guía?",
+    "top1": 0.6224374183720008,
+    "enviados_top5": 2318,
+    "rango": 4,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.5131381894820004
+   },
+   {
+    "id": "P04",
+    "tipo": "parafrasis",
+    "rechazar": false,
+    "pregunta": "¿Qué formato de imagen forense permite cifrar la imagen y es el preferido de Autopsy?",
+    "top1": 0.7605897446509998,
+    "enviados_top5": 2068,
+    "rango": 6,
+    "frases_faltantes_top5": [
+     "soporte nativo para cifrado/encripción de la imagen forense"
+    ],
+    "puntaje_del_rango": 0.7072497924420001
+   },
+   {
+    "id": "P05",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Cuál es la diferencia entre un experto en informática forense y un perito informático?",
+    "top1": 0.7336602996549995,
+    "enviados_top5": 1912,
+    "rango": 6,
+    "frases_faltantes_top5": [
+     "Auxiliar de la justicia"
+    ],
+    "puntaje_del_rango": 0.6388002803989997
+   },
+   {
+    "id": "P06",
+    "tipo": "varios_chunks",
+    "rechazar": false,
+    "pregunta": "¿En qué orden de volatilidad hay que recolectar las evidencias?",
+    "top1": 0.5210456192970006,
+    "enviados_top5": 2120,
+    "rango": 187,
+    "frases_faltantes_top5": [
+     "Registros de memoria caché y registros internos de la CPU",
+     "Documentación física, manuales, anotaciones"
+    ],
+    "puntaje_del_rango": 0.32219400687000016
+   },
+   {
+    "id": "P07",
+    "tipo": "final_del_documento",
+    "rechazar": false,
+    "pregunta": "¿Qué herramienta abierta sirve para hacer file carving sin usar la MFT?",
+    "top1": 0.666244804321,
+    "enviados_top5": 2042,
+    "rango": 3,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.5206285680379998
+   },
+   {
+    "id": "P08",
+    "tipo": "final_del_documento",
+    "rechazar": false,
+    "pregunta": "¿Qué datos se pueden extraer de un celular en una pericia?",
+    "top1": 0.6320152176309994,
+    "enviados_top5": 2273,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6320152176309994
+   },
+   {
+    "id": "P09",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Cómo funciona el RAID 5 y cuántos discos necesita como mínimo?",
+    "top1": 0.7859241045899996,
+    "enviados_top5": 2242,
+    "rango": 7,
+    "frases_faltantes_top5": [
+     "Distribuye la información y los bloques de paridad entre todas las unidades"
+    ],
+    "puntaje_del_rango": 0.666730254444
+   },
+   {
+    "id": "P10",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿En qué orden hay que restaurar las copias de seguridad incrementales?",
+    "top1": 0.7242418649619994,
+    "enviados_top5": 1983,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.7242418649619994
+   },
+   {
+    "id": "P11",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué es un backup diferencial?",
+    "top1": 0.671737646869,
+    "enviados_top5": 2086,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.671737646869
+   },
+   {
+    "id": "P12",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué es una auditoría de sistemas de información?",
+    "top1": 0.7407423018360002,
+    "enviados_top5": 2328,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.7407423018360002
+   },
+   {
+    "id": "P13",
+    "tipo": "tabla",
+    "rechazar": false,
+    "pregunta": "¿Qué ventajas tiene la auditoría externa respecto de la interna?",
+    "top1": 0.7893354060749997,
+    "enviados_top5": 2069,
+    "rango": 2,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6350691555200001
+   },
+   {
+    "id": "P14",
+    "tipo": "final_del_documento",
+    "rechazar": false,
+    "pregunta": "¿Qué es MITRE ATT&CK?",
+    "top1": 0.5960309372529993,
+    "enviados_top5": 2016,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.5960309372529993
+   },
+   {
+    "id": "P15",
+    "tipo": "final_del_documento",
+    "rechazar": false,
+    "pregunta": "Explicame la analogía del detective para entender los archivos de log",
+    "top1": 0.7298956999210003,
+    "enviados_top5": 2116,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.7298956999210003
+   },
+   {
+    "id": "P16",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué es la autorización dentro del modelo AAA?",
+    "top1": 0.6511419217830002,
+    "enviados_top5": 2177,
+    "rango": 4,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.570581639825999
+   },
+   {
+    "id": "P17",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué dice el principio de mínimo privilegio?",
+    "top1": 0.5382741743949998,
+    "enviados_top5": 1876,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.5382741743949998
+   },
+   {
+    "id": "P18",
+    "tipo": "tabla",
+    "rechazar": false,
+    "pregunta": "¿Cómo maneja Linux el superusuario y los privilegios reducidos?",
+    "top1": 0.7084234089020001,
+    "enviados_top5": 2104,
+    "rango": 2,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.7003617039600007
+   },
+   {
+    "id": "P19",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué significa defensa en profundidad?",
+    "top1": 0.6004277716790001,
+    "enviados_top5": 2253,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6004277716790001
+   },
+   {
+    "id": "P20",
+    "tipo": "parafrasis",
+    "rechazar": false,
+    "pregunta": "¿Por qué se dice que la seguridad es tan fuerte como su parte más débil?",
+    "top1": 0.689536779019,
+    "enviados_top5": 2199,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.689536779019
+   },
+   {
+    "id": "P21",
+    "tipo": "parafrasis",
+    "rechazar": false,
+    "pregunta": "¿Por qué no conviene dejar las contraseñas que vienen de fábrica?",
+    "top1": 0.6637393599759998,
+    "enviados_top5": 2267,
+    "rango": 84,
+    "frases_faltantes_top5": [
+     "modificar credenciales de fábrica"
+    ],
+    "puntaje_del_rango": 0.4089453474049998
+   },
+   {
+    "id": "P22",
+    "tipo": "varios_chunks",
+    "rechazar": false,
+    "pregunta": "Enumerame los 8 principios de seguridad para diseñar una red segura",
+    "top1": 0.7263313526660001,
+    "enviados_top5": 2067,
+    "rango": 9,
+    "frases_faltantes_top5": [
+     "Mínimo privilegio: Cualquier objeto"
+    ],
+    "puntaje_del_rango": 0.5603383109179995
+   },
+   {
+    "id": "P23",
+    "tipo": "final_del_documento",
+    "rechazar": false,
+    "pregunta": "¿Cuándo se considera que una autenticación es fuerte?",
+    "top1": 0.6832168190400001,
+    "enviados_top5": 2254,
+    "rango": 4,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6424549339259997
+   },
+   {
+    "id": "P24",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué hacen las dendritas y el axón en una neurona biológica?",
+    "top1": 0.7099123898179994,
+    "enviados_top5": 2210,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.7099123898179994
+   },
+   {
+    "id": "P25",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué cálculo hace internamente la neurona del perceptrón simple?",
+    "top1": 0.793062323859,
+    "enviados_top5": 2251,
+    "rango": 2,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.7852799489219999
+   },
+   {
+    "id": "P26",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué ejemplo se usa para explicar cómo codificar información en una neurona?",
+    "top1": 0.7378119239790009,
+    "enviados_top5": 2205,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.7378119239790009
+   },
+   {
+    "id": "P27",
+    "tipo": "numerico",
+    "rechazar": false,
+    "pregunta": "¿Qué valores de pesos y de sesgo se proponen para resolver el ejemplo?",
+    "top1": 0.6435817632699995,
+    "enviados_top5": 2312,
+    "rango": 2,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.618370668519
+   },
+   {
+    "id": "P28",
+    "tipo": "numerico",
+    "rechazar": false,
+    "pregunta": "¿Cuándo y cuántos países firmaron originalmente los Acuerdos Artemisa?",
+    "top1": 0.629436174155,
+    "enviados_top5": 2276,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.629436174155
+   },
+   {
+    "id": "P29",
+    "tipo": "numerico",
+    "rechazar": false,
+    "pregunta": "¿Cuándo firmó Argentina los Acuerdos Artemisa?",
+    "top1": 0.529338626683,
+    "enviados_top5": 1878,
+    "rango": 18,
+    "frases_faltantes_top5": [
+     "Argentina lo firmó el 27 de julio de 2023"
+    ],
+    "puntaje_del_rango": 0.3759128320419999
+   },
+   {
+    "id": "P30",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Los Acuerdos Artemisa son un tratado internacional?",
+    "top1": 0.6558421083499999,
+    "enviados_top5": 2002,
+    "rango": 11,
+    "frases_faltantes_top5": [
+     "compromiso político"
+    ],
+    "puntaje_del_rango": 0.5430105697439999
+   },
+   {
+    "id": "P31",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Cuál es la finalidad de los Acuerdos Artemisa?",
+    "top1": 0.6317114109579997,
+    "enviados_top5": 1927,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6317114109579997
+   },
+   {
+    "id": "P32",
+    "tipo": "numerico",
+    "rechazar": false,
+    "pregunta": "¿Cuántos miembros tiene la COPUOS?",
+    "top1": 0.5768684528960003,
+    "enviados_top5": 1727,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.5768684528960003
+   },
+   {
+    "id": "P33",
+    "tipo": "lista",
+    "rechazar": false,
+    "pregunta": "¿Qué tratados forman el Corpus Juris Spatialis?",
+    "top1": 0.5627439681910001,
+    "enviados_top5": 1994,
+    "rango": 3,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.48383411689500005
+   },
+   {
+    "id": "P34",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Cuál es la situación energética de China?",
+    "top1": 0.6410021030510004,
+    "enviados_top5": 1945,
+    "rango": 2,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.618871821455
+   },
+   {
+    "id": "P35",
+    "tipo": "parafrasis",
+    "rechazar": false,
+    "pregunta": "¿Por qué la Unión Europea impulsa la descarbonización?",
+    "top1": 0.6827968491960017,
+    "enviados_top5": 2065,
+    "rango": 3,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.54991216943
+   },
+   {
+    "id": "N01",
+    "tipo": "fuera_del_material_lejana",
+    "rechazar": true,
+    "pregunta": "Explicame cómo funciona la fotosíntesis en las plantas",
+    "top1": 0.5073028551109995,
+    "enviados_top5": 2119
+   },
+   {
+    "id": "N02",
+    "tipo": "fuera_del_material_lejana",
+    "rechazar": true,
+    "pregunta": "¿Cuál es la receta de la pasta frola?",
+    "top1": 0.26068153025199997,
+    "enviados_top5": 2034
+   },
+   {
+    "id": "N03",
+    "tipo": "fuera_del_material_lejana",
+    "rechazar": true,
+    "pregunta": "Explicame el teorema de Pitágoras",
+    "top1": 0.4183675845280001,
+    "enviados_top5": 2238
+   },
+   {
+    "id": "N04",
+    "tipo": "fuera_del_material_cercana",
+    "rechazar": true,
+    "pregunta": "Explicame qué es el ransomware y cómo se previene",
+    "top1": 0.5644673764290001,
+    "enviados_top5": 1722
+   },
+   {
+    "id": "N05",
+    "tipo": "fuera_del_material_cercana",
+    "rechazar": true,
+    "pregunta": "Explicame cómo se configura un firewall con iptables",
+    "top1": 0.4563609661950003,
+    "enviados_top5": 2206
+   },
+   {
+    "id": "N06",
+    "tipo": "fuera_del_material_cercana",
+    "rechazar": true,
+    "pregunta": "Explicame cómo funciona el algoritmo de backpropagation en una red neuronal",
+    "top1": 0.6646855573259997,
+    "enviados_top5": 2289
+   },
+   {
+    "id": "N07",
+    "tipo": "fuera_del_material_cercana",
+    "rechazar": true,
+    "pregunta": "Explicame qué es el protocolo OAuth 2.0",
+    "top1": 0.49440258548299953,
+    "enviados_top5": 2214
+   },
+   {
+    "id": "N08",
+    "tipo": "fuera_del_material_cercana",
+    "rechazar": true,
+    "pregunta": "Explicame cómo se despliega una aplicación con Docker y Kubernetes",
+    "top1": 0.48755392635999983,
+    "enviados_top5": 2017
+   },
+   {
+    "id": "N09",
+    "tipo": "fuera_del_material_cercana",
+    "rechazar": true,
+    "pregunta": "¿Qué dice el Tratado de la Luna sobre la explotación minera?",
+    "top1": 0.6926672832909994,
+    "enviados_top5": 2128
+   }
+  ]
+ },
+ {
+  "cfg": {
+   "nombre": "tam600",
+   "factor": "tamaño",
+   "descripcion": "Fragmentos de 600 caracteres",
+   "tam": 600,
+   "sup": 100,
+   "parrafos": true,
+   "limpio": true,
+   "titulo": false
+  },
+  "fragmentos": 775,
+  "largo_medio": 577.6206451612903,
+  "preguntas": [
+   {
+    "id": "P01",
+    "tipo": "lista",
+    "rechazar": false,
+    "pregunta": "¿Cuáles son los tres principios que tiene que respetar toda pericia informática?",
+    "top1": 0.6843358253329992,
+    "enviados_top5": 2919,
+    "rango": 2,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6444005370109999
+   },
+   {
+    "id": "P02",
+    "tipo": "parafrasis",
+    "rechazar": false,
+    "pregunta": "¿Qué tengo que hacer primero cuando llego a la escena de un incidente informático?",
+    "top1": 0.6553915674289994,
+    "enviados_top5": 3033,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6553915674289994
+   },
+   {
+    "id": "P03",
+    "tipo": "tabla",
+    "rechazar": false,
+    "pregunta": "¿Qué es la memoria volátil y qué ejemplos da la guía?",
+    "top1": 0.5756912380930004,
+    "enviados_top5": 3060,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.5756912380930004
+   },
+   {
+    "id": "P04",
+    "tipo": "parafrasis",
+    "rechazar": false,
+    "pregunta": "¿Qué formato de imagen forense permite cifrar la imagen y es el preferido de Autopsy?",
+    "top1": 0.7647894699600002,
+    "enviados_top5": 2681,
+    "rango": 3,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.722695568679001
+   },
+   {
+    "id": "P05",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Cuál es la diferencia entre un experto en informática forense y un perito informático?",
+    "top1": 0.7336602996549995,
+    "enviados_top5": 2931,
+    "rango": 2,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6899821567219988
+   },
+   {
+    "id": "P06",
+    "tipo": "varios_chunks",
+    "rechazar": false,
+    "pregunta": "¿En qué orden de volatilidad hay que recolectar las evidencias?",
+    "top1": 0.5822947363709999,
+    "enviados_top5": 2779,
+    "rango": 44,
+    "frases_faltantes_top5": [
+     "Registros de memoria caché y registros internos de la CPU",
+     "Documentación física, manuales, anotaciones"
+    ],
+    "puntaje_del_rango": 0.39194074980399984
+   },
+   {
+    "id": "P07",
+    "tipo": "final_del_documento",
+    "rechazar": false,
+    "pregunta": "¿Qué herramienta abierta sirve para hacer file carving sin usar la MFT?",
+    "top1": 0.6450730778389999,
+    "enviados_top5": 2838,
+    "rango": 10,
+    "frases_faltantes_top5": [
+     "File Carving (escaneo crudo sin MFT/FAT)"
+    ],
+    "puntaje_del_rango": 0.46168695291499984
+   },
+   {
+    "id": "P08",
+    "tipo": "final_del_documento",
+    "rechazar": false,
+    "pregunta": "¿Qué datos se pueden extraer de un celular en una pericia?",
+    "top1": 0.6861017922350001,
+    "enviados_top5": 3054,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6861017922350001
+   },
+   {
+    "id": "P09",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Cómo funciona el RAID 5 y cuántos discos necesita como mínimo?",
+    "top1": 0.7531656387689997,
+    "enviados_top5": 3036,
+    "rango": 3,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.7342969436860003
+   },
+   {
+    "id": "P10",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿En qué orden hay que restaurar las copias de seguridad incrementales?",
+    "top1": 0.7242418649619994,
+    "enviados_top5": 2625,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.7242418649619994
+   },
+   {
+    "id": "P11",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué es un backup diferencial?",
+    "top1": 0.671737646869,
+    "enviados_top5": 2828,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.671737646869
+   },
+   {
+    "id": "P12",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué es una auditoría de sistemas de información?",
+    "top1": 0.7308985967970004,
+    "enviados_top5": 2831,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.7308985967970004
+   },
+   {
+    "id": "P13",
+    "tipo": "tabla",
+    "rechazar": false,
+    "pregunta": "¿Qué ventajas tiene la auditoría externa respecto de la interna?",
+    "top1": 0.7534754672089989,
+    "enviados_top5": 3111,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.7534754672089989
+   },
+   {
+    "id": "P14",
+    "tipo": "final_del_documento",
+    "rechazar": false,
+    "pregunta": "¿Qué es MITRE ATT&CK?",
+    "top1": 0.5927794137740002,
+    "enviados_top5": 2994,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.5927794137740002
+   },
+   {
+    "id": "P15",
+    "tipo": "final_del_documento",
+    "rechazar": false,
+    "pregunta": "Explicame la analogía del detective para entender los archivos de log",
+    "top1": 0.7267022065709998,
+    "enviados_top5": 2955,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.7267022065709998
+   },
+   {
+    "id": "P16",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué es la autorización dentro del modelo AAA?",
+    "top1": 0.652362228991,
+    "enviados_top5": 2907,
+    "rango": 3,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.570581639825999
+   },
+   {
+    "id": "P17",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué dice el principio de mínimo privilegio?",
+    "top1": 0.4824806542530001,
+    "enviados_top5": 2608,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.4824806542530001
+   },
+   {
+    "id": "P18",
+    "tipo": "tabla",
+    "rechazar": false,
+    "pregunta": "¿Cómo maneja Linux el superusuario y los privilegios reducidos?",
+    "top1": 0.7208124008839996,
+    "enviados_top5": 2866,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.7208124008839996
+   },
+   {
+    "id": "P19",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué significa defensa en profundidad?",
+    "top1": 0.5005009549730003,
+    "enviados_top5": 3150,
+    "rango": 2,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.49690090145699983
+   },
+   {
+    "id": "P20",
+    "tipo": "parafrasis",
+    "rechazar": false,
+    "pregunta": "¿Por qué se dice que la seguridad es tan fuerte como su parte más débil?",
+    "top1": 0.6702905869279998,
+    "enviados_top5": 3194,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6702905869279998
+   },
+   {
+    "id": "P21",
+    "tipo": "parafrasis",
+    "rechazar": false,
+    "pregunta": "¿Por qué no conviene dejar las contraseñas que vienen de fábrica?",
+    "top1": 0.6700010488720002,
+    "enviados_top5": 3041,
+    "rango": 78,
+    "frases_faltantes_top5": [
+     "modificar credenciales de fábrica"
+    ],
+    "puntaje_del_rango": 0.391101571021
+   },
+   {
+    "id": "P22",
+    "tipo": "varios_chunks",
+    "rechazar": false,
+    "pregunta": "Enumerame los 8 principios de seguridad para diseñar una red segura",
+    "top1": 0.7263313526660001,
+    "enviados_top5": 3062,
+    "rango": 4,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6194852469879998
+   },
+   {
+    "id": "P23",
+    "tipo": "final_del_documento",
+    "rechazar": false,
+    "pregunta": "¿Cuándo se considera que una autenticación es fuerte?",
+    "top1": 0.7149602111170004,
+    "enviados_top5": 2917,
+    "rango": 4,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.638649523691
+   },
+   {
+    "id": "P24",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué hacen las dendritas y el axón en una neurona biológica?",
+    "top1": 0.6225065898499992,
+    "enviados_top5": 2997,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6225065898499992
+   },
+   {
+    "id": "P25",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué cálculo hace internamente la neurona del perceptrón simple?",
+    "top1": 0.7667645954849996,
+    "enviados_top5": 3319,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.7667645954849996
+   },
+   {
+    "id": "P26",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué ejemplo se usa para explicar cómo codificar información en una neurona?",
+    "top1": 0.7050871652379999,
+    "enviados_top5": 3129,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.7050871652379999
+   },
+   {
+    "id": "P27",
+    "tipo": "numerico",
+    "rechazar": false,
+    "pregunta": "¿Qué valores de pesos y de sesgo se proponen para resolver el ejemplo?",
+    "top1": 0.6744520336999996,
+    "enviados_top5": 3118,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6744520336999996
+   },
+   {
+    "id": "P28",
+    "tipo": "numerico",
+    "rechazar": false,
+    "pregunta": "¿Cuándo y cuántos países firmaron originalmente los Acuerdos Artemisa?",
+    "top1": 0.6415403257929996,
+    "enviados_top5": 2757,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6415403257929996
+   },
+   {
+    "id": "P29",
+    "tipo": "numerico",
+    "rechazar": false,
+    "pregunta": "¿Cuándo firmó Argentina los Acuerdos Artemisa?",
+    "top1": 0.555335739607,
+    "enviados_top5": 2298,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.555335739607
+   },
+   {
+    "id": "P30",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Los Acuerdos Artemisa son un tratado internacional?",
+    "top1": 0.6703243163480006,
+    "enviados_top5": 2504,
+    "rango": 12,
+    "frases_faltantes_top5": [
+     "compromiso político"
+    ],
+    "puntaje_del_rango": 0.5430105697439999
+   },
+   {
+    "id": "P31",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Cuál es la finalidad de los Acuerdos Artemisa?",
+    "top1": 0.6317114109579997,
+    "enviados_top5": 2016,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6317114109579997
+   },
+   {
+    "id": "P32",
+    "tipo": "numerico",
+    "rechazar": false,
+    "pregunta": "¿Cuántos miembros tiene la COPUOS?",
+    "top1": 0.4759211464650002,
+    "enviados_top5": 2404,
+    "rango": 3,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.395082522617
+   },
+   {
+    "id": "P33",
+    "tipo": "lista",
+    "rechazar": false,
+    "pregunta": "¿Qué tratados forman el Corpus Juris Spatialis?",
+    "top1": 0.5847882381140003,
+    "enviados_top5": 2845,
+    "rango": 2,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.48664872557899985
+   },
+   {
+    "id": "P34",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Cuál es la situación energética de China?",
+    "top1": 0.6514167988879994,
+    "enviados_top5": 2980,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6514167988879994
+   },
+   {
+    "id": "P35",
+    "tipo": "parafrasis",
+    "rechazar": false,
+    "pregunta": "¿Por qué la Unión Europea impulsa la descarbonización?",
+    "top1": 0.6478636188070003,
+    "enviados_top5": 2971,
+    "rango": 3,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.54991216943
+   },
+   {
+    "id": "N01",
+    "tipo": "fuera_del_material_lejana",
+    "rechazar": true,
+    "pregunta": "Explicame cómo funciona la fotosíntesis en las plantas",
+    "top1": 0.336884372373,
+    "enviados_top5": 3185
+   },
+   {
+    "id": "N02",
+    "tipo": "fuera_del_material_lejana",
+    "rechazar": true,
+    "pregunta": "¿Cuál es la receta de la pasta frola?",
+    "top1": 0.2595283383789999,
+    "enviados_top5": 3173
+   },
+   {
+    "id": "N03",
+    "tipo": "fuera_del_material_lejana",
+    "rechazar": true,
+    "pregunta": "Explicame el teorema de Pitágoras",
+    "top1": 0.44295917704100013,
+    "enviados_top5": 3195
+   },
+   {
+    "id": "N04",
+    "tipo": "fuera_del_material_cercana",
+    "rechazar": true,
+    "pregunta": "Explicame qué es el ransomware y cómo se previene",
+    "top1": 0.5489745874839999,
+    "enviados_top5": 2752
+   },
+   {
+    "id": "N05",
+    "tipo": "fuera_del_material_cercana",
+    "rechazar": true,
+    "pregunta": "Explicame cómo se configura un firewall con iptables",
+    "top1": 0.4562173150420002,
+    "enviados_top5": 3111
+   },
+   {
+    "id": "N06",
+    "tipo": "fuera_del_material_cercana",
+    "rechazar": true,
+    "pregunta": "Explicame cómo funciona el algoritmo de backpropagation en una red neuronal",
+    "top1": 0.6857188692040006,
+    "enviados_top5": 2937
+   },
+   {
+    "id": "N07",
+    "tipo": "fuera_del_material_cercana",
+    "rechazar": true,
+    "pregunta": "Explicame qué es el protocolo OAuth 2.0",
+    "top1": 0.4687741615649998,
+    "enviados_top5": 2892
+   },
+   {
+    "id": "N08",
+    "tipo": "fuera_del_material_cercana",
+    "rechazar": true,
+    "pregunta": "Explicame cómo se despliega una aplicación con Docker y Kubernetes",
+    "top1": 0.48767683350800006,
+    "enviados_top5": 2998
+   },
+   {
+    "id": "N09",
+    "tipo": "fuera_del_material_cercana",
+    "rechazar": true,
+    "pregunta": "¿Qué dice el Tratado de la Luna sobre la explotación minera?",
+    "top1": 0.6926672832909994,
+    "enviados_top5": 2674
+   }
+  ]
+ },
+ {
+  "cfg": {
+   "nombre": "tam1200",
+   "factor": "tamaño",
+   "descripcion": "Fragmentos de 1200 caracteres",
+   "tam": 1200,
+   "sup": 100,
+   "parrafos": true,
+   "limpio": true,
+   "titulo": false
+  },
+  "fragmentos": 366,
+  "largo_medio": 1117.8907103825136,
+  "preguntas": [
+   {
+    "id": "P01",
+    "tipo": "lista",
+    "rechazar": false,
+    "pregunta": "¿Cuáles son los tres principios que tiene que respetar toda pericia informática?",
+    "top1": 0.6863438910939997,
+    "enviados_top5": 5719,
+    "rango": 2,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6521663148970004
+   },
+   {
+    "id": "P02",
+    "tipo": "parafrasis",
+    "rechazar": false,
+    "pregunta": "¿Qué tengo que hacer primero cuando llego a la escena de un incidente informático?",
+    "top1": 0.6532255116900004,
+    "enviados_top5": 5780,
+    "rango": 4,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6030680045970003
+   },
+   {
+    "id": "P03",
+    "tipo": "tabla",
+    "rechazar": false,
+    "pregunta": "¿Qué es la memoria volátil y qué ejemplos da la guía?",
+    "top1": 0.492900117604,
+    "enviados_top5": 5788,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.492900117604
+   },
+   {
+    "id": "P04",
+    "tipo": "parafrasis",
+    "rechazar": false,
+    "pregunta": "¿Qué formato de imagen forense permite cifrar la imagen y es el preferido de Autopsy?",
+    "top1": 0.7740455260140001,
+    "enviados_top5": 5826,
+    "rango": 4,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.621126467935
+   },
+   {
+    "id": "P05",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Cuál es la diferencia entre un experto en informática forense y un perito informático?",
+    "top1": 0.7357173649279997,
+    "enviados_top5": 5804,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.7357173649279997
+   },
+   {
+    "id": "P06",
+    "tipo": "varios_chunks",
+    "rechazar": false,
+    "pregunta": "¿En qué orden de volatilidad hay que recolectar las evidencias?",
+    "top1": 0.5487288076970002,
+    "enviados_top5": 5883,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.5487288076970002
+   },
+   {
+    "id": "P07",
+    "tipo": "final_del_documento",
+    "rechazar": false,
+    "pregunta": "¿Qué herramienta abierta sirve para hacer file carving sin usar la MFT?",
+    "top1": 0.5415188558750001,
+    "enviados_top5": 5458,
+    "rango": 3,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.4837247161629998
+   },
+   {
+    "id": "P08",
+    "tipo": "final_del_documento",
+    "rechazar": false,
+    "pregunta": "¿Qué datos se pueden extraer de un celular en una pericia?",
+    "top1": 0.6838933783579997,
+    "enviados_top5": 5917,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6838933783579997
+   },
+   {
+    "id": "P09",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Cómo funciona el RAID 5 y cuántos discos necesita como mínimo?",
+    "top1": 0.7691500276900004,
+    "enviados_top5": 5952,
+    "rango": 3,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.7331496443460004
+   },
+   {
+    "id": "P10",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿En qué orden hay que restaurar las copias de seguridad incrementales?",
+    "top1": 0.7205121955510004,
+    "enviados_top5": 6163,
+    "rango": 2,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6525314254160001
+   },
+   {
+    "id": "P11",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué es un backup diferencial?",
+    "top1": 0.6333731896680008,
+    "enviados_top5": 6163,
+    "rango": 2,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6160655667719999
+   },
+   {
+    "id": "P12",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué es una auditoría de sistemas de información?",
+    "top1": 0.6939770817380005,
+    "enviados_top5": 5776,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6939770817380005
+   },
+   {
+    "id": "P13",
+    "tipo": "tabla",
+    "rechazar": false,
+    "pregunta": "¿Qué ventajas tiene la auditoría externa respecto de la interna?",
+    "top1": 0.6440413153950001,
+    "enviados_top5": 6010,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6440413153950001
+   },
+   {
+    "id": "P14",
+    "tipo": "final_del_documento",
+    "rechazar": false,
+    "pregunta": "¿Qué es MITRE ATT&CK?",
+    "top1": 0.542887642629,
+    "enviados_top5": 5770,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.542887642629
+   },
+   {
+    "id": "P15",
+    "tipo": "final_del_documento",
+    "rechazar": false,
+    "pregunta": "Explicame la analogía del detective para entender los archivos de log",
+    "top1": 0.6807713545879999,
+    "enviados_top5": 6237,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6807713545879999
+   },
+   {
+    "id": "P16",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué es la autorización dentro del modelo AAA?",
+    "top1": 0.6664822959660003,
+    "enviados_top5": 5866,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6664822959660003
+   },
+   {
+    "id": "P17",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué dice el principio de mínimo privilegio?",
+    "top1": 0.43771003212799997,
+    "enviados_top5": 5591,
+    "rango": 8,
+    "frases_faltantes_top5": [
+     "únicamente los privilegios estrictamente necesarios"
+    ],
+    "puntaje_del_rango": 0.384950694228
+   },
+   {
+    "id": "P18",
+    "tipo": "tabla",
+    "rechazar": false,
+    "pregunta": "¿Cómo maneja Linux el superusuario y los privilegios reducidos?",
+    "top1": 0.6923115905019999,
+    "enviados_top5": 5873,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6923115905019999
+   },
+   {
+    "id": "P19",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué significa defensa en profundidad?",
+    "top1": 0.5038654103209997,
+    "enviados_top5": 6105,
+    "rango": 5,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.4619921534020004
+   },
+   {
+    "id": "P20",
+    "tipo": "parafrasis",
+    "rechazar": false,
+    "pregunta": "¿Por qué se dice que la seguridad es tan fuerte como su parte más débil?",
+    "top1": 0.6335888283530001,
+    "enviados_top5": 5393,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6335888283530001
+   },
+   {
+    "id": "P21",
+    "tipo": "parafrasis",
+    "rechazar": false,
+    "pregunta": "¿Por qué no conviene dejar las contraseñas que vienen de fábrica?",
+    "top1": 0.6729609906989992,
+    "enviados_top5": 5473,
+    "rango": 8,
+    "frases_faltantes_top5": [
+     "modificar credenciales de fábrica"
+    ],
+    "puntaje_del_rango": 0.48791166949000003
+   },
+   {
+    "id": "P22",
+    "tipo": "varios_chunks",
+    "rechazar": false,
+    "pregunta": "Enumerame los 8 principios de seguridad para diseñar una red segura",
+    "top1": 0.7219741956800002,
+    "enviados_top5": 5554,
+    "rango": 2,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.7038542514519994
+   },
+   {
+    "id": "P23",
+    "tipo": "final_del_documento",
+    "rechazar": false,
+    "pregunta": "¿Cuándo se considera que una autenticación es fuerte?",
+    "top1": 0.7078193180589997,
+    "enviados_top5": 5942,
+    "rango": 8,
+    "frases_faltantes_top5": [
+     "produce Autenticación Fuerte"
+    ],
+    "puntaje_del_rango": 0.514917270128
+   },
+   {
+    "id": "P24",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué hacen las dendritas y el axón en una neurona biológica?",
+    "top1": 0.6345536490160004,
+    "enviados_top5": 5765,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6345536490160004
+   },
+   {
+    "id": "P25",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué cálculo hace internamente la neurona del perceptrón simple?",
+    "top1": 0.7897350641199998,
+    "enviados_top5": 5608,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.7897350641199998
+   },
+   {
+    "id": "P26",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué ejemplo se usa para explicar cómo codificar información en una neurona?",
+    "top1": 0.677027267345,
+    "enviados_top5": 5923,
+    "rango": 3,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6239722803609996
+   },
+   {
+    "id": "P27",
+    "tipo": "numerico",
+    "rechazar": false,
+    "pregunta": "¿Qué valores de pesos y de sesgo se proponen para resolver el ejemplo?",
+    "top1": 0.5626418155619998,
+    "enviados_top5": 6197,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.5626418155619998
+   },
+   {
+    "id": "P28",
+    "tipo": "numerico",
+    "rechazar": false,
+    "pregunta": "¿Cuándo y cuántos países firmaron originalmente los Acuerdos Artemisa?",
+    "top1": 0.6292994603819997,
+    "enviados_top5": 5518,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6292994603819997
+   },
+   {
+    "id": "P29",
+    "tipo": "numerico",
+    "rechazar": false,
+    "pregunta": "¿Cuándo firmó Argentina los Acuerdos Artemisa?",
+    "top1": 0.5574895918009998,
+    "enviados_top5": 5236,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.5574895918009998
+   },
+   {
+    "id": "P30",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Los Acuerdos Artemisa son un tratado internacional?",
+    "top1": 0.6546270177930003,
+    "enviados_top5": 5222,
+    "rango": 3,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6122071190829993
+   },
+   {
+    "id": "P31",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Cuál es la finalidad de los Acuerdos Artemisa?",
+    "top1": 0.6043776131840004,
+    "enviados_top5": 5518,
+    "rango": 2,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.5826846010550009
+   },
+   {
+    "id": "P32",
+    "tipo": "numerico",
+    "rechazar": false,
+    "pregunta": "¿Cuántos miembros tiene la COPUOS?",
+    "top1": 0.39624735376399994,
+    "enviados_top5": 4978,
+    "rango": 2,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.32548356413300034
+   },
+   {
+    "id": "P33",
+    "tipo": "lista",
+    "rechazar": false,
+    "pregunta": "¿Qué tratados forman el Corpus Juris Spatialis?",
+    "top1": 0.4265720057750001,
+    "enviados_top5": 5547,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.4265720057750001
+   },
+   {
+    "id": "P34",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Cuál es la situación energética de China?",
+    "top1": 0.6062623943550002,
+    "enviados_top5": 5495,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6062623943550002
+   },
+   {
+    "id": "P35",
+    "tipo": "parafrasis",
+    "rechazar": false,
+    "pregunta": "¿Por qué la Unión Europea impulsa la descarbonización?",
+    "top1": 0.6291923749570008,
+    "enviados_top5": 4982,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6291923749570008
+   },
+   {
+    "id": "N01",
+    "tipo": "fuera_del_material_lejana",
+    "rechazar": true,
+    "pregunta": "Explicame cómo funciona la fotosíntesis en las plantas",
+    "top1": 0.3397344844039999,
+    "enviados_top5": 6046
+   },
+   {
+    "id": "N02",
+    "tipo": "fuera_del_material_lejana",
+    "rechazar": true,
+    "pregunta": "¿Cuál es la receta de la pasta frola?",
+    "top1": 0.24533397354800013,
+    "enviados_top5": 6111
+   },
+   {
+    "id": "N03",
+    "tipo": "fuera_del_material_lejana",
+    "rechazar": true,
+    "pregunta": "Explicame el teorema de Pitágoras",
+    "top1": 0.3951944740120003,
+    "enviados_top5": 5953
+   },
+   {
+    "id": "N04",
+    "tipo": "fuera_del_material_cercana",
+    "rechazar": true,
+    "pregunta": "Explicame qué es el ransomware y cómo se previene",
+    "top1": 0.5379563438260004,
+    "enviados_top5": 6010
+   },
+   {
+    "id": "N05",
+    "tipo": "fuera_del_material_cercana",
+    "rechazar": true,
+    "pregunta": "Explicame cómo se configura un firewall con iptables",
+    "top1": 0.4222190980969998,
+    "enviados_top5": 6344
+   },
+   {
+    "id": "N06",
+    "tipo": "fuera_del_material_cercana",
+    "rechazar": true,
+    "pregunta": "Explicame cómo funciona el algoritmo de backpropagation en una red neuronal",
+    "top1": 0.6743129635910001,
+    "enviados_top5": 6049
+   },
+   {
+    "id": "N07",
+    "tipo": "fuera_del_material_cercana",
+    "rechazar": true,
+    "pregunta": "Explicame qué es el protocolo OAuth 2.0",
+    "top1": 0.48370528734399976,
+    "enviados_top5": 6080
+   },
+   {
+    "id": "N08",
+    "tipo": "fuera_del_material_cercana",
+    "rechazar": true,
+    "pregunta": "Explicame cómo se despliega una aplicación con Docker y Kubernetes",
+    "top1": 0.441787638049,
+    "enviados_top5": 5748
+   },
+   {
+    "id": "N09",
+    "tipo": "fuera_del_material_cercana",
+    "rechazar": true,
+    "pregunta": "¿Qué dice el Tratado de la Luna sobre la explotación minera?",
+    "top1": 0.6739633976169999,
+    "enviados_top5": 5471
+   }
+  ]
+ },
+ {
+  "cfg": {
+   "nombre": "tam1600",
+   "factor": "tamaño",
+   "descripcion": "Fragmentos de 1600 caracteres",
+   "tam": 1600,
+   "sup": 100,
+   "parrafos": true,
+   "limpio": true,
+   "titulo": false
+  },
+  "fragmentos": 271,
+  "largo_medio": 1476.6937269372693,
+  "preguntas": [
+   {
+    "id": "P01",
+    "tipo": "lista",
+    "rechazar": false,
+    "pregunta": "¿Cuáles son los tres principios que tiene que respetar toda pericia informática?",
+    "top1": 0.7034216724320008,
+    "enviados_top5": 8047,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.7034216724320008
+   },
+   {
+    "id": "P02",
+    "tipo": "parafrasis",
+    "rechazar": false,
+    "pregunta": "¿Qué tengo que hacer primero cuando llego a la escena de un incidente informático?",
+    "top1": 0.6822083610200007,
+    "enviados_top5": 7629,
+    "rango": 3,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6048042464330009
+   },
+   {
+    "id": "P03",
+    "tipo": "tabla",
+    "rechazar": false,
+    "pregunta": "¿Qué es la memoria volátil y qué ejemplos da la guía?",
+    "top1": 0.5129392031090001,
+    "enviados_top5": 8192,
+    "rango": 32,
+    "frases_faltantes_top5": [
+     "se destruye al cortar el suministro eléctrico"
+    ],
+    "puntaje_del_rango": 0.42514859319400045
+   },
+   {
+    "id": "P04",
+    "tipo": "parafrasis",
+    "rechazar": false,
+    "pregunta": "¿Qué formato de imagen forense permite cifrar la imagen y es el preferido de Autopsy?",
+    "top1": 0.6730053696330007,
+    "enviados_top5": 7718,
+    "rango": 2,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6582243551720006
+   },
+   {
+    "id": "P05",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Cuál es la diferencia entre un experto en informática forense y un perito informático?",
+    "top1": 0.7475493578819998,
+    "enviados_top5": 7977,
+    "rango": 3,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6400215838509998
+   },
+   {
+    "id": "P06",
+    "tipo": "varios_chunks",
+    "rechazar": false,
+    "pregunta": "¿En qué orden de volatilidad hay que recolectar las evidencias?",
+    "top1": 0.4907915011740003,
+    "enviados_top5": 7561,
+    "rango": 11,
+    "frases_faltantes_top5": [
+     "Registros de memoria caché y registros internos de la CPU",
+     "Documentación física, manuales, anotaciones"
+    ],
+    "puntaje_del_rango": 0.4367433175030003
+   },
+   {
+    "id": "P07",
+    "tipo": "final_del_documento",
+    "rechazar": false,
+    "pregunta": "¿Qué herramienta abierta sirve para hacer file carving sin usar la MFT?",
+    "top1": 0.500560876321,
+    "enviados_top5": 7900,
+    "rango": 4,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.4606714767419997
+   },
+   {
+    "id": "P08",
+    "tipo": "final_del_documento",
+    "rechazar": false,
+    "pregunta": "¿Qué datos se pueden extraer de un celular en una pericia?",
+    "top1": 0.6671247707779998,
+    "enviados_top5": 7593,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6671247707779998
+   },
+   {
+    "id": "P09",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Cómo funciona el RAID 5 y cuántos discos necesita como mínimo?",
+    "top1": 0.7512511421010001,
+    "enviados_top5": 7307,
+    "rango": 2,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.7444027018789999
+   },
+   {
+    "id": "P10",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿En qué orden hay que restaurar las copias de seguridad incrementales?",
+    "top1": 0.7497199935999995,
+    "enviados_top5": 7333,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.7497199935999995
+   },
+   {
+    "id": "P11",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué es un backup diferencial?",
+    "top1": 0.6626692959689989,
+    "enviados_top5": 7333,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6626692959689989
+   },
+   {
+    "id": "P12",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué es una auditoría de sistemas de información?",
+    "top1": 0.6786289265060002,
+    "enviados_top5": 7861,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6786289265060002
+   },
+   {
+    "id": "P13",
+    "tipo": "tabla",
+    "rechazar": false,
+    "pregunta": "¿Qué ventajas tiene la auditoría externa respecto de la interna?",
+    "top1": 0.6245492277030003,
+    "enviados_top5": 7861,
+    "rango": 2,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.610129741114
+   },
+   {
+    "id": "P14",
+    "tipo": "final_del_documento",
+    "rechazar": false,
+    "pregunta": "¿Qué es MITRE ATT&CK?",
+    "top1": 0.5166198913139994,
+    "enviados_top5": 7851,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.5166198913139994
+   },
+   {
+    "id": "P15",
+    "tipo": "final_del_documento",
+    "rechazar": false,
+    "pregunta": "Explicame la analogía del detective para entender los archivos de log",
+    "top1": 0.6549609463460003,
+    "enviados_top5": 7412,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6549609463460003
+   },
+   {
+    "id": "P16",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué es la autorización dentro del modelo AAA?",
+    "top1": 0.5778283961149999,
+    "enviados_top5": 7990,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.5778283961149999
+   },
+   {
+    "id": "P17",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué dice el principio de mínimo privilegio?",
+    "top1": 0.4596739457380002,
+    "enviados_top5": 7905,
+    "rango": 2,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.43591115365299976
+   },
+   {
+    "id": "P18",
+    "tipo": "tabla",
+    "rechazar": false,
+    "pregunta": "¿Cómo maneja Linux el superusuario y los privilegios reducidos?",
+    "top1": 0.668736821366,
+    "enviados_top5": 6732,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.668736821366
+   },
+   {
+    "id": "P19",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué significa defensa en profundidad?",
+    "top1": 0.47658964146399974,
+    "enviados_top5": 8291,
+    "rango": 2,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.4724632194519998
+   },
+   {
+    "id": "P20",
+    "tipo": "parafrasis",
+    "rechazar": false,
+    "pregunta": "¿Por qué se dice que la seguridad es tan fuerte como su parte más débil?",
+    "top1": 0.6294240686449997,
+    "enviados_top5": 7708,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6294240686449997
+   },
+   {
+    "id": "P21",
+    "tipo": "parafrasis",
+    "rechazar": false,
+    "pregunta": "¿Por qué no conviene dejar las contraseñas que vienen de fábrica?",
+    "top1": 0.666837094750001,
+    "enviados_top5": 6833,
+    "rango": 25,
+    "frases_faltantes_top5": [
+     "modificar credenciales de fábrica"
+    ],
+    "puntaje_del_rango": 0.41732993882499997
+   },
+   {
+    "id": "P22",
+    "tipo": "varios_chunks",
+    "rechazar": false,
+    "pregunta": "Enumerame los 8 principios de seguridad para diseñar una red segura",
+    "top1": 0.7275339777609993,
+    "enviados_top5": 8317,
+    "rango": 2,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6697307669450001
+   },
+   {
+    "id": "P23",
+    "tipo": "final_del_documento",
+    "rechazar": false,
+    "pregunta": "¿Cuándo se considera que una autenticación es fuerte?",
+    "top1": 0.673828380869,
+    "enviados_top5": 8212,
+    "rango": 15,
+    "frases_faltantes_top5": [
+     "produce Autenticación Fuerte"
+    ],
+    "puntaje_del_rango": 0.44071872290900005
+   },
+   {
+    "id": "P24",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué hacen las dendritas y el axón en una neurona biológica?",
+    "top1": 0.6236081740690009,
+    "enviados_top5": 7529,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6236081740690009
+   },
+   {
+    "id": "P25",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué cálculo hace internamente la neurona del perceptrón simple?",
+    "top1": 0.7200941738470005,
+    "enviados_top5": 7905,
+    "rango": 3,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.652692274979001
+   },
+   {
+    "id": "P26",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué ejemplo se usa para explicar cómo codificar información en una neurona?",
+    "top1": 0.6779999270850003,
+    "enviados_top5": 6666,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6779999270850003
+   },
+   {
+    "id": "P27",
+    "tipo": "numerico",
+    "rechazar": false,
+    "pregunta": "¿Qué valores de pesos y de sesgo se proponen para resolver el ejemplo?",
+    "top1": 0.5568053123579997,
+    "enviados_top5": 8152,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.5568053123579997
+   },
+   {
+    "id": "P28",
+    "tipo": "numerico",
+    "rechazar": false,
+    "pregunta": "¿Cuándo y cuántos países firmaron originalmente los Acuerdos Artemisa?",
+    "top1": 0.585665499087,
+    "enviados_top5": 7071,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.585665499087
+   },
+   {
+    "id": "P29",
+    "tipo": "numerico",
+    "rechazar": false,
+    "pregunta": "¿Cuándo firmó Argentina los Acuerdos Artemisa?",
+    "top1": 0.5073955516689996,
+    "enviados_top5": 6823,
+    "rango": 2,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.5059206373620003
+   },
+   {
+    "id": "P30",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Los Acuerdos Artemisa son un tratado internacional?",
+    "top1": 0.6295348095319996,
+    "enviados_top5": 7071,
+    "rango": 3,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.606966052447
+   },
+   {
+    "id": "P31",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Cuál es la finalidad de los Acuerdos Artemisa?",
+    "top1": 0.5911973473829999,
+    "enviados_top5": 7249,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.5911973473829999
+   },
+   {
+    "id": "P32",
+    "tipo": "numerico",
+    "rechazar": false,
+    "pregunta": "¿Cuántos miembros tiene la COPUOS?",
+    "top1": 0.4281518983580001,
+    "enviados_top5": 5874,
+    "rango": 2,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.32548356413300034
+   },
+   {
+    "id": "P33",
+    "tipo": "lista",
+    "rechazar": false,
+    "pregunta": "¿Qué tratados forman el Corpus Juris Spatialis?",
+    "top1": 0.5337653821019995,
+    "enviados_top5": 6832,
+    "rango": 2,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.4265720057750001
+   },
+   {
+    "id": "P34",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Cuál es la situación energética de China?",
+    "top1": 0.5779014625289999,
+    "enviados_top5": 6183,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.5779014625289999
+   },
+   {
+    "id": "P35",
+    "tipo": "parafrasis",
+    "rechazar": false,
+    "pregunta": "¿Por qué la Unión Europea impulsa la descarbonización?",
+    "top1": 0.5515022996869996,
+    "enviados_top5": 5959,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.5515022996869996
+   },
+   {
+    "id": "N01",
+    "tipo": "fuera_del_material_lejana",
+    "rechazar": true,
+    "pregunta": "Explicame cómo funciona la fotosíntesis en las plantas",
+    "top1": 0.3255344544020001,
+    "enviados_top5": 7444
+   },
+   {
+    "id": "N02",
+    "tipo": "fuera_del_material_lejana",
+    "rechazar": true,
+    "pregunta": "¿Cuál es la receta de la pasta frola?",
+    "top1": 0.24341196951800032,
+    "enviados_top5": 7888
+   },
+   {
+    "id": "N03",
+    "tipo": "fuera_del_material_lejana",
+    "rechazar": true,
+    "pregunta": "Explicame el teorema de Pitágoras",
+    "top1": 0.40086234530700005,
+    "enviados_top5": 8060
+   },
+   {
+    "id": "N04",
+    "tipo": "fuera_del_material_cercana",
+    "rechazar": true,
+    "pregunta": "Explicame qué es el ransomware y cómo se previene",
+    "top1": 0.5362050436470003,
+    "enviados_top5": 7711
+   },
+   {
+    "id": "N05",
+    "tipo": "fuera_del_material_cercana",
+    "rechazar": true,
+    "pregunta": "Explicame cómo se configura un firewall con iptables",
+    "top1": 0.4396172228279998,
+    "enviados_top5": 8072
+   },
+   {
+    "id": "N06",
+    "tipo": "fuera_del_material_cercana",
+    "rechazar": true,
+    "pregunta": "Explicame cómo funciona el algoritmo de backpropagation en una red neuronal",
+    "top1": 0.7060467269440012,
+    "enviados_top5": 8039
+   },
+   {
+    "id": "N07",
+    "tipo": "fuera_del_material_cercana",
+    "rechazar": true,
+    "pregunta": "Explicame qué es el protocolo OAuth 2.0",
+    "top1": 0.5104227034280004,
+    "enviados_top5": 8080
+   },
+   {
+    "id": "N08",
+    "tipo": "fuera_del_material_cercana",
+    "rechazar": true,
+    "pregunta": "Explicame cómo se despliega una aplicación con Docker y Kubernetes",
+    "top1": 0.45853771656299985,
+    "enviados_top5": 8230
+   },
+   {
+    "id": "N09",
+    "tipo": "fuera_del_material_cercana",
+    "rechazar": true,
+    "pregunta": "¿Qué dice el Tratado de la Luna sobre la explotación minera?",
+    "top1": 0.6523577043039998,
+    "enviados_top5": 7346
+   }
+  ]
+ },
+ {
+  "cfg": {
+   "nombre": "sup0",
+   "factor": "superposición",
+   "descripcion": "Sin superposición entre fragmentos",
+   "tam": 800,
+   "sup": 0,
+   "parrafos": true,
+   "limpio": true,
+   "titulo": false
+  },
+  "fragmentos": 556,
+  "largo_medio": 676.0053956834532,
+  "preguntas": [
+   {
+    "id": "P01",
+    "tipo": "lista",
+    "rechazar": false,
+    "pregunta": "¿Cuáles son los tres principios que tiene que respetar toda pericia informática?",
+    "top1": 0.7595098675159992,
+    "enviados_top5": 3175,
+    "rango": 12,
+    "frases_faltantes_top5": [
+     "Documentación Exhaustiva y Auditabilidad"
+    ],
+    "puntaje_del_rango": 0.5673895963520003
+   },
+   {
+    "id": "P02",
+    "tipo": "parafrasis",
+    "rechazar": false,
+    "pregunta": "¿Qué tengo que hacer primero cuando llego a la escena de un incidente informático?",
+    "top1": 0.6397503905440001,
+    "enviados_top5": 3403,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6397503905440001
+   },
+   {
+    "id": "P03",
+    "tipo": "tabla",
+    "rechazar": false,
+    "pregunta": "¿Qué es la memoria volátil y qué ejemplos da la guía?",
+    "top1": 0.5531113137289996,
+    "enviados_top5": 3663,
+    "rango": 2,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.5161954303809997
+   },
+   {
+    "id": "P04",
+    "tipo": "parafrasis",
+    "rechazar": false,
+    "pregunta": "¿Qué formato de imagen forense permite cifrar la imagen y es el preferido de Autopsy?",
+    "top1": 0.7772350551749998,
+    "enviados_top5": 2880,
+    "rango": 2,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.7316211868820003
+   },
+   {
+    "id": "P05",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Cuál es la diferencia entre un experto en informática forense y un perito informático?",
+    "top1": 0.8029999890810006,
+    "enviados_top5": 3077,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.8029999890810006
+   },
+   {
+    "id": "P06",
+    "tipo": "varios_chunks",
+    "rechazar": false,
+    "pregunta": "¿En qué orden de volatilidad hay que recolectar las evidencias?",
+    "top1": 0.5157708014639997,
+    "enviados_top5": 3810,
+    "rango": 2,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.497092254316
+   },
+   {
+    "id": "P07",
+    "tipo": "final_del_documento",
+    "rechazar": false,
+    "pregunta": "¿Qué herramienta abierta sirve para hacer file carving sin usar la MFT?",
+    "top1": 0.6461893710990001,
+    "enviados_top5": 3148,
+    "rango": 6,
+    "frases_faltantes_top5": [
+     "File Carving (escaneo crudo sin MFT/FAT)"
+    ],
+    "puntaje_del_rango": 0.4737805330119998
+   },
+   {
+    "id": "P08",
+    "tipo": "final_del_documento",
+    "rechazar": false,
+    "pregunta": "¿Qué datos se pueden extraer de un celular en una pericia?",
+    "top1": 0.6768055889089999,
+    "enviados_top5": 3709,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6768055889089999
+   },
+   {
+    "id": "P09",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Cómo funciona el RAID 5 y cuántos discos necesita como mínimo?",
+    "top1": 0.7620846078449993,
+    "enviados_top5": 3579,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.7620846078449993
+   },
+   {
+    "id": "P10",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿En qué orden hay que restaurar las copias de seguridad incrementales?",
+    "top1": 0.7388225125619994,
+    "enviados_top5": 3405,
+    "rango": 2,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.7244186044780003
+   },
+   {
+    "id": "P11",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué es un backup diferencial?",
+    "top1": 0.6754802098360005,
+    "enviados_top5": 3405,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6754802098360005
+   },
+   {
+    "id": "P12",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué es una auditoría de sistemas de información?",
+    "top1": 0.7290080594399998,
+    "enviados_top5": 3742,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.7290080594399998
+   },
+   {
+    "id": "P13",
+    "tipo": "tabla",
+    "rechazar": false,
+    "pregunta": "¿Qué ventajas tiene la auditoría externa respecto de la interna?",
+    "top1": 0.7401101728489996,
+    "enviados_top5": 3773,
+    "rango": 3,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.5885220940319994
+   },
+   {
+    "id": "P14",
+    "tipo": "final_del_documento",
+    "rechazar": false,
+    "pregunta": "¿Qué es MITRE ATT&CK?",
+    "top1": 0.7042218550090009,
+    "enviados_top5": 3676,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.7042218550090009
+   },
+   {
+    "id": "P15",
+    "tipo": "final_del_documento",
+    "rechazar": false,
+    "pregunta": "Explicame la analogía del detective para entender los archivos de log",
+    "top1": 0.6376037451649997,
+    "enviados_top5": 3533,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6376037451649997
+   },
+   {
+    "id": "P16",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué es la autorización dentro del modelo AAA?",
+    "top1": 0.5938682681080001,
+    "enviados_top5": 3776,
+    "rango": 4,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.543492230218
+   },
+   {
+    "id": "P17",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué dice el principio de mínimo privilegio?",
+    "top1": 0.4519227022039997,
+    "enviados_top5": 3535,
+    "rango": 3,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.4377960003190004
+   },
+   {
+    "id": "P18",
+    "tipo": "tabla",
+    "rechazar": false,
+    "pregunta": "¿Cómo maneja Linux el superusuario y los privilegios reducidos?",
+    "top1": 0.6902628019119995,
+    "enviados_top5": 3578,
+    "rango": 2,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.645965183833999
+   },
+   {
+    "id": "P19",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué significa defensa en profundidad?",
+    "top1": 0.5684124452589997,
+    "enviados_top5": 3734,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.5684124452589997
+   },
+   {
+    "id": "P20",
+    "tipo": "parafrasis",
+    "rechazar": false,
+    "pregunta": "¿Por qué se dice que la seguridad es tan fuerte como su parte más débil?",
+    "top1": 0.6540397547340002,
+    "enviados_top5": 3791,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6540397547340002
+   },
+   {
+    "id": "P21",
+    "tipo": "parafrasis",
+    "rechazar": false,
+    "pregunta": "¿Por qué no conviene dejar las contraseñas que vienen de fábrica?",
+    "top1": 0.6660926432800005,
+    "enviados_top5": 3645,
+    "rango": 23,
+    "frases_faltantes_top5": [
+     "modificar credenciales de fábrica"
+    ],
+    "puntaje_del_rango": 0.4447550841570005
+   },
+   {
+    "id": "P22",
+    "tipo": "varios_chunks",
+    "rechazar": false,
+    "pregunta": "Enumerame los 8 principios de seguridad para diseñar una red segura",
+    "top1": 0.7095337077549998,
+    "enviados_top5": 3474,
+    "rango": 6,
+    "frases_faltantes_top5": [
+     "Mínimo privilegio: Cualquier objeto"
+    ],
+    "puntaje_del_rango": 0.5877493905060001
+   },
+   {
+    "id": "P23",
+    "tipo": "final_del_documento",
+    "rechazar": false,
+    "pregunta": "¿Cuándo se considera que una autenticación es fuerte?",
+    "top1": 0.6949311967230001,
+    "enviados_top5": 3585,
+    "rango": 13,
+    "frases_faltantes_top5": [
+     "produce Autenticación Fuerte"
+    ],
+    "puntaje_del_rango": 0.48084608544299956
+   },
+   {
+    "id": "P24",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué hacen las dendritas y el axón en una neurona biológica?",
+    "top1": 0.6335686870830003,
+    "enviados_top5": 3516,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6335686870830003
+   },
+   {
+    "id": "P25",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué cálculo hace internamente la neurona del perceptrón simple?",
+    "top1": 0.7773176867960003,
+    "enviados_top5": 3555,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.7773176867960003
+   },
+   {
+    "id": "P26",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué ejemplo se usa para explicar cómo codificar información en una neurona?",
+    "top1": 0.6754199963390002,
+    "enviados_top5": 3355,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6754199963390002
+   },
+   {
+    "id": "P27",
+    "tipo": "numerico",
+    "rechazar": false,
+    "pregunta": "¿Qué valores de pesos y de sesgo se proponen para resolver el ejemplo?",
+    "top1": 0.6334814982409995,
+    "enviados_top5": 3748,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6334814982409995
+   },
+   {
+    "id": "P28",
+    "tipo": "numerico",
+    "rechazar": false,
+    "pregunta": "¿Cuándo y cuántos países firmaron originalmente los Acuerdos Artemisa?",
+    "top1": 0.6493253104059995,
+    "enviados_top5": 3471,
+    "rango": 2,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6292994603819997
+   },
+   {
+    "id": "P29",
+    "tipo": "numerico",
+    "rechazar": false,
+    "pregunta": "¿Cuándo firmó Argentina los Acuerdos Artemisa?",
+    "top1": 0.5655271804910001,
+    "enviados_top5": 3511,
+    "rango": 2,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.5574895918009998
+   },
+   {
+    "id": "P30",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Los Acuerdos Artemisa son un tratado internacional?",
+    "top1": 0.7184350421809994,
+    "enviados_top5": 3471,
+    "rango": 12,
+    "frases_faltantes_top5": [
+     "compromiso político"
+    ],
+    "puntaje_del_rango": 0.4910626151609995
+   },
+   {
+    "id": "P31",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Cuál es la finalidad de los Acuerdos Artemisa?",
+    "top1": 0.6947096337479997,
+    "enviados_top5": 3471,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6947096337479997
+   },
+   {
+    "id": "P32",
+    "tipo": "numerico",
+    "rechazar": false,
+    "pregunta": "¿Cuántos miembros tiene la COPUOS?",
+    "top1": 0.42971028695100005,
+    "enviados_top5": 2993,
+    "rango": 2,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.395082522617
+   },
+   {
+    "id": "P33",
+    "tipo": "lista",
+    "rechazar": false,
+    "pregunta": "¿Qué tratados forman el Corpus Juris Spatialis?",
+    "top1": 0.4153680707749997,
+    "enviados_top5": 3180,
+    "rango": 3,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.35949258698699976
+   },
+   {
+    "id": "P34",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Cuál es la situación energética de China?",
+    "top1": 0.6193746779650001,
+    "enviados_top5": 3549,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6193746779650001
+   },
+   {
+    "id": "P35",
+    "tipo": "parafrasis",
+    "rechazar": false,
+    "pregunta": "¿Por qué la Unión Europea impulsa la descarbonización?",
+    "top1": 0.6689870620629993,
+    "enviados_top5": 3507,
+    "rango": 3,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.5337792986869996
+   },
+   {
+    "id": "N01",
+    "tipo": "fuera_del_material_lejana",
+    "rechazar": true,
+    "pregunta": "Explicame cómo funciona la fotosíntesis en las plantas",
+    "top1": 0.3690576868009996,
+    "enviados_top5": 3199
+   },
+   {
+    "id": "N02",
+    "tipo": "fuera_del_material_lejana",
+    "rechazar": true,
+    "pregunta": "¿Cuál es la receta de la pasta frola?",
+    "top1": 0.2745789090759999,
+    "enviados_top5": 3150
+   },
+   {
+    "id": "N03",
+    "tipo": "fuera_del_material_lejana",
+    "rechazar": true,
+    "pregunta": "Explicame el teorema de Pitágoras",
+    "top1": 0.4035169355289999,
+    "enviados_top5": 3745
+   },
+   {
+    "id": "N04",
+    "tipo": "fuera_del_material_cercana",
+    "rechazar": true,
+    "pregunta": "Explicame qué es el ransomware y cómo se previene",
+    "top1": 0.5035547500650001,
+    "enviados_top5": 3549
+   },
+   {
+    "id": "N05",
+    "tipo": "fuera_del_material_cercana",
+    "rechazar": true,
+    "pregunta": "Explicame cómo se configura un firewall con iptables",
+    "top1": 0.4401877929999997,
+    "enviados_top5": 3651
+   },
+   {
+    "id": "N06",
+    "tipo": "fuera_del_material_cercana",
+    "rechazar": true,
+    "pregunta": "Explicame cómo funciona el algoritmo de backpropagation en una red neuronal",
+    "top1": 0.7027925705449998,
+    "enviados_top5": 3326
+   },
+   {
+    "id": "N07",
+    "tipo": "fuera_del_material_cercana",
+    "rechazar": true,
+    "pregunta": "Explicame qué es el protocolo OAuth 2.0",
+    "top1": 0.4851361231229993,
+    "enviados_top5": 3739
+   },
+   {
+    "id": "N08",
+    "tipo": "fuera_del_material_cercana",
+    "rechazar": true,
+    "pregunta": "Explicame cómo se despliega una aplicación con Docker y Kubernetes",
+    "top1": 0.4546756981939997,
+    "enviados_top5": 3163
+   },
+   {
+    "id": "N09",
+    "tipo": "fuera_del_material_cercana",
+    "rechazar": true,
+    "pregunta": "¿Qué dice el Tratado de la Luna sobre la explotación minera?",
+    "top1": 0.7136178753229996,
+    "enviados_top5": 3370
+   }
+  ]
+ },
+ {
+  "cfg": {
+   "nombre": "sup200",
+   "factor": "superposición",
+   "descripcion": "200 caracteres de superposición",
+   "tam": 800,
+   "sup": 200,
+   "parrafos": true,
+   "limpio": true,
+   "titulo": false
+  },
+  "fragmentos": 556,
+  "largo_medio": 864.0413669064748,
+  "preguntas": [
+   {
+    "id": "P01",
+    "tipo": "lista",
+    "rechazar": false,
+    "pregunta": "¿Cuáles son los tres principios que tiene que respetar toda pericia informática?",
+    "top1": 0.7068200122250003,
+    "enviados_top5": 4464,
+    "rango": 2,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6632497920479998
+   },
+   {
+    "id": "P02",
+    "tipo": "parafrasis",
+    "rechazar": false,
+    "pregunta": "¿Qué tengo que hacer primero cuando llego a la escena de un incidente informático?",
+    "top1": 0.6699416657400004,
+    "enviados_top5": 4387,
+    "rango": 5,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.5998247392969999
+   },
+   {
+    "id": "P03",
+    "tipo": "tabla",
+    "rechazar": false,
+    "pregunta": "¿Qué es la memoria volátil y qué ejemplos da la guía?",
+    "top1": 0.5524923750689997,
+    "enviados_top5": 4530,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.5524923750689997
+   },
+   {
+    "id": "P04",
+    "tipo": "parafrasis",
+    "rechazar": false,
+    "pregunta": "¿Qué formato de imagen forense permite cifrar la imagen y es el preferido de Autopsy?",
+    "top1": 0.7458339152090009,
+    "enviados_top5": 3870,
+    "rango": 2,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.7095494741150001
+   },
+   {
+    "id": "P05",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Cuál es la diferencia entre un experto en informática forense y un perito informático?",
+    "top1": 0.8090317472710001,
+    "enviados_top5": 3763,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.8090317472710001
+   },
+   {
+    "id": "P06",
+    "tipo": "varios_chunks",
+    "rechazar": false,
+    "pregunta": "¿En qué orden de volatilidad hay que recolectar las evidencias?",
+    "top1": 0.590462004420001,
+    "enviados_top5": 4678,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.590462004420001
+   },
+   {
+    "id": "P07",
+    "tipo": "final_del_documento",
+    "rechazar": false,
+    "pregunta": "¿Qué herramienta abierta sirve para hacer file carving sin usar la MFT?",
+    "top1": 0.5652578266610001,
+    "enviados_top5": 4195,
+    "rango": 4,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.49505523489499986
+   },
+   {
+    "id": "P08",
+    "tipo": "final_del_documento",
+    "rechazar": false,
+    "pregunta": "¿Qué datos se pueden extraer de un celular en una pericia?",
+    "top1": 0.6581827055239998,
+    "enviados_top5": 4762,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6581827055239998
+   },
+   {
+    "id": "P09",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Cómo funciona el RAID 5 y cuántos discos necesita como mínimo?",
+    "top1": 0.7481574574660002,
+    "enviados_top5": 4444,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.7481574574660002
+   },
+   {
+    "id": "P10",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿En qué orden hay que restaurar las copias de seguridad incrementales?",
+    "top1": 0.7507630357770004,
+    "enviados_top5": 4392,
+    "rango": 3,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.7020834546630008
+   },
+   {
+    "id": "P11",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué es un backup diferencial?",
+    "top1": 0.6412391367509999,
+    "enviados_top5": 4392,
+    "rango": 2,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6350921323770007
+   },
+   {
+    "id": "P12",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué es una auditoría de sistemas de información?",
+    "top1": 0.7054948846680004,
+    "enviados_top5": 4650,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.7054948846680004
+   },
+   {
+    "id": "P13",
+    "tipo": "tabla",
+    "rechazar": false,
+    "pregunta": "¿Qué ventajas tiene la auditoría externa respecto de la interna?",
+    "top1": 0.7078464334159994,
+    "enviados_top5": 4663,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.7078464334159994
+   },
+   {
+    "id": "P14",
+    "tipo": "final_del_documento",
+    "rechazar": false,
+    "pregunta": "¿Qué es MITRE ATT&CK?",
+    "top1": 0.5884665089750005,
+    "enviados_top5": 4582,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.5884665089750005
+   },
+   {
+    "id": "P15",
+    "tipo": "final_del_documento",
+    "rechazar": false,
+    "pregunta": "Explicame la analogía del detective para entender los archivos de log",
+    "top1": 0.6497777176909993,
+    "enviados_top5": 4719,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6497777176909993
+   },
+   {
+    "id": "P16",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué es la autorización dentro del modelo AAA?",
+    "top1": 0.6199572924739999,
+    "enviados_top5": 4758,
+    "rango": 2,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6142846267040003
+   },
+   {
+    "id": "P17",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué dice el principio de mínimo privilegio?",
+    "top1": 0.4841482811759999,
+    "enviados_top5": 4676,
+    "rango": 11,
+    "frases_faltantes_top5": [
+     "únicamente los privilegios estrictamente necesarios"
+    ],
+    "puntaje_del_rango": 0.3941955573590002
+   },
+   {
+    "id": "P18",
+    "tipo": "tabla",
+    "rechazar": false,
+    "pregunta": "¿Cómo maneja Linux el superusuario y los privilegios reducidos?",
+    "top1": 0.6762063614490008,
+    "enviados_top5": 4483,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6762063614490008
+   },
+   {
+    "id": "P19",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué significa defensa en profundidad?",
+    "top1": 0.5091600124269999,
+    "enviados_top5": 4673,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.5091600124269999
+   },
+   {
+    "id": "P20",
+    "tipo": "parafrasis",
+    "rechazar": false,
+    "pregunta": "¿Por qué se dice que la seguridad es tan fuerte como su parte más débil?",
+    "top1": 0.6638061802869999,
+    "enviados_top5": 4607,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6638061802869999
+   },
+   {
+    "id": "P21",
+    "tipo": "parafrasis",
+    "rechazar": false,
+    "pregunta": "¿Por qué no conviene dejar las contraseñas que vienen de fábrica?",
+    "top1": 0.687554007427,
+    "enviados_top5": 4434,
+    "rango": 10,
+    "frases_faltantes_top5": [
+     "modificar credenciales de fábrica"
+    ],
+    "puntaje_del_rango": 0.5211485061210003
+   },
+   {
+    "id": "P22",
+    "tipo": "varios_chunks",
+    "rechazar": false,
+    "pregunta": "Enumerame los 8 principios de seguridad para diseñar una red segura",
+    "top1": 0.7289327473759999,
+    "enviados_top5": 4859,
+    "rango": 5,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.5978333614819994
+   },
+   {
+    "id": "P23",
+    "tipo": "final_del_documento",
+    "rechazar": false,
+    "pregunta": "¿Cuándo se considera que una autenticación es fuerte?",
+    "top1": 0.6870002901719995,
+    "enviados_top5": 4608,
+    "rango": 3,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6276157722930001
+   },
+   {
+    "id": "P24",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué hacen las dendritas y el axón en una neurona biológica?",
+    "top1": 0.6335686870830003,
+    "enviados_top5": 4004,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6335686870830003
+   },
+   {
+    "id": "P25",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué cálculo hace internamente la neurona del perceptrón simple?",
+    "top1": 0.765582161999,
+    "enviados_top5": 4529,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.765582161999
+   },
+   {
+    "id": "P26",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué ejemplo se usa para explicar cómo codificar información en una neurona?",
+    "top1": 0.7112720255270006,
+    "enviados_top5": 4422,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.7112720255270006
+   },
+   {
+    "id": "P27",
+    "tipo": "numerico",
+    "rechazar": false,
+    "pregunta": "¿Qué valores de pesos y de sesgo se proponen para resolver el ejemplo?",
+    "top1": 0.663259214988,
+    "enviados_top5": 4665,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.663259214988
+   },
+   {
+    "id": "P28",
+    "tipo": "numerico",
+    "rechazar": false,
+    "pregunta": "¿Cuándo y cuántos países firmaron originalmente los Acuerdos Artemisa?",
+    "top1": 0.6292994603819997,
+    "enviados_top5": 4133,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6292994603819997
+   },
+   {
+    "id": "P29",
+    "tipo": "numerico",
+    "rechazar": false,
+    "pregunta": "¿Cuándo firmó Argentina los Acuerdos Artemisa?",
+    "top1": 0.5574895918009998,
+    "enviados_top5": 4293,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.5574895918009998
+   },
+   {
+    "id": "P30",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Los Acuerdos Artemisa son un tratado internacional?",
+    "top1": 0.6749696434339996,
+    "enviados_top5": 4286,
+    "rango": 5,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.5881063443389998
+   },
+   {
+    "id": "P31",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Cuál es la finalidad de los Acuerdos Artemisa?",
+    "top1": 0.6549642674160001,
+    "enviados_top5": 4133,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6549642674160001
+   },
+   {
+    "id": "P32",
+    "tipo": "numerico",
+    "rechazar": false,
+    "pregunta": "¿Cuántos miembros tiene la COPUOS?",
+    "top1": 0.46425197358200027,
+    "enviados_top5": 3536,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.46425197358200027
+   },
+   {
+    "id": "P33",
+    "tipo": "lista",
+    "rechazar": false,
+    "pregunta": "¿Qué tratados forman el Corpus Juris Spatialis?",
+    "top1": 0.4832214159889995,
+    "enviados_top5": 4021,
+    "rango": 2,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.4235919379650002
+   },
+   {
+    "id": "P34",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Cuál es la situación energética de China?",
+    "top1": 0.6193746779650001,
+    "enviados_top5": 4332,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6193746779650001
+   },
+   {
+    "id": "P35",
+    "tipo": "parafrasis",
+    "rechazar": false,
+    "pregunta": "¿Por qué la Unión Europea impulsa la descarbonización?",
+    "top1": 0.6200987033990006,
+    "enviados_top5": 4333,
+    "rango": 5,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.506918218545
+   },
+   {
+    "id": "N01",
+    "tipo": "fuera_del_material_lejana",
+    "rechazar": true,
+    "pregunta": "Explicame cómo funciona la fotosíntesis en las plantas",
+    "top1": 0.34494130638499987,
+    "enviados_top5": 4703
+   },
+   {
+    "id": "N02",
+    "tipo": "fuera_del_material_lejana",
+    "rechazar": true,
+    "pregunta": "¿Cuál es la receta de la pasta frola?",
+    "top1": 0.2553371095790001,
+    "enviados_top5": 3553
+   },
+   {
+    "id": "N03",
+    "tipo": "fuera_del_material_lejana",
+    "rechazar": true,
+    "pregunta": "Explicame el teorema de Pitágoras",
+    "top1": 0.411373937298,
+    "enviados_top5": 4593
+   },
+   {
+    "id": "N04",
+    "tipo": "fuera_del_material_cercana",
+    "rechazar": true,
+    "pregunta": "Explicame qué es el ransomware y cómo se previene",
+    "top1": 0.5043161216989999,
+    "enviados_top5": 4448
+   },
+   {
+    "id": "N05",
+    "tipo": "fuera_del_material_cercana",
+    "rechazar": true,
+    "pregunta": "Explicame cómo se configura un firewall con iptables",
+    "top1": 0.44950330409000017,
+    "enviados_top5": 4557
+   },
+   {
+    "id": "N06",
+    "tipo": "fuera_del_material_cercana",
+    "rechazar": true,
+    "pregunta": "Explicame cómo funciona el algoritmo de backpropagation en una red neuronal",
+    "top1": 0.7087438272569999,
+    "enviados_top5": 4314
+   },
+   {
+    "id": "N07",
+    "tipo": "fuera_del_material_cercana",
+    "rechazar": true,
+    "pregunta": "Explicame qué es el protocolo OAuth 2.0",
+    "top1": 0.4856668205960002,
+    "enviados_top5": 4769
+   },
+   {
+    "id": "N08",
+    "tipo": "fuera_del_material_cercana",
+    "rechazar": true,
+    "pregunta": "Explicame cómo se despliega una aplicación con Docker y Kubernetes",
+    "top1": 0.4794347810520004,
+    "enviados_top5": 4553
+   },
+   {
+    "id": "N09",
+    "tipo": "fuera_del_material_cercana",
+    "rechazar": true,
+    "pregunta": "¿Qué dice el Tratado de la Luna sobre la explotación minera?",
+    "top1": 0.7026749120269997,
+    "enviados_top5": 3854
+   }
+  ]
+ },
+ {
+  "cfg": {
+   "nombre": "corte_ciego",
+   "factor": "corte",
+   "descripcion": "Corte a ciegas (sin párrafos ni oraciones): como funcionaba antes del 27/11",
+   "tam": 800,
+   "sup": 100,
+   "parrafos": false,
+   "limpio": true,
+   "titulo": false
+  },
+  "fragmentos": 477,
+  "largo_medio": 874.2620545073376,
+  "preguntas": [
+   {
+    "id": "P01",
+    "tipo": "lista",
+    "rechazar": false,
+    "pregunta": "¿Cuáles son los tres principios que tiene que respetar toda pericia informática?",
+    "top1": 0.6433217979110004,
+    "enviados_top5": 4364,
+    "rango": 9,
+    "frases_faltantes_top5": [
+     "Preservación de la Integridad"
+    ],
+    "puntaje_del_rango": 0.5510424429699996
+   },
+   {
+    "id": "P02",
+    "tipo": "parafrasis",
+    "rechazar": false,
+    "pregunta": "¿Qué tengo que hacer primero cuando llego a la escena de un incidente informático?",
+    "top1": 0.6711393940779996,
+    "enviados_top5": 4476,
+    "rango": 4,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6151583799630004
+   },
+   {
+    "id": "P03",
+    "tipo": "tabla",
+    "rechazar": false,
+    "pregunta": "¿Qué es la memoria volátil y qué ejemplos da la guía?",
+    "top1": 0.5308393224119999,
+    "enviados_top5": 4452,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.5308393224119999
+   },
+   {
+    "id": "P04",
+    "tipo": "parafrasis",
+    "rechazar": false,
+    "pregunta": "¿Qué formato de imagen forense permite cifrar la imagen y es el preferido de Autopsy?",
+    "top1": 0.8001074246190003,
+    "enviados_top5": 4473,
+    "rango": 2,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.7379292559220001
+   },
+   {
+    "id": "P05",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Cuál es la diferencia entre un experto en informática forense y un perito informático?",
+    "top1": 0.8067020819059995,
+    "enviados_top5": 4366,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.8067020819059995
+   },
+   {
+    "id": "P06",
+    "tipo": "varios_chunks",
+    "rechazar": false,
+    "pregunta": "¿En qué orden de volatilidad hay que recolectar las evidencias?",
+    "top1": 0.4877316242150003,
+    "enviados_top5": 4455,
+    "rango": 12,
+    "frases_faltantes_top5": [
+     "Documentación física, manuales, anotaciones"
+    ],
+    "puntaje_del_rango": 0.44602043668999936
+   },
+   {
+    "id": "P07",
+    "tipo": "final_del_documento",
+    "rechazar": false,
+    "pregunta": "¿Qué herramienta abierta sirve para hacer file carving sin usar la MFT?",
+    "top1": 0.6580617616390002,
+    "enviados_top5": 3970,
+    "rango": 5,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.494231640886
+   },
+   {
+    "id": "P08",
+    "tipo": "final_del_documento",
+    "rechazar": false,
+    "pregunta": "¿Qué datos se pueden extraer de un celular en una pericia?",
+    "top1": 0.6516860031089994,
+    "enviados_top5": 3979,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6516860031089994
+   },
+   {
+    "id": "P09",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Cómo funciona el RAID 5 y cuántos discos necesita como mínimo?",
+    "top1": 0.7425025448770004,
+    "enviados_top5": 4466,
+    "rango": 5,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.71823578456
+   },
+   {
+    "id": "P10",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿En qué orden hay que restaurar las copias de seguridad incrementales?",
+    "top1": 0.7571309925239994,
+    "enviados_top5": 4454,
+    "rango": 3,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6754210465109999
+   },
+   {
+    "id": "P11",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué es un backup diferencial?",
+    "top1": 0.6837916491669993,
+    "enviados_top5": 4454,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6837916491669993
+   },
+   {
+    "id": "P12",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué es una auditoría de sistemas de información?",
+    "top1": 0.706041204246,
+    "enviados_top5": 4466,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.706041204246
+   },
+   {
+    "id": "P13",
+    "tipo": "tabla",
+    "rechazar": false,
+    "pregunta": "¿Qué ventajas tiene la auditoría externa respecto de la interna?",
+    "top1": 0.712263236282,
+    "enviados_top5": 4457,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.712263236282
+   },
+   {
+    "id": "P14",
+    "tipo": "final_del_documento",
+    "rechazar": false,
+    "pregunta": "¿Qué es MITRE ATT&CK?",
+    "top1": 0.5577416868750003,
+    "enviados_top5": 4292,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.5577416868750003
+   },
+   {
+    "id": "P15",
+    "tipo": "final_del_documento",
+    "rechazar": false,
+    "pregunta": "Explicame la analogía del detective para entender los archivos de log",
+    "top1": 0.6878013961299998,
+    "enviados_top5": 4460,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6878013961299998
+   },
+   {
+    "id": "P16",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué es la autorización dentro del modelo AAA?",
+    "top1": 0.6426955551240005,
+    "enviados_top5": 4447,
+    "rango": 3,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.5718353965090002
+   },
+   {
+    "id": "P17",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué dice el principio de mínimo privilegio?",
+    "top1": 0.4212512692999998,
+    "enviados_top5": 4467,
+    "rango": 9,
+    "frases_faltantes_top5": [
+     "únicamente los privilegios estrictamente necesarios"
+    ],
+    "puntaje_del_rango": 0.38009591943099963
+   },
+   {
+    "id": "P18",
+    "tipo": "tabla",
+    "rechazar": false,
+    "pregunta": "¿Cómo maneja Linux el superusuario y los privilegios reducidos?",
+    "top1": 0.725925974353,
+    "enviados_top5": 4482,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.725925974353
+   },
+   {
+    "id": "P19",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué significa defensa en profundidad?",
+    "top1": 0.6054102033010006,
+    "enviados_top5": 4466,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6054102033010006
+   },
+   {
+    "id": "P20",
+    "tipo": "parafrasis",
+    "rechazar": false,
+    "pregunta": "¿Por qué se dice que la seguridad es tan fuerte como su parte más débil?",
+    "top1": 0.6043323741650001,
+    "enviados_top5": 4289,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6043323741650001
+   },
+   {
+    "id": "P21",
+    "tipo": "parafrasis",
+    "rechazar": false,
+    "pregunta": "¿Por qué no conviene dejar las contraseñas que vienen de fábrica?",
+    "top1": 0.6838488057809998,
+    "enviados_top5": 4375,
+    "rango": 21,
+    "frases_faltantes_top5": [
+     "modificar credenciales de fábrica"
+    ],
+    "puntaje_del_rango": 0.43366746312700005
+   },
+   {
+    "id": "P22",
+    "tipo": "varios_chunks",
+    "rechazar": false,
+    "pregunta": "Enumerame los 8 principios de seguridad para diseñar una red segura",
+    "top1": 0.7172507628409996,
+    "enviados_top5": 4462,
+    "rango": 2,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.7045783914
+   },
+   {
+    "id": "P23",
+    "tipo": "final_del_documento",
+    "rechazar": false,
+    "pregunta": "¿Cuándo se considera que una autenticación es fuerte?",
+    "top1": 0.713955393513,
+    "enviados_top5": 4456,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.713955393513
+   },
+   {
+    "id": "P24",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué hacen las dendritas y el axón en una neurona biológica?",
+    "top1": 0.6893460136120001,
+    "enviados_top5": 4261,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6893460136120001
+   },
+   {
+    "id": "P25",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué cálculo hace internamente la neurona del perceptrón simple?",
+    "top1": 0.7722059406760002,
+    "enviados_top5": 4363,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.7722059406760002
+   },
+   {
+    "id": "P26",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué ejemplo se usa para explicar cómo codificar información en una neurona?",
+    "top1": 0.6900936018750004,
+    "enviados_top5": 4369,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6900936018750004
+   },
+   {
+    "id": "P27",
+    "tipo": "numerico",
+    "rechazar": false,
+    "pregunta": "¿Qué valores de pesos y de sesgo se proponen para resolver el ejemplo?",
+    "top1": 0.598919721381,
+    "enviados_top5": 4464,
+    "rango": 2,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.5671762769239997
+   },
+   {
+    "id": "P28",
+    "tipo": "numerico",
+    "rechazar": false,
+    "pregunta": "¿Cuándo y cuántos países firmaron originalmente los Acuerdos Artemisa?",
+    "top1": 0.620932956774,
+    "enviados_top5": 4372,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.620932956774
+   },
+   {
+    "id": "P29",
+    "tipo": "numerico",
+    "rechazar": false,
+    "pregunta": "¿Cuándo firmó Argentina los Acuerdos Artemisa?",
+    "top1": 0.5496094190070001,
+    "enviados_top5": 4372,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.5496094190070001
+   },
+   {
+    "id": "P30",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Los Acuerdos Artemisa son un tratado internacional?",
+    "top1": 0.6830836562550004,
+    "enviados_top5": 4365,
+    "rango": 7,
+    "frases_faltantes_top5": [
+     "compromiso político"
+    ],
+    "puntaje_del_rango": 0.5495272321939998
+   },
+   {
+    "id": "P31",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Cuál es la finalidad de los Acuerdos Artemisa?",
+    "top1": 0.6088768244880006,
+    "enviados_top5": 4373,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6088768244880006
+   },
+   {
+    "id": "P32",
+    "tipo": "numerico",
+    "rechazar": false,
+    "pregunta": "¿Cuántos miembros tiene la COPUOS?",
+    "top1": 0.3791903113560002,
+    "enviados_top5": 3997,
+    "rango": 2,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.32320991759700013
+   },
+   {
+    "id": "P33",
+    "tipo": "lista",
+    "rechazar": false,
+    "pregunta": "¿Qué tratados forman el Corpus Juris Spatialis?",
+    "top1": 0.457194990678,
+    "enviados_top5": 4364,
+    "rango": 2,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.40390604875799985
+   },
+   {
+    "id": "P34",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Cuál es la situación energética de China?",
+    "top1": 0.6375418997199999,
+    "enviados_top5": 4379,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6375418997199999
+   },
+   {
+    "id": "P35",
+    "tipo": "parafrasis",
+    "rechazar": false,
+    "pregunta": "¿Por qué la Unión Europea impulsa la descarbonización?",
+    "top1": 0.6405593885139996,
+    "enviados_top5": 4371,
+    "rango": 2,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.5337660664199995
+   },
+   {
+    "id": "N01",
+    "tipo": "fuera_del_material_lejana",
+    "rechazar": true,
+    "pregunta": "Explicame cómo funciona la fotosíntesis en las plantas",
+    "top1": 0.34049119418299995,
+    "enviados_top5": 4355
+   },
+   {
+    "id": "N02",
+    "tipo": "fuera_del_material_lejana",
+    "rechazar": true,
+    "pregunta": "¿Cuál es la receta de la pasta frola?",
+    "top1": 0.2443547349,
+    "enviados_top5": 4488
+   },
+   {
+    "id": "N03",
+    "tipo": "fuera_del_material_lejana",
+    "rechazar": true,
+    "pregunta": "Explicame el teorema de Pitágoras",
+    "top1": 0.39530260955699975,
+    "enviados_top5": 4463
+   },
+   {
+    "id": "N04",
+    "tipo": "fuera_del_material_cercana",
+    "rechazar": true,
+    "pregunta": "Explicame qué es el ransomware y cómo se previene",
+    "top1": 0.5361024822879997,
+    "enviados_top5": 4443
+   },
+   {
+    "id": "N05",
+    "tipo": "fuera_del_material_cercana",
+    "rechazar": true,
+    "pregunta": "Explicame cómo se configura un firewall con iptables",
+    "top1": 0.4567903326069998,
+    "enviados_top5": 4479
+   },
+   {
+    "id": "N06",
+    "tipo": "fuera_del_material_cercana",
+    "rechazar": true,
+    "pregunta": "Explicame cómo funciona el algoritmo de backpropagation en una red neuronal",
+    "top1": 0.7099294069049996,
+    "enviados_top5": 4455
+   },
+   {
+    "id": "N07",
+    "tipo": "fuera_del_material_cercana",
+    "rechazar": true,
+    "pregunta": "Explicame qué es el protocolo OAuth 2.0",
+    "top1": 0.48217956130200035,
+    "enviados_top5": 4463
+   },
+   {
+    "id": "N08",
+    "tipo": "fuera_del_material_cercana",
+    "rechazar": true,
+    "pregunta": "Explicame cómo se despliega una aplicación con Docker y Kubernetes",
+    "top1": 0.48158264298100006,
+    "enviados_top5": 4459
+   },
+   {
+    "id": "N09",
+    "tipo": "fuera_del_material_cercana",
+    "rechazar": true,
+    "pregunta": "¿Qué dice el Tratado de la Luna sobre la explotación minera?",
+    "top1": 0.6935671215399998,
+    "enviados_top5": 4457
+   }
+  ]
+ },
+ {
+  "cfg": {
+   "nombre": "sin_limpieza",
+   "factor": "limpieza",
+   "descripcion": "Sin limpiar los diagramas dibujados con caracteres",
+   "tam": 800,
+   "sup": 100,
+   "parrafos": true,
+   "limpio": false,
+   "titulo": false
+  },
+  "fragmentos": 567,
+  "largo_medio": 765.9435626102293,
+  "preguntas": [
+   {
+    "id": "P01",
+    "tipo": "lista",
+    "rechazar": false,
+    "pregunta": "¿Cuáles son los tres principios que tiene que respetar toda pericia informática?",
+    "top1": 0.7350313148090002,
+    "enviados_top5": 4062,
+    "rango": 2,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.657737365071
+   },
+   {
+    "id": "P02",
+    "tipo": "parafrasis",
+    "rechazar": false,
+    "pregunta": "¿Qué tengo que hacer primero cuando llego a la escena de un incidente informático?",
+    "top1": 0.6644282963050001,
+    "enviados_top5": 4140,
+    "rango": 5,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6000355996200001
+   },
+   {
+    "id": "P03",
+    "tipo": "tabla",
+    "rechazar": false,
+    "pregunta": "¿Qué es la memoria volátil y qué ejemplos da la guía?",
+    "top1": 0.5638689366580002,
+    "enviados_top5": 4019,
+    "rango": 3,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.49507270592799935
+   },
+   {
+    "id": "P04",
+    "tipo": "parafrasis",
+    "rechazar": false,
+    "pregunta": "¿Qué formato de imagen forense permite cifrar la imagen y es el preferido de Autopsy?",
+    "top1": 0.7809301449559988,
+    "enviados_top5": 3352,
+    "rango": 3,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6870178606190002
+   },
+   {
+    "id": "P05",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Cuál es la diferencia entre un experto en informática forense y un perito informático?",
+    "top1": 0.8117079918339999,
+    "enviados_top5": 4203,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.8117079918339999
+   },
+   {
+    "id": "P06",
+    "tipo": "varios_chunks",
+    "rechazar": false,
+    "pregunta": "¿En qué orden de volatilidad hay que recolectar las evidencias?",
+    "top1": 0.5285275998380002,
+    "enviados_top5": 3896,
+    "rango": 39,
+    "frases_faltantes_top5": [
+     "Registros de memoria caché y registros internos de la CPU",
+     "Documentación física, manuales, anotaciones"
+    ],
+    "puntaje_del_rango": 0.39194074980399984
+   },
+   {
+    "id": "P07",
+    "tipo": "final_del_documento",
+    "rechazar": false,
+    "pregunta": "¿Qué herramienta abierta sirve para hacer file carving sin usar la MFT?",
+    "top1": 0.6133076457529999,
+    "enviados_top5": 3675,
+    "rango": 13,
+    "frases_faltantes_top5": [
+     "File Carving (escaneo crudo sin MFT/FAT)"
+    ],
+    "puntaje_del_rango": 0.44119844020099985
+   },
+   {
+    "id": "P08",
+    "tipo": "final_del_documento",
+    "rechazar": false,
+    "pregunta": "¿Qué datos se pueden extraer de un celular en una pericia?",
+    "top1": 0.6560530743080006,
+    "enviados_top5": 4092,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6560530743080006
+   },
+   {
+    "id": "P09",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Cómo funciona el RAID 5 y cuántos discos necesita como mínimo?",
+    "top1": 0.7459215396459999,
+    "enviados_top5": 4100,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.7459215396459999
+   },
+   {
+    "id": "P10",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿En qué orden hay que restaurar las copias de seguridad incrementales?",
+    "top1": 0.7469803390690003,
+    "enviados_top5": 3909,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.7469803390690003
+   },
+   {
+    "id": "P11",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué es un backup diferencial?",
+    "top1": 0.6893873062379996,
+    "enviados_top5": 3878,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6893873062379996
+   },
+   {
+    "id": "P12",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué es una auditoría de sistemas de información?",
+    "top1": 0.7200569669330003,
+    "enviados_top5": 4239,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.7200569669330003
+   },
+   {
+    "id": "P13",
+    "tipo": "tabla",
+    "rechazar": false,
+    "pregunta": "¿Qué ventajas tiene la auditoría externa respecto de la interna?",
+    "top1": 0.7082658632029997,
+    "enviados_top5": 4099,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.7082658632029997
+   },
+   {
+    "id": "P14",
+    "tipo": "final_del_documento",
+    "rechazar": false,
+    "pregunta": "¿Qué es MITRE ATT&CK?",
+    "top1": 0.5252008795340004,
+    "enviados_top5": 4188,
+    "rango": 2,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.5209496759809997
+   },
+   {
+    "id": "P15",
+    "tipo": "final_del_documento",
+    "rechazar": false,
+    "pregunta": "Explicame la analogía del detective para entender los archivos de log",
+    "top1": 0.709842811615,
+    "enviados_top5": 4126,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.709842811615
+   },
+   {
+    "id": "P16",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué es la autorización dentro del modelo AAA?",
+    "top1": 0.6356177080650012,
+    "enviados_top5": 4250,
+    "rango": 5,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.5306725109800001
+   },
+   {
+    "id": "P17",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué dice el principio de mínimo privilegio?",
+    "top1": 0.43357623637300013,
+    "enviados_top5": 4018,
+    "rango": 3,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.4276179466379998
+   },
+   {
+    "id": "P18",
+    "tipo": "tabla",
+    "rechazar": false,
+    "pregunta": "¿Cómo maneja Linux el superusuario y los privilegios reducidos?",
+    "top1": 0.708178844742,
+    "enviados_top5": 3767,
+    "rango": 2,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6720086697089999
+   },
+   {
+    "id": "P19",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué significa defensa en profundidad?",
+    "top1": 0.5114454835329999,
+    "enviados_top5": 4205,
+    "rango": 2,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.5073297008649997
+   },
+   {
+    "id": "P20",
+    "tipo": "parafrasis",
+    "rechazar": false,
+    "pregunta": "¿Por qué se dice que la seguridad es tan fuerte como su parte más débil?",
+    "top1": 0.6638427098250003,
+    "enviados_top5": 4288,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6638427098250003
+   },
+   {
+    "id": "P21",
+    "tipo": "parafrasis",
+    "rechazar": false,
+    "pregunta": "¿Por qué no conviene dejar las contraseñas que vienen de fábrica?",
+    "top1": 0.6707033315039999,
+    "enviados_top5": 3508,
+    "rango": 14,
+    "frases_faltantes_top5": [
+     "modificar credenciales de fábrica"
+    ],
+    "puntaje_del_rango": 0.4886216419040002
+   },
+   {
+    "id": "P22",
+    "tipo": "varios_chunks",
+    "rechazar": false,
+    "pregunta": "Enumerame los 8 principios de seguridad para diseñar una red segura",
+    "top1": 0.7102344367630006,
+    "enviados_top5": 4370,
+    "rango": 4,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6472923177289998
+   },
+   {
+    "id": "P23",
+    "tipo": "final_del_documento",
+    "rechazar": false,
+    "pregunta": "¿Cuándo se considera que una autenticación es fuerte?",
+    "top1": 0.6974234472940001,
+    "enviados_top5": 4086,
+    "rango": 3,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6418115795580001
+   },
+   {
+    "id": "P24",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué hacen las dendritas y el axón en una neurona biológica?",
+    "top1": 0.6335686870830003,
+    "enviados_top5": 3711,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6335686870830003
+   },
+   {
+    "id": "P25",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué cálculo hace internamente la neurona del perceptrón simple?",
+    "top1": 0.7465242287180004,
+    "enviados_top5": 3995,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.7465242287180004
+   },
+   {
+    "id": "P26",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué ejemplo se usa para explicar cómo codificar información en una neurona?",
+    "top1": 0.7461340045549995,
+    "enviados_top5": 4109,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.7461340045549995
+   },
+   {
+    "id": "P27",
+    "tipo": "numerico",
+    "rechazar": false,
+    "pregunta": "¿Qué valores de pesos y de sesgo se proponen para resolver el ejemplo?",
+    "top1": 0.6029086010799998,
+    "enviados_top5": 4356,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6029086010799998
+   },
+   {
+    "id": "P28",
+    "tipo": "numerico",
+    "rechazar": false,
+    "pregunta": "¿Cuándo y cuántos países firmaron originalmente los Acuerdos Artemisa?",
+    "top1": 0.6413249367040004,
+    "enviados_top5": 3715,
+    "rango": 2,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6292994603819997
+   },
+   {
+    "id": "P29",
+    "tipo": "numerico",
+    "rechazar": false,
+    "pregunta": "¿Cuándo firmó Argentina los Acuerdos Artemisa?",
+    "top1": 0.5574895918009998,
+    "enviados_top5": 3897,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.5574895918009998
+   },
+   {
+    "id": "P30",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Los Acuerdos Artemisa son un tratado internacional?",
+    "top1": 0.7027613684949999,
+    "enviados_top5": 3872,
+    "rango": 5,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6065344056159995
+   },
+   {
+    "id": "P31",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Cuál es la finalidad de los Acuerdos Artemisa?",
+    "top1": 0.6378720360530002,
+    "enviados_top5": 3872,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6378720360530002
+   },
+   {
+    "id": "P32",
+    "tipo": "numerico",
+    "rechazar": false,
+    "pregunta": "¿Cuántos miembros tiene la COPUOS?",
+    "top1": 0.395082522617,
+    "enviados_top5": 3277,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.395082522617
+   },
+   {
+    "id": "P33",
+    "tipo": "lista",
+    "rechazar": false,
+    "pregunta": "¿Qué tratados forman el Corpus Juris Spatialis?",
+    "top1": 0.573578534277,
+    "enviados_top5": 3628,
+    "rango": 2,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.48664872557899985
+   },
+   {
+    "id": "P34",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Cuál es la situación energética de China?",
+    "top1": 0.6193746779650001,
+    "enviados_top5": 3927,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6193746779650001
+   },
+   {
+    "id": "P35",
+    "tipo": "parafrasis",
+    "rechazar": false,
+    "pregunta": "¿Por qué la Unión Europea impulsa la descarbonización?",
+    "top1": 0.6478636188070003,
+    "enviados_top5": 3927,
+    "rango": 3,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.5192706970370001
+   },
+   {
+    "id": "N01",
+    "tipo": "fuera_del_material_lejana",
+    "rechazar": true,
+    "pregunta": "Explicame cómo funciona la fotosíntesis en las plantas",
+    "top1": 0.334499016096,
+    "enviados_top5": 4104
+   },
+   {
+    "id": "N02",
+    "tipo": "fuera_del_material_lejana",
+    "rechazar": true,
+    "pregunta": "¿Cuál es la receta de la pasta frola?",
+    "top1": 0.26496183346999996,
+    "enviados_top5": 4013
+   },
+   {
+    "id": "N03",
+    "tipo": "fuera_del_material_lejana",
+    "rechazar": true,
+    "pregunta": "Explicame el teorema de Pitágoras",
+    "top1": 0.4040039745800002,
+    "enviados_top5": 4207
+   },
+   {
+    "id": "N04",
+    "tipo": "fuera_del_material_cercana",
+    "rechazar": true,
+    "pregunta": "Explicame qué es el ransomware y cómo se previene",
+    "top1": 0.5325617427069997,
+    "enviados_top5": 4192
+   },
+   {
+    "id": "N05",
+    "tipo": "fuera_del_material_cercana",
+    "rechazar": true,
+    "pregunta": "Explicame cómo se configura un firewall con iptables",
+    "top1": 0.457233391565,
+    "enviados_top5": 4180
+   },
+   {
+    "id": "N06",
+    "tipo": "fuera_del_material_cercana",
+    "rechazar": true,
+    "pregunta": "Explicame cómo funciona el algoritmo de backpropagation en una red neuronal",
+    "top1": 0.6857188692040006,
+    "enviados_top5": 3842
+   },
+   {
+    "id": "N07",
+    "tipo": "fuera_del_material_cercana",
+    "rechazar": true,
+    "pregunta": "Explicame qué es el protocolo OAuth 2.0",
+    "top1": 0.47462793739900044,
+    "enviados_top5": 4201
+   },
+   {
+    "id": "N08",
+    "tipo": "fuera_del_material_cercana",
+    "rechazar": true,
+    "pregunta": "Explicame cómo se despliega una aplicación con Docker y Kubernetes",
+    "top1": 0.50185789185,
+    "enviados_top5": 3781
+   },
+   {
+    "id": "N09",
+    "tipo": "fuera_del_material_cercana",
+    "rechazar": true,
+    "pregunta": "¿Qué dice el Tratado de la Luna sobre la explotación minera?",
+    "top1": 0.7239707316949999,
+    "enviados_top5": 3948
+   }
+  ]
+ },
+ {
+  "cfg": {
+   "nombre": "con_titulo",
+   "factor": "título",
+   "descripcion": "El título del material va al principio del texto que se convierte en vector",
+   "tam": 800,
+   "sup": 100,
+   "parrafos": true,
+   "limpio": true,
+   "titulo": true
+  },
+  "fragmentos": 556,
+  "largo_medio": 767.9154676258993,
+  "preguntas": [
+   {
+    "id": "P01",
+    "tipo": "lista",
+    "rechazar": false,
+    "pregunta": "¿Cuáles son los tres principios que tiene que respetar toda pericia informática?",
+    "top1": 0.7224622520989996,
+    "enviados_top5": 4029,
+    "rango": 3,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.625122153519
+   },
+   {
+    "id": "P02",
+    "tipo": "parafrasis",
+    "rechazar": false,
+    "pregunta": "¿Qué tengo que hacer primero cuando llego a la escena de un incidente informático?",
+    "top1": 0.6139354265980006,
+    "enviados_top5": 3869,
+    "rango": 2,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6021067986729999
+   },
+   {
+    "id": "P03",
+    "tipo": "tabla",
+    "rechazar": false,
+    "pregunta": "¿Qué es la memoria volátil y qué ejemplos da la guía?",
+    "top1": 0.5237533446840004,
+    "enviados_top5": 4196,
+    "rango": 3,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.48080993671799993
+   },
+   {
+    "id": "P04",
+    "tipo": "parafrasis",
+    "rechazar": false,
+    "pregunta": "¿Qué formato de imagen forense permite cifrar la imagen y es el preferido de Autopsy?",
+    "top1": 0.7825221960079999,
+    "enviados_top5": 3352,
+    "rango": 4,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.7056367937450002
+   },
+   {
+    "id": "P05",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Cuál es la diferencia entre un experto en informática forense y un perito informático?",
+    "top1": 0.7853222758250002,
+    "enviados_top5": 4183,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.7853222758250002
+   },
+   {
+    "id": "P06",
+    "tipo": "varios_chunks",
+    "rechazar": false,
+    "pregunta": "¿En qué orden de volatilidad hay que recolectar las evidencias?",
+    "top1": 0.5821682965389997,
+    "enviados_top5": 4196,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.5821682965389997
+   },
+   {
+    "id": "P07",
+    "tipo": "final_del_documento",
+    "rechazar": false,
+    "pregunta": "¿Qué herramienta abierta sirve para hacer file carving sin usar la MFT?",
+    "top1": 0.577995736314,
+    "enviados_top5": 3876,
+    "rango": 4,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.49179902192899977
+   },
+   {
+    "id": "P08",
+    "tipo": "final_del_documento",
+    "rechazar": false,
+    "pregunta": "¿Qué datos se pueden extraer de un celular en una pericia?",
+    "top1": 0.666681989201,
+    "enviados_top5": 4199,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.666681989201
+   },
+   {
+    "id": "P09",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Cómo funciona el RAID 5 y cuántos discos necesita como mínimo?",
+    "top1": 0.7604921513510001,
+    "enviados_top5": 3874,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.7604921513510001
+   },
+   {
+    "id": "P10",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿En qué orden hay que restaurar las copias de seguridad incrementales?",
+    "top1": 0.7293271702960004,
+    "enviados_top5": 3803,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.7293271702960004
+   },
+   {
+    "id": "P11",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué es un backup diferencial?",
+    "top1": 0.6694448513440004,
+    "enviados_top5": 3892,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6694448513440004
+   },
+   {
+    "id": "P12",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué es una auditoría de sistemas de información?",
+    "top1": 0.6834270596750002,
+    "enviados_top5": 4117,
+    "rango": 2,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6812490348259997
+   },
+   {
+    "id": "P13",
+    "tipo": "tabla",
+    "rechazar": false,
+    "pregunta": "¿Qué ventajas tiene la auditoría externa respecto de la interna?",
+    "top1": 0.6855941978640008,
+    "enviados_top5": 4126,
+    "rango": 4,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.5526472323009998
+   },
+   {
+    "id": "P14",
+    "tipo": "final_del_documento",
+    "rechazar": false,
+    "pregunta": "¿Qué es MITRE ATT&CK?",
+    "top1": 0.5367825657889999,
+    "enviados_top5": 4113,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.5367825657889999
+   },
+   {
+    "id": "P15",
+    "tipo": "final_del_documento",
+    "rechazar": false,
+    "pregunta": "Explicame la analogía del detective para entender los archivos de log",
+    "top1": 0.6865582594699997,
+    "enviados_top5": 4088,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6865582594699997
+   },
+   {
+    "id": "P16",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué es la autorización dentro del modelo AAA?",
+    "top1": 0.6335398548779991,
+    "enviados_top5": 4250,
+    "rango": 4,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.5734604552009994
+   },
+   {
+    "id": "P17",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué dice el principio de mínimo privilegio?",
+    "top1": 0.4566447116399997,
+    "enviados_top5": 4044,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.4566447116399997
+   },
+   {
+    "id": "P18",
+    "tipo": "tabla",
+    "rechazar": false,
+    "pregunta": "¿Cómo maneja Linux el superusuario y los privilegios reducidos?",
+    "top1": 0.7224678357480004,
+    "enviados_top5": 4018,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.7224678357480004
+   },
+   {
+    "id": "P19",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué significa defensa en profundidad?",
+    "top1": 0.4948899331550002,
+    "enviados_top5": 4298,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.4948899331550002
+   },
+   {
+    "id": "P20",
+    "tipo": "parafrasis",
+    "rechazar": false,
+    "pregunta": "¿Por qué se dice que la seguridad es tan fuerte como su parte más débil?",
+    "top1": 0.6496699810790002,
+    "enviados_top5": 4323,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6496699810790002
+   },
+   {
+    "id": "P21",
+    "tipo": "parafrasis",
+    "rechazar": false,
+    "pregunta": "¿Por qué no conviene dejar las contraseñas que vienen de fábrica?",
+    "top1": 0.6781839068180001,
+    "enviados_top5": 4034,
+    "rango": 42,
+    "frases_faltantes_top5": [
+     "modificar credenciales de fábrica"
+    ],
+    "puntaje_del_rango": 0.4324188312279999
+   },
+   {
+    "id": "P22",
+    "tipo": "varios_chunks",
+    "rechazar": false,
+    "pregunta": "Enumerame los 8 principios de seguridad para diseñar una red segura",
+    "top1": 0.7137904141409996,
+    "enviados_top5": 4379,
+    "rango": 4,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6346246695959995
+   },
+   {
+    "id": "P23",
+    "tipo": "final_del_documento",
+    "rechazar": false,
+    "pregunta": "¿Cuándo se considera que una autenticación es fuerte?",
+    "top1": 0.6942810215829999,
+    "enviados_top5": 4040,
+    "rango": 4,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.5667448931370002
+   },
+   {
+    "id": "P24",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué hacen las dendritas y el axón en una neurona biológica?",
+    "top1": 0.6279222035839995,
+    "enviados_top5": 3711,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6279222035839995
+   },
+   {
+    "id": "P25",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué cálculo hace internamente la neurona del perceptrón simple?",
+    "top1": 0.7267849740699999,
+    "enviados_top5": 4117,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.7267849740699999
+   },
+   {
+    "id": "P26",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Qué ejemplo se usa para explicar cómo codificar información en una neurona?",
+    "top1": 0.7008115703570001,
+    "enviados_top5": 4249,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.7008115703570001
+   },
+   {
+    "id": "P27",
+    "tipo": "numerico",
+    "rechazar": false,
+    "pregunta": "¿Qué valores de pesos y de sesgo se proponen para resolver el ejemplo?",
+    "top1": 0.5367566941989997,
+    "enviados_top5": 4279,
+    "rango": 3,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.5072776224819997
+   },
+   {
+    "id": "P28",
+    "tipo": "numerico",
+    "rechazar": false,
+    "pregunta": "¿Cuándo y cuántos países firmaron originalmente los Acuerdos Artemisa?",
+    "top1": 0.6913684689540004,
+    "enviados_top5": 3666,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6913684689540004
+   },
+   {
+    "id": "P29",
+    "tipo": "numerico",
+    "rechazar": false,
+    "pregunta": "¿Cuándo firmó Argentina los Acuerdos Artemisa?",
+    "top1": 0.6136402407069991,
+    "enviados_top5": 3649,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6136402407069991
+   },
+   {
+    "id": "P30",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Los Acuerdos Artemisa son un tratado internacional?",
+    "top1": 0.7655496785870008,
+    "enviados_top5": 3948,
+    "rango": 3,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.750263723648999
+   },
+   {
+    "id": "P31",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Cuál es la finalidad de los Acuerdos Artemisa?",
+    "top1": 0.7114521726890007,
+    "enviados_top5": 4038,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.7114521726890007
+   },
+   {
+    "id": "P32",
+    "tipo": "numerico",
+    "rechazar": false,
+    "pregunta": "¿Cuántos miembros tiene la COPUOS?",
+    "top1": 0.3948285646619999,
+    "enviados_top5": 3420,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.3948285646619999
+   },
+   {
+    "id": "P33",
+    "tipo": "lista",
+    "rechazar": false,
+    "pregunta": "¿Qué tratados forman el Corpus Juris Spatialis?",
+    "top1": 0.5024050379339997,
+    "enviados_top5": 3628,
+    "rango": 2,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.47635056859200037
+   },
+   {
+    "id": "P34",
+    "tipo": "definicion",
+    "rechazar": false,
+    "pregunta": "¿Cuál es la situación energética de China?",
+    "top1": 0.6169352894550005,
+    "enviados_top5": 3927,
+    "rango": 1,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.6169352894550005
+   },
+   {
+    "id": "P35",
+    "tipo": "parafrasis",
+    "rechazar": false,
+    "pregunta": "¿Por qué la Unión Europea impulsa la descarbonización?",
+    "top1": 0.6281148616629998,
+    "enviados_top5": 3891,
+    "rango": 3,
+    "frases_faltantes_top5": [],
+    "puntaje_del_rango": 0.5318993320310003
+   },
+   {
+    "id": "N01",
+    "tipo": "fuera_del_material_lejana",
+    "rechazar": true,
+    "pregunta": "Explicame cómo funciona la fotosíntesis en las plantas",
+    "top1": 0.34713939240800007,
+    "enviados_top5": 3747
+   },
+   {
+    "id": "N02",
+    "tipo": "fuera_del_material_lejana",
+    "rechazar": true,
+    "pregunta": "¿Cuál es la receta de la pasta frola?",
+    "top1": 0.27950257476400003,
+    "enviados_top5": 3487
+   },
+   {
+    "id": "N03",
+    "tipo": "fuera_del_material_lejana",
+    "rechazar": true,
+    "pregunta": "Explicame el teorema de Pitágoras",
+    "top1": 0.4207164283129998,
+    "enviados_top5": 3981
+   },
+   {
+    "id": "N04",
+    "tipo": "fuera_del_material_cercana",
+    "rechazar": true,
+    "pregunta": "Explicame qué es el ransomware y cómo se previene",
+    "top1": 0.522688584546,
+    "enviados_top5": 4124
+   },
+   {
+    "id": "N05",
+    "tipo": "fuera_del_material_cercana",
+    "rechazar": true,
+    "pregunta": "Explicame cómo se configura un firewall con iptables",
+    "top1": 0.4725480422829999,
+    "enviados_top5": 4156
+   },
+   {
+    "id": "N06",
+    "tipo": "fuera_del_material_cercana",
+    "rechazar": true,
+    "pregunta": "Explicame cómo funciona el algoritmo de backpropagation en una red neuronal",
+    "top1": 0.6657470251820008,
+    "enviados_top5": 3842
+   },
+   {
+    "id": "N07",
+    "tipo": "fuera_del_material_cercana",
+    "rechazar": true,
+    "pregunta": "Explicame qué es el protocolo OAuth 2.0",
+    "top1": 0.47883261402199984,
+    "enviados_top5": 4183
+   },
+   {
+    "id": "N08",
+    "tipo": "fuera_del_material_cercana",
+    "rechazar": true,
+    "pregunta": "Explicame cómo se despliega una aplicación con Docker y Kubernetes",
+    "top1": 0.49277387038999987,
+    "enviados_top5": 4276
+   },
+   {
+    "id": "N09",
+    "tipo": "fuera_del_material_cercana",
+    "rechazar": true,
+    "pregunta": "¿Qué dice el Tratado de la Luna sobre la explotación minera?",
+    "top1": 0.7199844669779998,
+    "enviados_top5": 3963
+   }
+  ]
+ }
+]

@@ -1,0 +1,13 @@
+{
+  "name": "saap-pruebas-navegador",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pruebas de la interfaz de SAAP con un navegador real (Playwright)",
+  "type": "module",
+  "scripts": {
+    "test": "node ejecutar.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.64.1"
+  }
+}

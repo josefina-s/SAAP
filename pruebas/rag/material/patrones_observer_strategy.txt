@@ -1,0 +1,11 @@
+Programación II - Patrones de diseño: Observer y Strategy
+
+Un patrón de diseño es una solución probada a un problema que se repite al diseñar software orientado a objetos. No es código para copiar: es una forma de organizar clases e interfaces. Los patrones se agrupan en creacionales (cómo se crean los objetos), estructurales (cómo se combinan) y de comportamiento (cómo se reparten responsabilidades y se comunican los objetos).
+
+Patrón Observer. Es un patrón de comportamiento que define una dependencia de uno a muchos: cuando un objeto, llamado sujeto, cambia de estado, todos los objetos que están suscritos a él, llamados observadores, se enteran automáticamente. El sujeto mantiene una lista de observadores y tiene métodos para suscribir, desuscribir y notificar. Cada observador implementa una interfaz con un método de actualización que el sujeto invoca cuando algo cambia. Ejemplos: una planilla que se actualiza cuando cambian los datos, o las notificaciones de una aplicación. La ventaja es el bajo acoplamiento: el sujeto no conoce las clases concretas de sus observadores, solo la interfaz.
+
+Patrón Strategy. También es de comportamiento. Permite definir una familia de algoritmos, poner cada uno en una clase separada y hacerlos intercambiables. El contexto, que es la clase que usa el algoritmo, guarda una referencia a una interfaz Strategy y delega en ella el trabajo. Así se puede cambiar el algoritmo en tiempo de ejecución sin modificar el contexto. Ejemplo: un carrito de compras que calcula el costo de envío con distintas estrategias (retiro en sucursal, correo, envío express). Evita largas cadenas de if o switch y respeta el principio abierto/cerrado: para agregar un algoritmo nuevo se crea una clase nueva, sin tocar las existentes.
+
+Diferencia entre ambos. Observer resuelve cómo avisar a muchos objetos de un cambio. Strategy resuelve cómo elegir entre varias formas de hacer lo mismo.
+
+Otros patrones. Creacionales: Singleton (una única instancia), Factory Method y Builder. Estructurales: Adapter, Decorator y Facade. De comportamiento: Observer, Strategy y Command.

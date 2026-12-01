@@ -1,0 +1,15 @@
+Física I - Trabajo y energía
+
+Trabajo de una fuerza. Cuando una fuerza constante F actúa sobre un cuerpo que se desplaza una distancia d, el trabajo es W = F.d.cos(theta), donde theta es el ángulo entre la fuerza y el desplazamiento. Se mide en joules (J): un joule es un newton por metro. Si la fuerza es perpendicular al desplazamiento, el trabajo es cero. Si la fuerza apunta en sentido contrario al movimiento, como la fricción, el trabajo es negativo.
+
+Energía cinética. Es la energía que tiene un cuerpo por estar en movimiento: Ec = 1/2 . m . v^2, con m la masa en kilogramos y v la velocidad en metros por segundo. Un auto de 1000 kg que va a 20 m/s tiene una energía cinética de 200000 J.
+
+Teorema del trabajo y la energía cinética. El trabajo neto de todas las fuerzas que actúan sobre un cuerpo es igual a la variación de su energía cinética: W neto = Ec final - Ec inicial. Si el trabajo neto es positivo, el cuerpo acelera; si es negativo, frena.
+
+Energía potencial gravitatoria. Es la energía que tiene un cuerpo por estar a una altura h sobre un nivel de referencia: Ep = m . g . h, con g = 9,8 m/s^2. El trabajo del peso es igual a menos la variación de la energía potencial.
+
+Energía potencial elástica. Un resorte de constante k comprimido o estirado una distancia x almacena una energía Ee = 1/2 . k . x^2. Por ejemplo, un resorte de 200 N/m comprimido 10 cm (0,10 m) almacena 1 J.
+
+Conservación de la energía mecánica. Si solo actúan fuerzas conservativas (el peso, la fuerza elástica), la energía mecánica, que es la suma de la energía cinética y la potencial, se mantiene constante. Si hay fuerzas no conservativas como la fricción, la variación de la energía mecánica es igual al trabajo de esas fuerzas.
+
+Potencia. Es el trabajo realizado por unidad de tiempo: P = W / t. Se mide en watts (W): un watt es un joule por segundo.
