@@ -78,8 +78,7 @@ public final class DetectorDesvio {
                 "El incumplimiento reciente no llega al umbral.");
         }
         String razon = "no se cumplieron " + incumplidas + " de " + planificadas + " actividades de los últimos "
-            + parametros.ventanaDias() + " días (" + minutosIncumplidos + " de " + minutosPlanificados + " minutos, el "
-            + Math.round(proporcion * 100) + " %)";
+            + parametros.ventanaDias() + " días";
         return decision(Accion.REPLANIFICAR, planificadas, incumplidas, minutosPlanificados, minutosIncumplidos, proporcion, razon);
     }
 
