@@ -59,7 +59,7 @@ BASE_POSTGRES = os.environ.get("POSTGRES_DB", "saap")
 BASE_MONGO = os.environ.get("MONGO_DB", "saap")
 EMAIL = "estudiante.prueba@mail.com"
 PASSWORD = "Prueba2026!"
-NOMBRE = "Estudiante de Prueba"
+NOMBRE = "Josefina"
 CARPETA_UPLOADS = Path(os.environ.get("SAAP_UPLOADS_DIR") or Path(__file__).resolve().parent.parent / "uploads")
 # Apuntes de texto para que el asistente pueda explicar temas con el material (RAG, docs/12-plan-rag.md).
 CARPETA_APUNTES = Path(__file__).resolve().parent.parent / "pruebas" / "rag" / "material"
