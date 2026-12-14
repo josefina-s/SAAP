@@ -32,37 +32,6 @@ const FUNCIONES = [
   },
 ]
 
-// Estado del servidor (criterio de "hecha" de la Etapa 0: el backend está arriba
-// y conectado a las dos bases).
-function EstadoServidor() {
-  const [salud, setSalud] = useState(null)
-  const [fallo, setFallo] = useState(false)
-
-  useEffect(() => {
-    fetch('/api/health')
-      .then((respuesta) => {
-        if (!respuesta.ok) throw new Error()
-        return respuesta.json()
-      })
-      .then(setSalud)
-      .catch(() => setFallo(true))
-  }, [])
-
-  if (fallo) {
-    return <Etiqueta tono="peligro">Sin conexión con el servidor</Etiqueta>
-  }
-  if (!salud) {
-    return <Etiqueta>Consultando el servidor...</Etiqueta>
-  }
-  const todoBien = salud.postgres && salud.mongo && salud.qdrant !== false
-  return (
-    <Etiqueta tono={todoBien ? 'exito' : 'aviso'}>
-      {todoBien ? 'Servidor conectado' : 'Servidor con problemas'} · PostgreSQL {salud.postgres ? 'ok' : 'sin conexión'} ·
-      MongoDB {salud.mongo ? 'ok' : 'sin conexión'} · Qdrant {salud.qdrant !== false ? 'ok' : 'sin conexión'}
-    </Etiqueta>
-  )
-}
-
 function Portada() {
   return (
     <div className="pagina">
@@ -91,10 +60,6 @@ function Portada() {
             <p className="texto-suave">{texto}</p>
           </Tarjeta>
         ))}
-      </div>
-
-      <div className="fila">
-        <EstadoServidor />
       </div>
     </div>
   )
